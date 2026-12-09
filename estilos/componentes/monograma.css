@@ -1,240 +1,53 @@
-.arte-marca {
-    --passo-metal: calc(var(--unidade) * .9);
-    position: absolute;
-    isolation: isolate;
-    pointer-events: none;
-    width: calc(451 * var(--unidade));
-    height: calc(253 * var(--unidade));
+.monograma { position: absolute; inset: 0; }
+
+.letra {
+    --e: var(--u);
+    font: 600 calc(var(--t) * var(--u))/1 "Monograma", "Playfair Display", Didot, serif;
+    color: transparent;
+    scale: var(--sx, 1) 1;
+    transform-origin: 0 0;
+    text-shadow:
+        calc(-.8 * var(--e)) calc(-.3 * var(--e)) 0 #f3c47f,
+        calc(-1.8 * var(--e)) calc(-.65 * var(--e)) 0 #6b4220,
+        calc(-2.8 * var(--e)) calc(-1 * var(--e)) 0 #94602d,
+        calc(-3.8 * var(--e)) calc(-1.35 * var(--e)) 0 #4a2c14,
+        calc(-4.8 * var(--e)) calc(-1.7 * var(--e)) 0 #c98a45,
+        calc(-5.8 * var(--e)) calc(-2.05 * var(--e)) 0 #2f1c0d,
+        calc(-6.8 * var(--e)) calc(-2.4 * var(--e)) 0 #20130a,
+        calc(-7.8 * var(--e)) calc(-2.75 * var(--e)) 0 #140c06,
+        0 0 calc(18 * var(--u)) #ff8c2a4d;
+    filter: drop-shadow(0 0 calc(4 * var(--u)) #ff9a3a40);
+    user-select: none;
 }
 
-.arte-marca--abertura { left: 29.95%; top: calc(24 * var(--unidade)); }
-.arte-marca--final { left: 14.4%; top: 0; }
-
-.monograma {
-    --d: shape(evenodd from 0% 0%,
-        line to 37% 0%, curve to 99% 49% with 77% -1% / 100% 15%,
-        curve to 46% 99% with 100% 81% / 77% 99%, line to 1% 100%,
-        line to 1% 96%, curve to 14% 88% with 11% 95% / 14% 93%,
-        line to 14% 15%, curve to 0% 4% with 14% 9% / 11% 5%, close,
-        move to 31% 5%, line to 31% 89%,
-        curve to 40% 94% with 31% 92% / 32% 94%,
-        curve to 77% 50% with 65% 93% / 77% 76%,
-        curve to 36% 5% with 77% 23% / 65% 5%, close);
-    --g: shape(from 97% 4%,
-        line to 98% 30%, line to 88% 30%,
-        curve to 58% 5% with 83% 15% / 72% 6%,
-        curve to 20% 51% with 35% 4% / 20% 26%,
-        curve to 59% 96% with 20% 76% / 38% 96%,
-        curve to 80% 89% with 68% 96% / 76% 94%,
-        line to 80% 63%, curve to 67% 58% with 78% 59% / 73% 57%, line to 48% 61%, line to 59% 51%,
-        line to 100% 51%, line to 100% 56%, curve to 93% 65% with 96% 56% / 93% 60%,
-        line to 93% 86%, curve to 57% 100% with 86% 95% / 72% 100%,
-        curve to 0% 52% with 25% 100% / 0% 81%,
-        curve to 59% 0% with 0% 22% / 23% 0%,
-        curve to 97% 4% with 76% 0% / 88% 4%, close);
-    --reflexos-letra:
-        linear-gradient(104deg, #fff0cd 0%, #9c6b3c 3%, #2a190d 7%, #f9b862 11%, #52300f 15%, transparent 24%, #0e0b0880 68%, #fff4dcbe 92%, #7f460e 100%),
-        linear-gradient(173deg, #6a3d19 0%, #ffe2a9 2%, #9b5d20 5%, #23130a 12%, #f6bc77 19%, #ffe9bc 24%, #58402d 31%, #2c211d 52%, #826042 59%, #25211d 67%, #f9c07c 79%, #775033 89%, #fff0c8 95%, #ce7430 100%);
-    position: absolute;
-    inset: 15.1% auto auto 12.65%;
-    z-index: 3;
-    width: 63.8%;
-    height: 65.5%;
-    transform-origin: 48% 72%;
-}
-
-.chapa {
+.letra::before, .letra::after {
+    content: attr(data-letra);
     position: absolute;
     inset: 0;
-    transform: translate(calc(var(--fatia) * var(--passo-metal) * -1), calc(var(--fatia) * var(--passo-metal) * -.18));
+    text-shadow: none;
 }
 
-.chapa::before, .chapa::after, .chapa--frente i {
-    content: "";
-    position: absolute;
-    width: 60%;
-    height: 100%;
-    background: repeating-linear-gradient(168deg, transparent 0 8%, #ffe0af35 8.3% 8.8%, transparent 9% 14%), var(--reflexos-letra);
-}
-
-.chapa::before, .chapa--frente i:first-child { left: 0; clip-path: var(--d); z-index: 2; }
-.chapa::after, .chapa--frente i:last-child { right: 0; width: 48%; height: 94%; bottom: 0; clip-path: var(--g); }
-.chapa:nth-child(n + 3):nth-child(-n + 7) { opacity: .74; }
-.chapa:nth-child(n + 8):nth-child(-n + 12) { opacity: .85; }
-
-.chapa--frente::before, .chapa--frente::after {
-    background: linear-gradient(146deg, #fffbe0 1%, #b17a40 3%, #684019 9%, #fff8d9 21%, #bb7941 36%, #fff1c8 56%, #60300c 68%, #ffd38c 84%, #fff2c3 94%, #df8c39 100%);
-}
-
-.chapa--frente i {
-    z-index: 1;
-    inset: 1px auto auto;
-    transform: scale(.982, .979);
+/* O degradê em faixas imita o vidro dourado da referência; sem ele a letra vira plástico laranja. */
+.letra::before {
     background:
-        repeating-linear-gradient(0deg, transparent 0 12%, #ffdfa524 12.3% 12.65%, transparent 13% 18%),
-        linear-gradient(150deg, transparent 21%, #fff0dc70 23%, transparent 24% 47%, #ffd39c55 49%, transparent 50% 82%, #ffedc189 85%, transparent 86%),
-        linear-gradient(116deg, #ac5e20, #fff5d8 8%, #785133 16%, #caa281 23%, #383231 33%, #a07a48 43%, #211914 53%, #ffd99d 61%, #b0713a 73%, #24170e 84%, #ffdf9a 100%);
+        linear-gradient(100deg, transparent 0 26%, #fffdf5d9 29%, transparent 33% 60%, #fff3d899 63%, transparent 66%) 0 0 / 260% 100% no-repeat,
+        linear-gradient(180deg, #ffffff38, transparent 28% 72%, #ffb45a59),
+        linear-gradient(95deg, #3b2714 0%, #fff6e0 6%, #d9a868 10%, #4a2f18d9 16%, #14100cb3 24%, #a37445e6 31%, #ffeccc 35%, #b07a40 40%, #2a1c11c7 50%, #6e4b2ae6 58%, #f6d29a 66%, #fff8ea 69%, #a8692e 74%, #1c130cc7 84%, #d59a52 92%, #fff0cf 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-stroke: calc(1.1 * var(--u)) #ffe0a3;
 }
 
-.chapa--frente i:first-child { z-index: 3; }
-.chapa--frente i:last-child { top: auto; }
-
-.monograma__alternativo { display: none; }
-
-@supports not (clip-path: shape(from 0% 0%, line to 100% 100%, close)) {
-    .chapa { display: none; }
-    .monograma__alternativo {
-        display: block;
-        font: 700 calc(195 * var(--unidade))/.83 var(--fonte-editorial);
-        letter-spacing: -.17em;
-        color: #d79c59;
-        background: var(--reflexos-letra);
-        background-clip: text;
-        -webkit-text-fill-color: transparent;
-        -webkit-text-stroke: 1px #edbf7f;
-    }
-}
-
-.halo-marca {
-    position: absolute;
-    inset: -2% 13% 3% 8%;
-    border-radius: 50%;
-    background:
-        radial-gradient(ellipse closest-side, transparent 77%, #5e39192b 82%, #efaa5166 86%, transparent 87% 90%, #c180396b 91%, transparent 93%),
-        repeating-conic-gradient(from 6deg, #e6ad65a1 0 .5deg, transparent .6deg 3.9deg);
-    mask-image: radial-gradient(ellipse closest-side, transparent 86%, #000 87% 94%, transparent 97%);
-    transform: rotate(-15deg);
-}
-
-.orbita-marca {
-    position: absolute;
-    left: 0;
-    width: 100%;
-    height: 37%;
-    top: 18%;
-    border: 1px solid #a26536;
-    border-radius: 50%;
-    transform: rotate(-21deg);
-    pointer-events: none;
-}
-
-.orbita-marca--traseira { top: 25%; left: 11%; width: 89%; height: 33%; transform: rotate(-30deg); opacity: .6; border-color: #d9a86f; }
-
-.orbita-marca--frontal {
-    z-index: 4;
-    border-color: transparent #ffcf81 #fff1c2 #f6b165;
-    border-bottom-width: max(1px, calc(1.8 * var(--unidade)));
-    box-shadow: 0 6px 7px -7px #fff3bb, 0 9px 15px -10px #fa8e1b, inset 0 -5px 8px -8px #fff7d1;
-}
-
-.orbita-marca--frontal::before {
-    content: "";
-    position: absolute;
-    inset: 0 -1px 1px;
-    border-radius: inherit;
-    background: conic-gradient(from 33deg, #ffda88, transparent 19%, #fff5d5 28%, #d98634 39%, #fff0b5 49%, #ffbc6022 67%, transparent 72%, #fbc688 76%, #aa612b55 93%, #ffda88);
-    mask-image: radial-gradient(ellipse closest-side, transparent 96%, #000 97%);
-    opacity: .72;
-}
-
-.orbita-marca--frontal .cintila:first-child { left: -1.2%; top: 45%; --tamanho-faisca: 9%; }
-.orbita-marca--frontal .cintila:last-child { right: -1.4%; top: 38%; --tamanho-faisca: 12%; }
-.orbita-marca--fina { top: 27%; left: 10%; width: 91%; height: 33%; border-color: #c6935870; transform: rotate(-17deg); z-index: 5; mask-image: linear-gradient(90deg,#000,transparent 36% 52%,#000); }
-
-.estrado {
-    position: absolute;
-    inset: 66% -7% auto -18%;
-    height: 33%;
-}
-
-.estrado i {
-    position: absolute;
-    inset: 12% 1% 4%;
-    border: 1px solid #ad7541;
-    border-radius: 50% / 44%;
-    background:
-        linear-gradient(0deg, #0b0909 1%, #f6a250 6%, #291710 14%, transparent 31%),
-        repeating-linear-gradient(90deg, #080807 0 2%, #9f5c28 2.2%, #ca8c50 2.5%, #20140d 3%, #0b0a09 9%, #21120b 14%),
-        linear-gradient(90deg, #130e0b, #ffc37d 40%, #21160f 52%, #d59147 90%, #090807);
-    box-shadow: 0 calc(5 * var(--unidade)) calc(8 * var(--unidade)) #000c;
-}
-
-.estrado i::before {
-    content: "";
-    position: absolute;
-    inset: -1px -1px 38%;
-    border: 1px solid #ffd18d;
-    border-radius: 50%;
-    background: radial-gradient(ellipse at 50% 59%, #160f0a 0 26%, #332116 33%, #975729 34%, #151617 37%, #120e0b 54%, #fbbe76 55%, #52321c 57%, #24160f 58% 62%, #de9855 63%, #080808 66%, #0a0908);
-}
-
-.estrado i:nth-child(2) { inset: 1% 10% 31%; }
-.estrado i:nth-child(3) { inset: -6% 20% 46%; }
-
-.facho-marca {
-    position: absolute;
-    z-index: 4;
-    inset: -3% 40% 0 36%;
+.letra::after {
+    -webkit-text-stroke: calc(.5 * var(--u)) #fff8e8e6;
+    translate: calc(1.6 * var(--u)) calc(1.3 * var(--u));
+    scale: .982;
+    mask-image: linear-gradient(125deg, #000 0 30%, transparent 46% 62%, #000 82%);
     opacity: .8;
-    background:
-        linear-gradient(90deg, transparent 49%, #ffe7bacc 50%, transparent 52%) center / 11% 100% no-repeat,
-        radial-gradient(ellipse 13% 54% at 50% 51%, #ffac555e, transparent),
-        linear-gradient(90deg, transparent, #a84f243a 42% 61%, transparent);
-    mask-image: linear-gradient(0deg, transparent, #000 14% 35%, transparent 51% 64%, #000 77% 89%, transparent);
 }
 
-.arte-marca__base { z-index: 5; left: 39%; top: 66%; --tamanho-faisca: 15%; }
-
-/* As duas extremidades recebem luz lateral e as arestas preservam o metal escuro. */
-.arte-marca--final .orbita-marca--traseira::before {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: 4%;
-    width: calc(17 * var(--unidade));
-    aspect-ratio: 1;
-    border-radius: 50%;
-    border: 1px solid #ae6a37;
-    background: radial-gradient(circle at 32% 28%, #fff4bd 0 8%, #eba24f 14%, #6a3418 35%, #1b120c 56%, #f0a253 70%, #8e4a1b 87%);
-    box-shadow: 0 0 calc(10 * var(--unidade)) #ea943c83;
-}
-
-.chapa--frente i:first-child {
-    transform: scale(.965, .972);
-    background:
-        radial-gradient(ellipse 13% 8% at 17% 78%, #fff5d7 0%, #f6b761a6 32%, transparent 89%),
-        linear-gradient(90deg, #763813 2%, #ffbf68ab 7%, transparent 11%, #e39e5270 17%, #684126b8 22%, transparent 30%),
-        repeating-linear-gradient(0deg, transparent 0 10%, #ffe1b026 10.2% 10.6%, transparent 11% 18%),
-        linear-gradient(147deg, transparent 29%, #fff0cb77 30% 31%, transparent 33% 55%, #f4ceb17d 55.6% 56.5%, transparent 58%),
-        conic-gradient(from -34deg at 30% 46%, #25170d, #382c24 10deg, #886338 20deg, #fff2d4 37deg, #65432a 57deg, #b79880 72deg, #5f4a3d 87deg, #272626 106deg, #f9e6c3 122deg, #362719 137deg, #90562e 154deg, #fff1c1 174deg, #9d5a28 194deg, #493025 242deg, #a7642c 299deg, #25170d);
-}
-
-.chapa--frente i:last-child {
-    transform: scale(.967, .978);
-    background:
-        linear-gradient(122deg, transparent 48%, #fff8d853 49%, transparent 51%),
-        linear-gradient(89deg, transparent 59%, #150f0c80 68%, #f3b27045 72%, transparent 78%, #f8c28b9c 88%, #895431 93%, #ffedc3 98%),
-        linear-gradient(160deg, #70431c, #f3b371 9%, #fff2d5 17%, #57371f 23%, #977655 34%, #30231b 49%, #f7c179 55%, #6a451f 64%, #24211f 73%, #e9aa64 83%, #593719 93%, #ffe6a1);
-}
-
-.orbita-marca--frontal { left: 2.2%; width: 94%; }
-.facho-marca {
-    inset-inline: 43% 40%;
-    background:
-        linear-gradient(90deg, transparent, #e9985b6b 28%, #ffefd9c9 47% 54%, #e6974c94 68%, transparent) center / 8% 100% no-repeat,
-        radial-gradient(ellipse 13% 54% at 50% 51%, #ffac5572, transparent),
-        linear-gradient(90deg, transparent, #a84f243a 42% 61%, transparent);
-}
-.arte-marca--abertura .arte-marca__base { left: 36.5%; }
-
-.estrado::after {
-    content: "";
-    position: absolute;
-    inset: 62% 1% 0;
-    pointer-events: none;
-    background:
-        radial-gradient(ellipse 5% 6% at 28% 22%, #ffedc5, #e28d3e, transparent),
-        radial-gradient(ellipse 8% 4% at 47% 23%, #fff2cb, #e89b52a0, transparent),
-        radial-gradient(ellipse 9% 4% at 84% 14%, #ffebad, #e3974caa, transparent),
-        radial-gradient(ellipse 1% 54% at 47% 44%, #ffd17d99, transparent);
-}
+.monograma--abertura .letra--d { --t: 246; --sx: 1.15; }
+.monograma--abertura .letra--g { --t: 226; }
+.monograma--final .letra { --e: calc(var(--u) * .8); }
+.monograma--final .letra--d { --t: 200; --sx: 1.09; }
+.monograma--final .letra--g { --t: 124; --sx: 1.12; }
