@@ -18,3 +18,7 @@ Implementação inicial; a comparação visual com a referência, validação em
 ## Pendências editoriais
 
 Confirmar canal oficial de contato; sem número ou endereço fictício. Indicadores, datas da trajetória e depoimentos do modelo anterior foram omitidos por não estarem comprovados. Validar os textos comerciais com Daniel antes de entrega definitiva.
+
+## Direção de arte revisada
+
+A abertura usa a segunda referência aprovada (1648 × 928) como alvo de composição, com o contorno do monograma redesenhado a partir de coordenadas do quadro, facetas escuras, recortes de moldura e iluminação dourada em CSS. Comparação renderizada e aprovação visual continuam pendentes; não há alegação de equivalência pixel a pixel.

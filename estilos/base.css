@@ -41,3 +41,37 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;pa
 @media(max-width:350px){.marca{font-size:.65rem;gap:.45rem}.marca small{font-size:.55em}.contato-topo{font-size:.7rem;padding:.4rem .65rem}.acoes{gap:.45rem}}
 @media(max-height:450px) and (orientation:landscape){:root{--cabecalho:64px}.cabecalho{position:relative}.capitulo{min-height:26rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* RNCWEB · proporções do quadro de arte aprovado (1648 × 928). */
+:root{--fundo:#0c0b0a;--ouro:#e1ad72;--margem:clamp(1.25rem,6.65vw,7.5rem)}
+body{background:#0c0b0a}
+.cabecalho{background:#0b0a09f5;border-color:#c5a47812}
+.marca{font-weight:400;letter-spacing:.13em}
+.selo{color:#edc58c;text-shadow:0 0 12px #d9a05c44}
+nav a{color:#ded8d0;font-size:clamp(.72rem,1.05vw,1.02rem);font-weight:400}
+.contato-topo{min-width:clamp(6rem,9.1vw,9.5rem)}
+.jornada::before{background:linear-gradient(124deg,#0a0908 0%,#14110f 43%,#0a0908 100%)}
+.abertura h1{font-family:Montserrat,Arial,sans-serif;font-weight:300;letter-spacing:-.045em;text-wrap:initial;max-width:10.2em;line-height:1.02}
+.abertura h1 em{font-family:inherit;font-style:italic;font-weight:300;font-size:1em;letter-spacing:inherit;display:block;color:#f1c38b}
+.abertura .rotulo{color:#c9b9a6;font-weight:400;letter-spacing:.28em}
+.abertura .rotulo::before{content:"";width:2.4rem;height:1px;background:#dab078;flex:none}
+.abertura .introducao{max-width:34ch;color:#c5bfb8}
+.abertura .botao{box-shadow:inset 0 0 9px #c17c3030,0 0 14px #c17c3026}
+@media(min-width:981px){
+ :root{--cabecalho:clamp(68px,9.1vh,88px)}
+ .cabecalho{padding-inline:6.65vw;gap:clamp(.8rem,2.6vw,2.8rem)}
+ .marca{font-size:clamp(.9rem,1.48vw,1.55rem)}.selo{font-size:clamp(2.4rem,4.05vw,4.2rem)}
+ nav{gap:clamp(.65rem,2.25vw,2.5rem)}nav a[href="#faq"]{display:none}
+ .jornada{grid-template-columns:minmax(0,34fr) minmax(0,66fr);padding:0;gap:0}
+ .capitulos{padding-left:6.8vw;grid-column:1 / -1;pointer-events:none}
+ .capitulo{width:29vw;min-width:0;max-width:36rem;pointer-events:auto}
+ .capitulo::after{display:none}
+ .abertura .texto{transform:translateY(-1.5vh)}
+ .abertura h1{font-size:clamp(2.5rem,3.58vw,4.8rem);margin-bottom:1.6rem}
+ .abertura .rotulo{margin-bottom:1.6rem;font-size:clamp(.55rem,.8vw,.82rem)}
+ .abertura .introducao{font-size:clamp(.88rem,1.12vw,1.18rem)}
+ .abertura .botao{font-size:clamp(.78rem,1.03vw,1.06rem);padding:.65rem 1.8rem;min-height:44px}
+ .rolar{display:none}
+}
+@media(max-width:980px) and (min-width:781px){.cabecalho{padding-inline:1.4rem}.marca{font-size:.8rem}.jornada{padding-inline:2rem}}
+@media(max-width:780px){:root{--margem:clamp(1rem,5vw,2rem)}.cabecalho{padding-inline:var(--margem)}}
