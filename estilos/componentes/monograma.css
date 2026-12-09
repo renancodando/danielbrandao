@@ -1,0 +1,57 @@
+.arte-estatica--marca {
+    display: grid;
+    place-items: center;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1.2;
+    container-type: inline-size;
+    background: radial-gradient(ellipse, #352310 0%, transparent 68%);
+}
+
+.marca-procedural {
+    display: grid;
+    place-items: center;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    perspective: 1050px;
+}
+
+.marca-procedural__volume {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 90%;
+    transform-style: preserve-3d;
+    transform: rotateX(8deg) rotateY(-13deg);
+}
+
+.lamina {
+    grid-area: 1 / 1;
+    display: block;
+    padding-inline: .07em .15em;
+    color: transparent;
+    -webkit-text-stroke: .018em #91663c;
+    background: linear-gradient(148deg, #ffda9b, #746048 24%, #382719 34%, #131415 48%, #6f4d26 68%, #221810 80%, #9f7848);
+    background-clip: text;
+    font: 700 60cqi/.93 var(--fonte-editorial);
+    letter-spacing: -.17em;
+    transform: translateZ(calc(var(--ordem) * 1.8px));
+}
+
+.lamina:last-child {
+    -webkit-text-stroke: .006em #f0c688;
+    background-image: linear-gradient(131deg, #3a2821 13%, #ffe6ae 23%, #8b623c 30%, #2d221b 38%, #e0b680 45%, #59412b 51%, #1f1b19 59%, #a47442 70%, #ffe3aa 76%, #4e3324 86%);
+}
+
+.anel-abertura {
+    position: absolute;
+    inset: 8% 5%;
+    border: 1px solid #9d7147a6;
+    border-top-color: var(--cor-luz);
+    border-radius: 50%;
+    transform: rotateX(54deg) rotateZ(-25deg);
+    box-shadow: inset 0 1px 6px #edab622c, 0 1px 7px #edab6230;
+}
+
+.anel-abertura:nth-child(2) { inset: 3% 12%; transform: rotateX(49deg) rotateY(-30deg) rotateZ(35deg); }
