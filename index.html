@@ -1,250 +1,659 @@
 <!doctype html>
-<!-- Daniel Brandão · Desenvolvimento RNCWEB -->
 <html lang="pt-BR">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#08090b">
+    <meta name="theme-color" content="#060606">
     <meta name="author" content="RNCWEB">
-    <meta name="description" content="Daniel Brandão. Consultoria profissional e direção estratégica, da complexidade à clareza.">
+    <meta name="description" content="Daniel Brandão — consultoria e estratégia. Planejamento, gestão e execução para profissionais e empresas que buscam crescimento sustentável.">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
-    <meta property="og:title" content="Daniel Brandão — Arquitetura da Estratégia">
-    <meta property="og:description" content="Consultoria profissional e direção estratégica, da complexidade à clareza.">
+    <meta property="og:title" content="Daniel Brandão — Consultoria e Estratégia">
+    <meta property="og:description" content="Direção estratégica para alcançar resultados reais.">
     <link rel="icon" href="recursos/icone.ico" sizes="16x16 32x32">
-    <link rel="stylesheet" href="estilos/principal.css">
-    <title>Daniel Brandão — Arquitetura da Estratégia</title>
+    <link rel="preload" href="recursos/fontes/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="recursos/fontes/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="recursos/fontes/playfair-dg.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="estilos/base/fundamentos.css">
+    <link rel="stylesheet" href="estilos/componentes/interface.css">
+    <link rel="stylesheet" href="estilos/componentes/arte.css">
+    <link rel="stylesheet" href="estilos/componentes/monograma.css">
+    <link rel="stylesheet" href="estilos/secoes/abertura.css">
+    <link rel="stylesheet" href="estilos/secoes/capitulos.css">
+    <link rel="stylesheet" href="estilos/secoes/encerramento.css">
+    <link rel="stylesheet" href="estilos/responsivo/movel.css">
+    <link rel="stylesheet" href="estilos/animacoes/movimento.css">
+    <title>Daniel Brandão — Consultoria e Estratégia</title>
 </head>
 <body>
+    <!-- Daniel Brandão · RNCWEB -->
+    <svg class="definicoes" aria-hidden="true" focusable="false">
+        <defs>
+            <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fff1cf"/><stop offset=".22" stop-color="#f4b65e"/><stop offset=".5" stop-color="#8b5522"/><stop offset=".76" stop-color="#ffcf7f"/><stop offset="1" stop-color="#6b3b14"/>
+            </linearGradient>
+            <linearGradient id="borda" x1="0" x2="1">
+                <stop offset="0" stop-color="#ffb14d" stop-opacity="0"/><stop offset=".25" stop-color="#ffb35a"/><stop offset=".5" stop-color="#fff3d2"/><stop offset=".75" stop-color="#ffab45"/><stop offset="1" stop-color="#ff9a2e" stop-opacity=".1"/>
+            </linearGradient>
+            <linearGradient id="fita" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffd593"/><stop offset=".1" stop-color="#7a4b22"/><stop offset=".38" stop-color="#1b140f"/><stop offset=".62" stop-color="#2a1c12"/><stop offset=".88" stop-color="#b06f30"/><stop offset="1" stop-color="#ffe2a8"/>
+            </linearGradient>
+            <linearGradient id="fita-h" x1="0" x2="1">
+                <stop offset="0" stop-color="#ffd593"/><stop offset=".12" stop-color="#6d421d"/><stop offset=".4" stop-color="#17110d"/><stop offset=".7" stop-color="#3a2514"/><stop offset=".9" stop-color="#d08a3e"/><stop offset="1" stop-color="#fff0c8"/>
+            </linearGradient>
+            <linearGradient id="lateral" x1="0" x2="1">
+                <stop offset="0" stop-color="#1d130c"/><stop offset=".2" stop-color="#e59a48"/><stop offset=".33" stop-color="#3b2413"/><stop offset=".5" stop-color="#ffe2a6"/><stop offset=".66" stop-color="#4a2c15"/><stop offset=".82" stop-color="#f3a84f"/><stop offset="1" stop-color="#1a110b"/>
+            </linearGradient>
+            <radialGradient id="tampo" cx=".5" cy=".45" r=".6">
+                <stop offset="0" stop-color="#3a2515"/><stop offset=".55" stop-color="#140f0c"/><stop offset=".86" stop-color="#2b1b10"/><stop offset="1" stop-color="#8d5726"/>
+            </radialGradient>
+            <radialGradient id="luz">
+                <stop offset="0" stop-color="#fffaf0"/><stop offset=".18" stop-color="#ffd690"/><stop offset=".45" stop-color="#ff9d33" stop-opacity=".55"/><stop offset="1" stop-color="#ff7a10" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="halo">
+                <stop offset="0" stop-color="#ff9a35" stop-opacity=".55"/><stop offset=".5" stop-color="#7a3d10" stop-opacity=".25"/><stop offset="1" stop-color="#2a1205" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="feixe" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffcf86" stop-opacity="0"/><stop offset=".3" stop-color="#ffe7bd" stop-opacity=".7"/><stop offset=".75" stop-color="#fff6de"/><stop offset="1" stop-color="#ffb04a" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="vidro" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffe7c2" stop-opacity=".38"/><stop offset=".3" stop-color="#4a3322" stop-opacity=".35"/><stop offset=".7" stop-color="#120d0a" stop-opacity=".55"/><stop offset="1" stop-color="#ffae55" stop-opacity=".35"/>
+            </linearGradient>
+            <linearGradient id="rocha" x1="0" y1="0" x2=".6" y2="1">
+                <stop offset="0" stop-color="#3b3835"/><stop offset=".35" stop-color="#151413"/><stop offset="1" stop-color="#050505"/>
+            </linearGradient>
+            <pattern id="fachada" width="9" height="40" patternUnits="userSpaceOnUse">
+                <rect width="9" height="40" fill="#0b0a09"/><rect x="0" width=".6" height="40" fill="#b8793b" opacity=".55"/><rect x="4.5" width="1.6" height="40" fill="#1c1611"/>
+            </pattern>
+            <filter id="brilho" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="1.4" result="d"/>
+                <feMerge><feMergeNode in="d"/><feMergeNode in="d"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <filter id="brilho-forte" x="-60%" y="-60%" width="220%" height="220%">
+                <feGaussianBlur stdDeviation="3.6" result="d"/>
+                <feMerge><feMergeNode in="d"/><feMergeNode in="d"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <filter id="difuso" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
+            <g id="faisca">
+                <ellipse rx="22" ry=".9" fill="url(#luz)"/>
+                <ellipse rx=".9" ry="11" fill="url(#luz)"/>
+                <circle r="5" fill="url(#luz)"/>
+            </g>
+            <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3v3H8z"/></symbol>
+            <symbol id="i-pessoas" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"/><circle cx="5.5" cy="10" r="2.3"/><circle cx="18.5" cy="10" r="2.3"/><path d="M6.5 20c0-3.4 2.4-5.6 5.5-5.6s5.5 2.2 5.5 5.6M1.5 19c0-2.5 1.6-4.2 4-4.2M22.5 19c0-2.5-1.6-4.2-4-4.2"/></symbol>
+            <symbol id="i-tendencia" viewBox="0 0 24 24"><path d="M2 19l7-7 4 4 9-9M15 7h7v7"/></symbol>
+            <symbol id="i-seta" viewBox="0 0 24 24"><path d="M3 12h17M14 6l6 6-6 6"/></symbol>
+            <symbol id="i-diagonal" viewBox="0 0 24 24"><path d="M6 18L18 6M8 6h10v10"/></symbol>
+            <symbol id="i-play" viewBox="0 0 24 24"><path d="M10 8.2v7.6l6-3.8z" fill="currentColor"/></symbol>
+            <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="M14.8 14.8L21 21"/></symbol>
+            <symbol id="i-camadas" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+            <symbol id="i-engrenagem" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="6.6"/><circle cx="12" cy="12" r="8.4" stroke-width="2.6" stroke-dasharray="2.6 2.68"/></symbol>
+            <symbol id="i-infinito" viewBox="0 0 24 24"><path d="M12 12c-2.2-3-4.4-4.6-6.6-4.6a4.6 4.6 0 0 0 0 9.2c2.2 0 4.4-1.6 6.6-4.6s4.4-4.6 6.6-4.6a4.6 4.6 0 0 1 0 9.2c-2.2 0-4.4-1.6-6.6-4.6z"/></symbol>
+            <symbol id="i-alvo" viewBox="0 0 24 24"><circle cx="11" cy="13" r="8.5"/><circle cx="11" cy="13" r="5"/><circle cx="11" cy="13" r="1.6"/><path d="M11 13l9-9M17 4h3v3"/></symbol>
+            <symbol id="i-barras" viewBox="0 0 24 24"><path d="M4 21v-6h3.4v6zM10.3 21V10h3.4v11zM16.6 21V4H20v17z"/></symbol>
+            <symbol id="i-pessoa" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></symbol>
+            <symbol id="i-bandeira" viewBox="0 0 24 24"><path d="M5 22V3M5 4h13l-3 4.5 3 4.5H5"/></symbol>
+            <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+            <symbol id="i-estrela" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.2l-5.9 3.3 1.4-6.6-5-4.5 6.6-.7z" fill="currentColor"/></symbol>
+            <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M5 8l7 7 7-7"/></symbol>
+        </defs>
+    </svg>
+
     <a class="salto" href="#conteudo">Ir para o conteúdo</a>
+
     <header class="cabecalho">
-        <a class="marca" href="#origem">
+        <a class="marca" href="#inicio" aria-label="Daniel Brandão — início">
             <span class="marca__sinal" aria-hidden="true">DG</span>
             <span class="marca__nome">Daniel Brandão<small>Consultoria e estratégia</small></span>
         </a>
         <nav class="navegacao" aria-label="Navegação principal">
-            <a class="navegacao__inicio" href="#origem">Início</a>
+            <a href="#inicio" aria-current="page">Início</a>
             <a href="#sobre">Sobre</a>
             <a href="#solucoes">Soluções</a>
             <a href="#resultados">Resultados</a>
-            <a href="#perguntas">FAQ</a>
+            <a href="#faq">FAQ</a>
             <a href="#contato">Contato</a>
-            <a class="botao botao--contorno" href="#contato"><i class="simbolo simbolo--agenda" aria-hidden="true"></i> Contato <span class="seta-diagonal" aria-hidden="true"></span></a>
         </nav>
+        <a class="botao botao--contorno botao--agenda" href="#contato">
+            <svg class="icone" aria-hidden="true"><use href="#i-calendario"/></svg>
+            Agendar Consultoria
+            <svg class="icone icone--seta" aria-hidden="true"><use href="#i-seta"/></svg>
+        </a>
     </header>
+
     <main id="conteudo" tabindex="-1">
-        <div class="percurso">
-            <section class="capitulo abertura" id="origem" aria-labelledby="titulo-origem">
-                <div class="faixa-palco" aria-hidden="true"><i></i><i></i><i></i></div>
-                <div class="arte-marca arte-marca--abertura" aria-hidden="true">
-                    <div class="halo-marca"></div>
-                    <div class="estrado"><i></i><i></i><i></i></div>
-                    <div class="orbita-marca orbita-marca--traseira"></div>
-                    <div class="monograma">
-                        <span class="chapa" style="--fatia: 15"></span>
-                        <span class="chapa" style="--fatia: 14"></span>
-                        <span class="chapa" style="--fatia: 13"></span>
-                        <span class="chapa" style="--fatia: 12"></span>
-                        <span class="chapa" style="--fatia: 11"></span>
-                        <span class="chapa" style="--fatia: 10"></span>
-                        <span class="chapa" style="--fatia: 9"></span>
-                        <span class="chapa" style="--fatia: 8"></span>
-                        <span class="chapa" style="--fatia: 7"></span>
-                        <span class="chapa" style="--fatia: 6"></span>
-                        <span class="chapa" style="--fatia: 5"></span>
-                        <span class="chapa" style="--fatia: 4"></span>
-                        <span class="chapa" style="--fatia: 3"></span>
-                        <span class="chapa" style="--fatia: 2"></span>
-                        <span class="chapa" style="--fatia: 1"></span>
-                        <span class="chapa chapa--frente" style="--fatia: 0"><i></i><i></i></span>
-                        <span class="monograma__alternativo">DG</span>
+        <section class="secao abertura" id="inicio" style="--y0: 0; --altura: 305" aria-labelledby="titulo-inicio">
+            <div class="palco" style="--px: 190; --pw: 600; --py: 20; --ph: 270" aria-hidden="true">
+                <div class="cena">
+                    <svg class="arte" viewBox="0 0 853 305" focusable="false">
+                        <ellipse cx="468" cy="150" rx="300" ry="150" fill="url(#halo)"/>
+                        <rect x="0" y="34" width="78" height="270" fill="url(#fachada)" opacity=".75"/>
+                        <rect x="800" y="205" width="53" height="100" fill="url(#fachada)" opacity=".6"/>
+                        <g class="mostrador">
+                            <circle cx="468" cy="140" r="134"/>
+                            <circle class="mostrador__marcas" cx="468" cy="140" r="126"/>
+                            <circle cx="468" cy="140" r="117"/>
+                        </g>
+                        <g class="orbita orbita--tras" transform="rotate(-17 466 126)">
+                            <ellipse cx="466" cy="126" rx="208" ry="52"/>
+                            <ellipse class="orbita__fina" cx="470" cy="122" rx="190" ry="44"/>
+                        </g>
+                        <rect x="468.6" y="0" width="1.6" height="246" fill="url(#feixe)"/>
+                        <rect x="458" y="10" width="22" height="236" fill="url(#feixe)" opacity=".28" filter="url(#difuso)"/>
+                        <path class="fita" d="M-12 0C38 44 76 112 60 172C50 214 22 246-12 266L-12 238C14 222 34 198 41 168C52 118 26 62-12 30Z"/>
+                        <path class="fita fita--fina" d="M0 96C26 108 44 140 44 184C44 220 30 250 6 278L0 270C20 246 30 218 30 186C30 148 18 120 0 112Z"/>
+                        <path class="fita" d="M853 158C806 176 756 226 716 305L742 305C774 244 814 198 853 184Z"/>
+                        <path class="fita fita--fina" d="M853 52C834 82 820 132 826 200L840 202C834 146 842 98 853 76Z"/>
+                        <path class="fita fita--fina" d="M690 305C730 250 790 214 853 204L853 214C796 226 744 262 712 305Z"/>
+                        <path class="rocha" d="M646 238L660 224L667 228L679 210L688 219L695 212L715 238Z"/>
+                        <path class="rocha" d="M0 178L20 170L42 184L55 210L72 232L66 264L44 292L0 305Z"/>
+                        <path class="rocha rocha--clara" d="M20 170L42 184L32 214L12 220Z"/>
+                        <!--PEDESTAL_ABERTURA--><ellipse class="anel-luz anel-luz--fraco" cx="470" cy="266" rx="318" ry="27"/><path class="disco__lateral" d="M186 250A284 21 0 0 0 754 250L754 258A284 21 0 0 1 186 258Z"/><ellipse class="disco__tampo" cx="470" cy="250" rx="284" ry="21"/><path class="disco__aresta" d="M186 250A284 21 0 0 0 754 250"/><ellipse class="disco__sulco" cx="470" cy="250" rx="221.5" ry="16.4"/><ellipse class="anel-luz" cx="470" cy="258" rx="262" ry="19"/><path class="disco__lateral" d="M264 241A206 15.5 0 0 0 676 241L676 248A206 15.5 0 0 1 264 248Z"/><ellipse class="disco__tampo" cx="470" cy="241" rx="206" ry="15.5"/><path class="disco__aresta" d="M264 241A206 15.5 0 0 0 676 241"/><ellipse class="disco__sulco" cx="470" cy="241" rx="160.7" ry="12.1"/><path class="disco__lateral" d="M330 233A140 11 0 0 0 610 233L610 239A140 11 0 0 1 330 239Z"/><ellipse class="disco__tampo" cx="470" cy="233" rx="140" ry="11"/><path class="disco__aresta" d="M330 233A140 11 0 0 0 610 233"/><ellipse class="disco__sulco" cx="470" cy="233" rx="109.2" ry="8.6"/><path class="disco__lateral" d="M370 226A100 8 0 0 0 570 226L570 231A100 8 0 0 1 370 231Z"/><ellipse class="disco__tampo" cx="470" cy="226" rx="100" ry="8"/><path class="disco__aresta" d="M370 226A100 8 0 0 0 570 226"/><ellipse class="disco__sulco" cx="470" cy="226" rx="78.0" ry="6.2"/><rect class="reflexo" x="332.4" y="272" width="1.2" height="14.4"/><rect class="reflexo" x="589.8" y="272" width="1.6" height="25.1"/><rect class="reflexo" x="532.5" y="272" width="1.7" height="26.7"/><rect class="reflexo" x="337.2" y="272" width="0.7" height="18.1"/><rect class="reflexo" x="543.2" y="272" width="0.7" height="15.5"/><rect class="reflexo" x="476.2" y="272" width="2.0" height="23.0"/><rect class="reflexo" x="467.5" y="272" width="0.8" height="13.0"/><rect class="reflexo" x="552.6" y="272" width="2.2" height="25.0"/><rect class="reflexo" x="583.0" y="272" width="1.2" height="29.5"/><rect class="reflexo" x="343.3" y="272" width="2.2" height="29.6"/><rect class="reflexo" x="356.5" y="272" width="1.0" height="27.7"/><rect class="reflexo" x="606.3" y="272" width="1.9" height="23.1"/><rect class="reflexo" x="500.0" y="272" width="1.1" height="21.6"/><rect class="reflexo" x="483.0" y="272" width="1.9" height="19.0"/><rect class="reflexo" x="363.8" y="272" width="1.7" height="21.9"/><rect class="reflexo" x="341.3" y="272" width="0.6" height="28.8"/><rect class="reflexo" x="528.3" y="272" width="0.7" height="25.1"/><rect class="reflexo" x="417.0" y="272" width="0.9" height="12.2"/><rect class="reflexo" x="533.2" y="272" width="1.3" height="18.7"/><rect class="reflexo" x="498.5" y="272" width="0.9" height="16.8"/><rect class="reflexo" x="537.9" y="272" width="1.7" height="27.6"/><rect class="reflexo" x="338.0" y="272" width="0.8" height="24.9"/><rect class="reflexo" x="413.1" y="272" width="1.9" height="22.8"/><rect class="reflexo" x="590.0" y="272" width="0.8" height="14.3"/><rect class="reflexo" x="349.4" y="272" width="0.7" height="20.8"/><rect class="reflexo" x="567.1" y="272" width="0.8" height="12.0"/><use href="#faisca" transform="translate(470 271) scale(1.3)"/><use href="#faisca" transform="translate(600 262) scale(0.7)"/><use href="#faisca" transform="translate(330 262) scale(0.7)"/><use href="#faisca" transform="translate(520 248) scale(0.5)"/><!--/PEDESTAL_ABERTURA-->
+                    </svg>
+                    <div class="monograma monograma--abertura">
+                        <span class="letra letra--d pos" data-letra="D" style="--x: 287; --y: 24">D</span>
+                        <span class="letra letra--g pos" data-letra="G" style="--x: 436; --y: 66">G</span>
                     </div>
-                    <div class="orbita-marca orbita-marca--frontal"><i class="cintila"></i><i class="cintila"></i></div>
-                    <div class="orbita-marca orbita-marca--fina"></div>
-                    <div class="facho-marca"></div>
-                    <i class="cintila arte-marca__base"></i>
+                    <svg class="arte arte--frente" viewBox="0 0 853 305" focusable="false">
+                        <g class="orbita orbita--frente" transform="rotate(-17 466 126)">
+                            <path d="M258 126A208 52 0 0 0 674 126"/>
+                            <circle class="orbita__luz" r="2.6">
+                                <animateMotion dur="7s" repeatCount="indefinite" path="M258 126A208 52 0 0 0 674 126A208 52 0 0 0 258 126"/>
+                            </circle>
+                        </g>
+                        <use href="#faisca" transform="translate(302 196) scale(.9)"/>
+                        <use href="#faisca" transform="translate(640 66) scale(1.2)"/>
+                        <use href="#faisca" transform="translate(470 238) scale(1.4)"/>
+                        <use href="#faisca" transform="translate(410 98) scale(.5)"/>
+                        <use href="#faisca" transform="translate(560 150) scale(.45)"/>
+                    </svg>
+                    <div class="fagulhas"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
                 </div>
-                <div class="texto">
-                    <p class="rotulo">Consultoria e estratégia</p>
-                    <h1 id="titulo-origem">Direção estratégica para alcançar <em>resultados reais.</em></h1>
-                    <p class="introducao">Consultoria profissional para organizar a complexidade e dar direção ao próximo passo.</p>
-                    <div class="acoes">
-                        <a class="botao botao--principal" href="#solucoes">Conhecer soluções <span aria-hidden="true">→</span></a>
-                        <a class="atalho" href="#sobre"><i class="simbolo simbolo--explorar" aria-hidden="true"></i> Sobre Daniel</a>
+            </div>
+
+            <div class="texto texto--abertura pos" style="--x: 74; --y: 57; --w: 250">
+                <p class="rotulo rotulo--linha">Consultoria e estratégia</p>
+                <h1 id="titulo-inicio">Direção estratégica para alcançar <em>resultados reais.</em></h1>
+                <p class="introducao">Planejamento, gestão e execução para profissionais e empresas que buscam crescimento sustentável.</p>
+                <div class="acoes">
+                    <a class="botao botao--contorno botao--brilho" href="#solucoes">Conhecer soluções <svg class="icone icone--seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                    <a class="atalho" href="#sobre"><span class="atalho__circulo"><svg class="icone" aria-hidden="true"><use href="#i-play"/></svg></span>Ver apresentação</a>
+                </div>
+            </div>
+
+            <ul class="indicadores pos" style="--x: 712; --y: 62; --w: 109" aria-label="Indicadores">
+                <li><svg class="icone" aria-hidden="true"><use href="#i-calendario"/></svg><p><strong><span class="contador" style="--alvo: 5">5</span>+</strong>Anos de experiência</p></li>
+                <li><svg class="icone" aria-hidden="true"><use href="#i-pessoas"/></svg><p><strong><span class="contador" style="--alvo: 120">120</span>+</strong>Clientes atendidos</p></li>
+                <li><svg class="icone" aria-hidden="true"><use href="#i-tendencia"/></svg><p><strong><span class="contador" style="--alvo: 97">97</span>%</strong>Índice de satisfação</p></li>
+            </ul>
+
+            <a class="rolagem pos" href="#sobre" style="--x: 377; --y: 282; --w: 100">Role para explorar<svg class="icone" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+        </section>
+
+        <section class="secao sobre" id="sobre" style="--y0: 305; --altura: 143" aria-labelledby="titulo-sobre">
+            <div class="palco" style="--px: 20; --pw: 330; --py: 305; --ph: 143" aria-hidden="true">
+                <div class="cena">
+                    <svg class="arte" viewBox="0 305 853 143" focusable="false">
+                        <ellipse cx="200" cy="380" rx="170" ry="80" fill="url(#halo)"/>
+                        <rect x="20" y="300" width="90" height="150" fill="url(#fachada)" opacity=".7"/>
+                        <g class="anel-grande">
+                            <ellipse class="anel-grande__corpo" cx="560" cy="378" rx="332" ry="70" transform="rotate(-2 560 378)"/>
+                            <ellipse class="anel-grande__borda" cx="560" cy="378" rx="338" ry="76" transform="rotate(-2 560 378)"/>
+                            <ellipse class="anel-grande__borda anel-grande__borda--interna" cx="560" cy="378" rx="326" ry="64" transform="rotate(-2 560 378)"/>
+                        </g>
+                        <g class="espiral">
+                            <path class="fita" d="M118 330C150 306 262 304 300 326C312 334 300 344 286 344C250 330 160 330 130 346C116 352 108 340 118 330Z"/>
+                            <rect class="lamina" x="150" y="338" width="138" height="66" rx="3"/>
+                            <path class="montanhas" d="M156 398L176 382L188 390L206 366L222 380L238 360L256 378L270 370L286 392"/>
+                            <path class="fita" d="M104 372C140 346 270 348 312 372C326 382 312 394 296 392C256 376 162 376 124 394C108 402 96 384 104 372Z"/>
+                            <path class="fita" d="M92 418C134 390 286 392 330 418C344 428 328 440 312 438C266 422 156 422 112 440C96 446 84 430 92 418Z"/>
+                        </g>
+                        <path class="trilha" d="M648 300C604 304 560 330 574 352C588 372 650 362 662 381C676 400 642 412 600 422C556 432 512 442 470 448"/>
+                        <path class="trilha trilha--brilho" pathLength="100" d="M648 300C604 304 560 330 574 352C588 372 650 362 662 381C676 400 642 412 600 422C556 432 512 442 470 448"/>
+                        <path class="linha-tempo" d="M614 308V416M614 416H646"/>
+                        <g class="marcos">
+                            <circle cx="614" cy="314" r="3.4"/><circle cx="614" cy="349" r="3.4"/><circle cx="662" cy="381" r="3.4"/><circle cx="614" cy="398" r="3.4"/>
+                        </g>
+                        <use href="#faisca" transform="translate(240 352) scale(.7)"/>
+                        <use href="#faisca" transform="translate(842 360) scale(.8)"/>
+                        <use href="#faisca" transform="translate(500 446) scale(.6)"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="texto pos" style="--x: 329; --y: 317; --w: 200">
+                <p class="rotulo">01 <span aria-hidden="true">—</span> Sobre Daniel</p>
+                <h2 id="titulo-sobre">Identidade, <em>propósito e visão.</em></h2>
+                <p class="introducao">Mais do que consultoria, uma trajetória construída com estratégia, execução e resultados reais.</p>
+            </div>
+
+            <ol class="trajetoria" aria-label="Trajetória">
+                <li class="pos" style="--x: 637; --y: 307"><strong>2019</strong>O início da jornada<br>em estratégia e gestão.</li>
+                <li class="pos" style="--x: 647; --y: 340"><strong>2021</strong>Consolidação da metodologia<br>e primeiros grandes resultados.</li>
+                <li class="pos" style="--x: 686; --y: 373"><strong>2024</strong>Expansão da consultoria e<br>atuação em diversos segmentos.</li>
+                <li class="pos" style="--x: 651; --y: 405"><strong>2026</strong>Foco em crescimento sustentável<br>e alta performance.</li>
+            </ol>
+        </section>
+
+        <section class="secao solucoes" id="solucoes" style="--y0: 448; --altura: 137" aria-labelledby="titulo-solucoes">
+            <div class="palco" style="--px: 200; --pw: 620; --py: 448; --ph: 137" aria-hidden="true">
+                <div class="cena">
+                    <svg class="arte" viewBox="0 448 853 137" focusable="false">
+                        <ellipse cx="505" cy="535" rx="320" ry="70" fill="url(#halo)"/>
+                        <path class="fita" d="M760 452C800 446 836 456 853 470L853 486C830 472 800 466 770 468Z"/>
+                        <path class="fita fita--fina" d="M0 560C40 548 90 552 130 570L126 578C90 562 44 560 0 570Z"/>
+                        <!--PLATAFORMA_SOLUCOES--><path class="disco__lateral" d="M203 548A302 31 0 0 0 807 548L807 557A302 31 0 0 1 203 557Z"/><ellipse class="disco__tampo" cx="505" cy="548" rx="302" ry="31"/><path class="disco__aresta" d="M203 548A302 31 0 0 0 807 548"/><ellipse class="disco__sulco" cx="505" cy="548" rx="235.6" ry="24.2"/><ellipse class="anel-luz" cx="505" cy="546" rx="272" ry="26"/><ellipse class="anel-luz anel-luz--fraco" cx="505" cy="544" rx="240" ry="22"/><ellipse class="anel-luz" cx="505" cy="542" rx="206" ry="18"/><path class="disco__lateral" d="M329 538A176 14 0 0 0 681 538L681 544A176 14 0 0 1 329 544Z"/><ellipse class="disco__tampo" cx="505" cy="538" rx="176" ry="14"/><path class="disco__aresta" d="M329 538A176 14 0 0 0 681 538"/><ellipse class="disco__sulco" cx="505" cy="538" rx="137.3" ry="10.9"/><use href="#faisca" transform="translate(300 560) scale(0.8)"/><use href="#faisca" transform="translate(700 556) scale(0.7)"/><!--/PLATAFORMA_SOLUCOES-->
+                        <use href="#faisca" transform="translate(262 556) scale(.9)"/>
+                        <use href="#faisca" transform="translate(760 540) scale(.7)"/>
+                        <use href="#faisca" transform="translate(505 582) scale(1.1)"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="texto pos" style="--x: 56; --y: 456; --w: 190">
+                <p class="rotulo">02 <span aria-hidden="true">—</span> Soluções</p>
+                <h2 id="titulo-solucoes">Serviços que<br>estruturam o <em>seu crescimento.</em></h2>
+                <p class="introducao">Um ciclo completo, da análise<br>à evolução contínua.</p>
+            </div>
+
+            <div class="cartoes">
+                <details class="cartao pos" name="solucao" style="--x: 262; --y: 462; --w: 112; --giro: 22deg; --rolar: 5deg">
+                    <summary><svg class="icone" aria-hidden="true"><use href="#i-lupa"/></svg>Diagnóstico</summary>
+                    <p>Leitura do cenário atual, dos desafios e das oportunidades.</p>
+                </details>
+                <details class="cartao pos" name="solucao" style="--x: 384; --y: 458; --w: 110; --giro: 8deg; --rolar: 2deg">
+                    <summary><svg class="icone" aria-hidden="true"><use href="#i-camadas"/></svg>Planejamento</summary>
+                    <p>Prioridades, metas e um plano de ação claro para cada etapa.</p>
+                </details>
+                <details class="cartao pos" name="solucao" style="--x: 508; --y: 456; --w: 112; --giro: -10deg; --rolar: -3deg">
+                    <summary><svg class="icone" aria-hidden="true"><use href="#i-engrenagem"/></svg>Execução</summary>
+                    <p>Implementação organizada, com responsáveis e prazos definidos.</p>
+                </details>
+                <details class="cartao pos" name="solucao" style="--x: 632; --y: 452; --w: 116; --giro: -22deg; --rolar: -5deg">
+                    <summary><svg class="icone" aria-hidden="true"><use href="#i-infinito"/></svg>Acompanhamento</summary>
+                    <p>Revisões periódicas para ajustar a rota e sustentar a evolução.</p>
+                </details>
+            </div>
+        </section>
+
+        <section class="secao metodologia" id="metodologia" style="--y0: 585; --altura: 110" aria-labelledby="titulo-metodologia">
+            <div class="palco" style="--px: 190; --pw: 663; --py: 590; --ph: 100" aria-hidden="true">
+                <div class="cena">
+                    <svg class="arte ondas" viewBox="0 585 853 110" focusable="false">
+                        <ellipse cx="520" cy="640" rx="330" ry="50" fill="url(#halo)" opacity=".7"/>
+                        <!--ONDAS--><g class="ondas__feixe">
+<path d="M195.0 603.5C198.7 605.6 209.7 613.7 217.0 616.0C224.3 618.3 231.7 617.1 239.0 617.5C246.3 617.9 253.7 617.5 261.0 618.4C268.3 619.3 275.7 621.3 283.0 622.9C290.3 624.4 297.7 627.2 305.0 627.5C312.3 627.9 319.7 625.7 327.0 625.0C334.3 624.3 341.7 623.7 349.0 623.3C356.3 623.0 363.7 623.0 371.0 623.2C378.3 623.3 385.7 623.8 393.0 624.4C400.3 624.9 407.7 625.7 415.0 626.4C422.3 627.1 429.7 628.0 437.0 628.5C444.3 629.0 451.7 629.6 459.0 629.5C466.3 629.4 473.7 628.4 481.0 627.8C488.3 627.2 495.7 626.5 503.0 625.9C510.3 625.3 517.7 624.6 525.0 624.2C532.3 623.8 539.7 623.5 547.0 623.5C554.3 623.5 561.7 623.7 569.0 624.1C576.3 624.5 583.7 625.5 591.0 626.0C598.3 626.5 605.7 627.3 613.0 627.3C620.3 627.4 627.7 626.5 635.0 626.2C642.3 626.0 649.7 625.9 657.0 625.9C664.3 626.0 671.7 626.1 679.0 626.2C686.3 626.4 693.7 626.5 701.0 626.7C708.3 626.9 715.7 627.3 723.0 627.2C730.3 627.1 737.7 627.9 745.0 626.3C752.3 624.8 759.7 621.7 767.0 617.8C774.3 614.0 781.7 608.1 789.0 603.2C796.3 598.4 803.7 593.2 811.0 588.6C818.3 584.1 825.7 579.9 833.0 575.8C840.3 571.7 851.3 566.1 855.0 564.1" stroke-width="0.68" opacity="0.35"/>
+<path d="M195.0 603.4C198.7 605.6 209.7 613.9 217.0 616.8C224.3 619.6 231.7 619.3 239.0 620.4C246.3 621.6 253.7 622.6 261.0 623.8C268.3 625.1 275.7 626.8 283.0 628.0C290.3 629.1 297.7 630.6 305.0 630.7C312.3 630.8 319.7 629.3 327.0 628.5C334.3 627.7 341.7 626.8 349.0 626.0C356.3 625.2 363.7 624.4 371.0 624.0C378.3 623.6 385.7 623.4 393.0 623.5C400.3 623.6 407.7 624.1 415.0 624.7C422.3 625.4 429.7 626.5 437.0 627.2C444.3 628.0 451.7 628.9 459.0 629.1C466.3 629.4 473.7 628.9 481.0 628.9C488.3 628.8 495.7 628.9 503.0 628.9C510.3 628.9 517.7 628.9 525.0 628.8C532.3 628.7 539.7 628.5 547.0 628.3C554.3 628.1 561.7 627.8 569.0 627.8C576.3 627.7 583.7 627.9 591.0 627.9C598.3 627.8 605.7 628.1 613.0 627.7C620.3 627.3 627.7 625.9 635.0 625.3C642.3 624.7 649.7 624.2 657.0 624.1C664.3 624.0 671.7 624.2 679.0 624.6C686.3 625.0 693.7 625.7 701.0 626.4C708.3 627.0 715.7 628.2 723.0 628.6C730.3 629.0 737.7 630.0 745.0 628.8C752.3 627.6 759.7 624.7 767.0 621.5C774.3 618.3 781.7 614.1 789.0 609.8C796.3 605.6 803.7 600.8 811.0 596.0C818.3 591.2 825.7 585.9 833.0 581.0C840.3 576.0 851.3 568.9 855.0 566.5" stroke-width="0.53" opacity="0.42"/>
+<path d="M195.0 609.1C198.7 611.2 209.7 618.8 217.0 621.2C224.3 623.7 231.7 623.0 239.0 623.8C246.3 624.7 253.7 625.3 261.0 626.3C268.3 627.2 275.7 628.7 283.0 629.6C290.3 630.5 297.7 631.7 305.0 631.7C312.3 631.8 319.7 630.6 327.0 629.9C334.3 629.2 341.7 628.3 349.0 627.6C356.3 627.0 363.7 626.2 371.0 625.7C378.3 625.3 385.7 625.0 393.0 625.1C400.3 625.1 407.7 625.5 415.0 626.0C422.3 626.6 429.7 627.6 437.0 628.2C444.3 628.9 451.7 629.7 459.0 629.9C466.3 630.2 473.7 629.8 481.0 629.9C488.3 629.9 495.7 630.1 503.0 630.2C510.3 630.2 517.7 630.3 525.0 630.3C532.3 630.2 539.7 630.0 547.0 629.9C554.3 629.7 561.7 629.4 569.0 629.3C576.3 629.2 583.7 629.2 591.0 629.1C598.3 629.1 605.7 629.3 613.0 628.8C620.3 628.4 627.7 627.2 635.0 626.6C642.3 626.1 649.7 625.6 657.0 625.5C664.3 625.4 671.7 625.6 679.0 625.9C686.3 626.3 693.7 627.0 701.0 627.6C708.3 628.2 715.7 629.3 723.0 629.7C730.3 630.0 737.7 631.0 745.0 629.8C752.3 628.6 759.7 625.6 767.0 622.6C774.3 619.7 781.7 615.9 789.0 612.0C796.3 608.2 803.7 603.8 811.0 599.3C818.3 594.8 825.7 589.8 833.0 585.2C840.3 580.5 851.3 573.7 855.0 571.5" stroke-width="0.37" opacity="0.49"/>
+<path d="M195.0 622.0C198.7 623.3 209.7 629.1 217.0 630.0C224.3 630.8 231.7 628.1 239.0 627.2C246.3 626.3 253.7 624.5 261.0 624.4C268.3 624.3 275.7 625.8 283.0 626.8C290.3 627.7 297.7 629.7 305.0 630.0C312.3 630.4 319.7 629.0 327.0 628.8C334.3 628.5 341.7 628.3 349.0 628.3C356.3 628.4 363.7 628.6 371.0 628.9C378.3 629.1 385.7 629.6 393.0 630.0C400.3 630.3 407.7 630.8 415.0 631.1C422.3 631.4 429.7 631.8 437.0 631.9C444.3 632.1 451.7 632.3 459.0 632.0C466.3 631.8 473.7 631.1 481.0 630.6C488.3 630.1 495.7 629.4 503.0 628.9C510.3 628.5 517.7 627.9 525.0 627.7C532.3 627.4 539.7 627.3 547.0 627.4C554.3 627.5 561.7 627.9 569.0 628.3C576.3 628.7 583.7 629.5 591.0 629.9C598.3 630.4 605.7 630.9 613.0 631.1C620.3 631.3 627.7 630.9 635.0 630.9C642.3 630.9 649.7 630.9 657.0 630.9C664.3 630.9 671.7 630.9 679.0 630.8C686.3 630.7 693.7 630.6 701.0 630.4C708.3 630.3 715.7 630.4 723.0 630.1C730.3 629.8 737.7 630.2 745.0 628.6C752.3 627.0 759.7 623.9 767.0 620.6C774.3 617.3 781.7 612.6 789.0 608.8C796.3 605.0 803.7 601.2 811.0 597.9C818.3 594.6 825.7 591.8 833.0 588.8C840.3 585.8 851.3 581.6 855.0 580.2" stroke-width="0.40" opacity="0.56"/>
+<path d="M195.0 631.0C198.7 632.1 209.7 637.4 217.0 637.6C224.3 637.9 231.7 634.3 239.0 632.6C246.3 630.8 253.7 627.9 261.0 627.1C268.3 626.2 275.7 626.9 283.0 627.4C290.3 627.8 297.7 629.8 305.0 630.0C312.3 630.2 319.7 628.9 327.0 628.6C334.3 628.4 341.7 628.4 349.0 628.6C356.3 628.9 363.7 629.5 371.0 630.0C378.3 630.6 385.7 631.5 393.0 632.0C400.3 632.6 407.7 633.3 415.0 633.6C422.3 634.0 429.7 634.2 437.0 634.2C444.3 634.3 451.7 634.2 459.0 633.9C466.3 633.6 473.7 633.0 481.0 632.4C488.3 631.8 495.7 630.9 503.0 630.1C510.3 629.4 517.7 628.6 525.0 628.1C532.3 627.6 539.7 627.3 547.0 627.3C554.3 627.3 561.7 627.7 569.0 628.2C576.3 628.7 583.7 629.6 591.0 630.2C598.3 630.9 605.7 631.5 613.0 631.9C620.3 632.4 627.7 632.5 635.0 632.7C642.3 633.0 649.7 633.5 657.0 633.7C664.3 633.9 671.7 634.0 679.0 633.9C686.3 633.9 693.7 633.5 701.0 633.2C708.3 632.9 715.7 632.6 723.0 632.0C730.3 631.3 737.7 631.3 745.0 629.5C752.3 627.6 759.7 624.3 767.0 620.8C774.3 617.3 781.7 612.4 789.0 608.6C796.3 604.8 803.7 600.9 811.0 598.0C818.3 595.0 825.7 593.0 833.0 590.8C840.3 588.6 851.3 585.7 855.0 584.7" stroke-width="0.41" opacity="0.64"/>
+<path d="M195.0 632.1C198.7 633.6 209.7 640.0 217.0 641.1C224.3 642.3 231.7 640.0 239.0 639.0C246.3 638.1 253.7 636.5 261.0 635.6C268.3 634.7 275.7 633.9 283.0 633.5C290.3 633.1 297.7 633.5 305.0 633.1C312.3 632.7 319.7 631.8 327.0 631.2C334.3 630.6 341.7 629.9 349.0 629.6C356.3 629.2 363.7 629.0 371.0 629.0C378.3 629.1 385.7 629.4 393.0 629.9C400.3 630.3 407.7 631.1 415.0 631.7C422.3 632.3 429.7 633.1 437.0 633.5C444.3 634.0 451.7 634.4 459.0 634.6C466.3 634.9 473.7 635.0 481.0 635.0C488.3 635.0 495.7 634.9 503.0 634.7C510.3 634.4 517.7 633.9 525.0 633.4C532.3 633.0 539.7 632.3 547.0 631.8C554.3 631.4 561.7 630.9 569.0 630.7C576.3 630.5 583.7 630.7 591.0 630.7C598.3 630.8 605.7 631.1 613.0 631.1C620.3 631.2 627.7 630.8 635.0 630.9C642.3 631.0 649.7 631.3 657.0 631.7C664.3 632.1 671.7 632.8 679.0 633.2C686.3 633.7 693.7 634.3 701.0 634.6C708.3 634.9 715.7 635.3 723.0 635.0C730.3 634.8 737.7 634.7 745.0 633.1C752.3 631.4 759.7 628.0 767.0 625.0C774.3 621.9 781.7 618.3 789.0 614.6C796.3 610.9 803.7 606.5 811.0 602.8C818.3 599.1 825.7 595.6 833.0 592.4C840.3 589.3 851.3 585.3 855.0 583.9" stroke-width="0.82" opacity="0.71"/>
+<path d="M195.0 639.5C198.7 640.0 209.7 643.1 217.0 642.4C224.3 641.7 231.7 637.5 239.0 635.3C246.3 633.1 253.7 630.1 261.0 629.3C268.3 628.5 275.7 629.9 283.0 630.5C290.3 631.0 297.7 632.3 305.0 632.8C312.3 633.2 319.7 632.9 327.0 633.1C334.3 633.3 341.7 633.8 349.0 634.2C356.3 634.5 363.7 635.0 371.0 635.3C378.3 635.6 385.7 635.9 393.0 636.0C400.3 636.0 407.7 635.9 415.0 635.7C422.3 635.5 429.7 635.2 437.0 634.9C444.3 634.6 451.7 634.4 459.0 634.0C466.3 633.7 473.7 633.1 481.0 632.7C488.3 632.2 495.7 631.7 503.0 631.4C510.3 631.1 517.7 631.0 525.0 631.0C532.3 631.1 539.7 631.4 547.0 631.7C554.3 632.1 561.7 632.7 569.0 633.1C576.3 633.6 583.7 634.1 591.0 634.5C598.3 634.9 605.7 635.1 613.0 635.3C620.3 635.5 627.7 635.8 635.0 635.8C642.3 635.9 649.7 635.9 657.0 635.7C664.3 635.5 671.7 635.1 679.0 634.7C686.3 634.3 693.7 633.7 701.0 633.3C708.3 632.9 715.7 632.8 723.0 632.3C730.3 631.9 737.7 632.1 745.0 630.6C752.3 629.1 759.7 625.9 767.0 623.3C774.3 620.7 781.7 617.4 789.0 615.0C796.3 612.6 803.7 610.6 811.0 608.6C818.3 606.7 825.7 605.2 833.0 603.4C840.3 601.5 851.3 598.4 855.0 597.5" stroke-width="0.84" opacity="0.78"/>
+<path d="M195.0 637.8C198.7 639.0 209.7 644.3 217.0 645.2C224.3 646.1 231.7 643.9 239.0 643.2C246.3 642.5 253.7 641.8 261.0 641.1C268.3 640.4 275.7 639.8 283.0 639.1C290.3 638.4 297.7 637.5 305.0 637.0C312.3 636.6 319.7 636.8 327.0 636.4C334.3 636.1 341.7 635.4 349.0 634.8C356.3 634.2 363.7 633.4 371.0 632.9C378.3 632.4 385.7 631.9 393.0 631.8C400.3 631.6 407.7 631.7 415.0 631.9C422.3 632.2 429.7 632.8 437.0 633.2C444.3 633.6 451.7 634.1 459.0 634.6C466.3 635.0 473.7 635.6 481.0 636.1C488.3 636.6 495.7 637.3 503.0 637.7C510.3 638.1 517.7 638.5 525.0 638.5C532.3 638.6 539.7 638.3 547.0 637.9C554.3 637.6 561.7 636.9 569.0 636.3C576.3 635.8 583.7 635.1 591.0 634.6C598.3 634.2 605.7 633.9 613.0 633.5C620.3 633.1 627.7 632.5 635.0 632.2C642.3 631.9 649.7 631.7 657.0 631.8C664.3 631.9 671.7 632.3 679.0 632.8C686.3 633.2 693.7 634.0 701.0 634.6C708.3 635.2 715.7 636.2 723.0 636.4C730.3 636.6 737.7 636.8 745.0 635.6C752.3 634.4 759.7 631.2 767.0 629.1C774.3 627.0 781.7 625.6 789.0 623.2C796.3 620.7 803.7 617.7 811.0 614.5C818.3 611.3 825.7 607.3 833.0 603.8C840.3 600.3 851.3 595.3 855.0 593.6" stroke-width="0.49" opacity="0.85"/>
+<path d="M195.0 647.8C198.7 648.7 209.7 653.0 217.0 653.0C224.3 653.0 231.7 649.7 239.0 647.9C246.3 646.2 253.7 643.9 261.0 642.4C268.3 640.9 275.7 639.7 283.0 638.7C290.3 637.7 297.7 637.0 305.0 636.5C312.3 636.1 319.7 636.3 327.0 636.1C334.3 635.9 341.7 635.5 349.0 635.3C356.3 635.1 363.7 634.8 371.0 634.7C378.3 634.6 385.7 634.6 393.0 634.7C400.3 634.7 407.7 635.0 415.0 635.2C422.3 635.4 429.7 635.7 437.0 635.9C444.3 636.1 451.7 636.2 459.0 636.5C466.3 636.7 473.7 637.2 481.0 637.5C488.3 637.8 495.7 638.1 503.0 638.2C510.3 638.3 517.7 638.3 525.0 638.1C532.3 637.9 539.7 637.5 547.0 637.2C554.3 636.9 561.7 636.4 569.0 636.0C576.3 635.7 583.7 635.4 591.0 635.1C598.3 634.9 605.7 634.8 613.0 634.8C620.3 634.7 627.7 634.7 635.0 634.8C642.3 634.8 649.7 635.1 657.0 635.3C664.3 635.6 671.7 636.0 679.0 636.4C686.3 636.7 693.7 637.1 701.0 637.4C708.3 637.6 715.7 638.0 723.0 637.8C730.3 637.5 737.7 637.4 745.0 635.9C752.3 634.3 759.7 631.0 767.0 628.7C774.3 626.4 781.7 624.6 789.0 622.2C796.3 619.8 803.7 616.9 811.0 614.3C818.3 611.6 825.7 608.9 833.0 606.4C840.3 603.9 851.3 600.5 855.0 599.3" stroke-width="0.50" opacity="0.78"/>
+<path d="M195.0 651.9C198.7 652.1 209.7 654.2 217.0 653.1C224.3 652.1 231.7 647.9 239.0 645.7C246.3 643.4 253.7 640.9 261.0 639.7C268.3 638.5 275.7 638.9 283.0 638.5C290.3 638.2 297.7 637.6 305.0 637.6C312.3 637.7 319.7 638.6 327.0 639.0C334.3 639.3 341.7 639.6 349.0 639.7C356.3 639.8 363.7 639.7 371.0 639.5C378.3 639.3 385.7 638.8 393.0 638.4C400.3 638.0 407.7 637.4 415.0 637.0C422.3 636.6 429.7 636.2 437.0 636.0C444.3 635.8 451.7 635.6 459.0 635.6C466.3 635.6 473.7 635.8 481.0 636.0C488.3 636.2 495.7 636.6 503.0 636.9C510.3 637.3 517.7 637.8 525.0 638.2C532.3 638.6 539.7 639.0 547.0 639.2C554.3 639.4 561.7 639.4 569.0 639.3C576.3 639.3 583.7 638.9 591.0 638.6C598.3 638.4 605.7 638.0 613.0 637.8C620.3 637.7 627.7 637.9 635.0 637.7C642.3 637.6 649.7 637.3 657.0 637.0C664.3 636.8 671.7 636.5 679.0 636.3C686.3 636.1 693.7 636.0 701.0 635.9C708.3 635.9 715.7 636.3 723.0 636.1C730.3 636.0 737.7 636.2 745.0 635.0C752.3 633.8 759.7 630.6 767.0 629.0C774.3 627.4 781.7 626.5 789.0 625.3C796.3 624.0 803.7 623.2 811.0 621.6C818.3 620.1 825.7 618.2 833.0 616.2C840.3 614.2 851.3 610.7 855.0 609.6" stroke-width="0.64" opacity="0.71"/>
+<path d="M195.0 661.9C198.7 661.7 209.7 662.5 217.0 660.4C224.3 658.3 231.7 652.9 239.0 649.5C246.3 646.1 253.7 642.0 261.0 640.1C268.3 638.1 275.7 638.2 283.0 637.7C290.3 637.2 297.7 636.9 305.0 637.1C312.3 637.3 319.7 638.2 327.0 638.7C334.3 639.3 341.7 640.1 349.0 640.6C356.3 641.1 363.7 641.6 371.0 641.8C378.3 642.0 385.7 642.0 393.0 641.8C400.3 641.5 407.7 641.0 415.0 640.5C422.3 640.0 429.7 639.2 437.0 638.6C444.3 638.1 451.7 637.6 459.0 637.3C466.3 637.0 473.7 637.1 481.0 637.0C488.3 636.9 495.7 636.8 503.0 636.9C510.3 637.0 517.7 637.1 525.0 637.4C532.3 637.6 539.7 638.0 547.0 638.4C554.3 638.7 561.7 639.1 569.0 639.3C576.3 639.4 583.7 639.4 591.0 639.4C598.3 639.5 605.7 639.3 613.0 639.5C620.3 639.7 627.7 640.4 635.0 640.6C642.3 640.8 649.7 640.9 657.0 640.7C664.3 640.6 671.7 640.2 679.0 639.8C686.3 639.4 693.7 638.7 701.0 638.3C708.3 637.8 715.7 637.6 723.0 637.1C730.3 636.5 737.7 636.3 745.0 634.9C752.3 633.4 759.7 630.1 767.0 628.3C774.3 626.5 781.7 625.3 789.0 624.2C796.3 623.2 803.7 622.7 811.0 621.9C818.3 621.1 825.7 620.6 833.0 619.6C840.3 618.7 851.3 616.9 855.0 616.3" stroke-width="0.62" opacity="0.64"/>
+<path d="M195.0 664.5C198.7 664.7 209.7 667.2 217.0 666.1C224.3 665.0 231.7 660.7 239.0 658.0C246.3 655.4 253.7 652.3 261.0 650.0C268.3 647.7 275.7 645.7 283.0 644.0C290.3 642.3 297.7 640.4 305.0 639.8C312.3 639.2 319.7 640.4 327.0 640.5C334.3 640.5 341.7 640.5 349.0 640.4C356.3 640.3 363.7 640.0 371.0 639.8C378.3 639.6 385.7 639.3 393.0 639.2C400.3 639.0 407.7 638.9 415.0 638.8C422.3 638.7 429.7 638.6 437.0 638.6C444.3 638.6 451.7 638.4 459.0 638.8C466.3 639.1 473.7 640.0 481.0 640.6C488.3 641.1 495.7 641.7 503.0 642.1C510.3 642.5 517.7 642.7 525.0 642.8C532.3 642.8 539.7 642.6 547.0 642.2C554.3 641.9 561.7 641.3 569.0 640.8C576.3 640.3 583.7 639.5 591.0 639.1C598.3 638.6 605.7 638.2 613.0 638.1C620.3 638.0 627.7 638.3 635.0 638.5C642.3 638.7 649.7 638.9 657.0 639.1C664.3 639.4 671.7 639.7 679.0 640.0C686.3 640.3 693.7 640.6 701.0 640.8C708.3 641.0 715.7 641.4 723.0 641.1C730.3 640.8 737.7 640.3 745.0 638.9C752.3 637.5 759.7 634.0 767.0 632.4C774.3 630.8 781.7 630.5 789.0 629.2C796.3 627.9 803.7 626.3 811.0 624.6C818.3 622.9 825.7 620.9 833.0 619.1C840.3 617.3 851.3 614.8 855.0 614.0" stroke-width="0.45" opacity="0.56"/>
+<path d="M195.0 672.8C198.7 672.2 209.7 671.8 217.0 669.1C224.3 666.4 231.7 660.3 239.0 656.4C246.3 652.4 253.7 647.9 261.0 645.5C268.3 643.0 275.7 642.5 283.0 641.5C290.3 640.5 297.7 639.3 305.0 639.4C312.3 639.4 319.7 641.0 327.0 641.7C334.3 642.5 341.7 643.4 349.0 643.9C356.3 644.5 363.7 644.9 371.0 645.1C378.3 645.2 385.7 645.0 393.0 644.6C400.3 644.2 407.7 643.4 415.0 642.7C422.3 642.0 429.7 641.0 437.0 640.4C444.3 639.7 451.7 639.0 459.0 638.8C466.3 638.6 473.7 639.0 481.0 639.1C488.3 639.3 495.7 639.4 503.0 639.7C510.3 639.9 517.7 640.3 525.0 640.7C532.3 641.1 539.7 641.6 547.0 641.9C554.3 642.2 561.7 642.4 569.0 642.5C576.3 642.5 583.7 642.2 591.0 642.0C598.3 641.9 605.7 641.4 613.0 641.6C620.3 641.7 627.7 642.7 635.0 642.9C642.3 643.2 649.7 643.2 657.0 643.1C664.3 642.9 671.7 642.5 679.0 642.1C686.3 641.7 693.7 641.1 701.0 640.6C708.3 640.2 715.7 640.0 723.0 639.4C730.3 638.8 737.7 638.4 745.0 637.0C752.3 635.6 759.7 632.3 767.0 631.0C774.3 629.6 781.7 629.4 789.0 629.1C796.3 628.7 803.7 629.0 811.0 628.8C818.3 628.6 825.7 628.5 833.0 628.0C840.3 627.5 851.3 626.2 855.0 625.8" stroke-width="0.51" opacity="0.49"/>
+<path d="M195.0 681.5C198.7 680.7 209.7 680.0 217.0 676.7C224.3 673.5 231.7 666.7 239.0 662.0C246.3 657.3 253.7 651.8 261.0 648.6C268.3 645.3 275.7 643.9 283.0 642.4C290.3 640.9 297.7 639.6 305.0 639.5C312.3 639.4 319.7 640.9 327.0 641.7C334.3 642.5 341.7 643.4 349.0 644.2C356.3 644.9 363.7 645.6 371.0 646.0C378.3 646.4 385.7 646.5 393.0 646.4C400.3 646.2 407.7 645.7 415.0 645.0C422.3 644.4 429.7 643.3 437.0 642.6C444.3 641.8 451.7 641.0 459.0 640.7C466.3 640.5 473.7 641.0 481.0 641.1C488.3 641.1 495.7 641.1 503.0 641.1C510.3 641.2 517.7 641.3 525.0 641.4C532.3 641.5 539.7 641.8 547.0 642.0C554.3 642.1 561.7 642.4 569.0 642.5C576.3 642.5 583.7 642.3 591.0 642.2C598.3 642.2 605.7 641.9 613.0 642.3C620.3 642.7 627.7 644.0 635.0 644.5C642.3 645.1 649.7 645.5 657.0 645.6C664.3 645.7 671.7 645.5 679.0 645.1C686.3 644.8 693.7 644.1 701.0 643.4C708.3 642.8 715.7 642.3 723.0 641.4C730.3 640.5 737.7 639.7 745.0 638.1C752.3 636.4 759.7 632.9 767.0 631.4C774.3 629.9 781.7 629.6 789.0 629.2C796.3 628.8 803.7 628.9 811.0 629.0C818.3 629.1 825.7 629.6 833.0 629.8C840.3 629.9 851.3 629.8 855.0 629.8" stroke-width="0.50" opacity="0.42"/>
+<path d="M195.0 681.0C198.7 680.1 209.7 679.0 217.0 675.9C224.3 672.9 231.7 666.8 239.0 662.8C246.3 658.8 253.7 654.6 261.0 651.9C268.3 649.2 275.7 648.2 283.0 646.7C290.3 645.1 297.7 642.8 305.0 642.6C312.3 642.5 319.7 644.8 327.0 645.7C334.3 646.6 341.7 647.4 349.0 647.8C356.3 648.2 363.7 648.3 371.0 648.1C378.3 647.8 385.7 647.1 393.0 646.4C400.3 645.7 407.7 644.6 415.0 643.7C422.3 642.8 429.7 641.7 437.0 641.0C444.3 640.4 451.7 639.8 459.0 639.8C466.3 639.8 473.7 640.6 481.0 641.1C488.3 641.7 495.7 642.4 503.0 643.1C510.3 643.8 517.7 644.7 525.0 645.3C532.3 646.0 539.7 646.6 547.0 646.8C554.3 647.1 561.7 647.1 569.0 646.7C576.3 646.4 583.7 645.5 591.0 644.9C598.3 644.4 605.7 643.5 613.0 643.4C620.3 643.3 627.7 644.3 635.0 644.4C642.3 644.5 649.7 644.3 657.0 644.1C664.3 643.8 671.7 643.4 679.0 643.1C686.3 642.7 693.7 642.4 701.0 642.1C708.3 641.9 715.7 642.1 723.0 641.7C730.3 641.3 737.7 641.0 745.0 639.8C752.3 638.6 759.7 635.3 767.0 634.7C774.3 634.0 781.7 635.4 789.0 636.0C796.3 636.5 803.7 637.6 811.0 637.8C818.3 638.0 825.7 637.6 833.0 637.0C840.3 636.4 851.3 634.8 855.0 634.3" stroke-width="0.47" opacity="0.35"/>
+</g>
+<path class="ondas__eixo" d="M195.0 668.0C202.5 661.3 224.2 632.3 240.0 628.0C255.8 623.7 274.2 640.8 290.0 642.0C305.8 643.2 316.7 637.3 335.0 635.0C353.3 632.7 378.8 628.0 400.0 628.0C421.2 628.0 441.2 632.7 462.0 635.0C482.8 637.3 503.7 642.0 525.0 642.0C546.3 642.0 568.3 637.3 590.0 635.0C611.7 632.7 633.7 628.0 655.0 628.0C676.3 628.0 697.2 636.0 718.0 635.0C738.8 634.0 757.5 628.2 780.0 622.0C802.5 615.8 840.8 602.0 853.0 598.0"/>
+<path class="ondas__pulso" pathLength="100" d="M195.0 668.0C202.5 661.3 224.2 632.3 240.0 628.0C255.8 623.7 274.2 640.8 290.0 642.0C305.8 643.2 316.7 637.3 335.0 635.0C353.3 632.7 378.8 628.0 400.0 628.0C421.2 628.0 441.2 632.7 462.0 635.0C482.8 637.3 503.7 642.0 525.0 642.0C546.3 642.0 568.3 637.3 590.0 635.0C611.7 632.7 633.7 628.0 655.0 628.0C676.3 628.0 697.2 636.0 718.0 635.0C738.8 634.0 757.5 628.2 780.0 622.0C802.5 615.8 840.8 602.0 853.0 598.0"/>
+<g class="ondas__poeira">
+<circle cx="233.5" cy="641.5" r="0.83" opacity="0.50"/>
+<circle cx="294.3" cy="688.3" r="0.86" opacity="0.41"/>
+<circle cx="253.0" cy="644.2" r="0.86" opacity="0.70"/>
+<circle cx="273.4" cy="689.9" r="0.73" opacity="0.71"/>
+<circle cx="248.7" cy="608.1" r="0.63" opacity="0.76"/>
+<circle cx="197.3" cy="585.6" r="1.04" opacity="0.88"/>
+<circle cx="213.1" cy="636.5" r="0.27" opacity="0.62"/>
+<circle cx="213.0" cy="616.7" r="0.86" opacity="0.39"/>
+<circle cx="206.0" cy="637.8" r="0.31" opacity="0.61"/>
+<circle cx="258.2" cy="626.6" r="0.94" opacity="0.49"/>
+<circle cx="224.0" cy="655.8" r="1.02" opacity="0.41"/>
+<circle cx="212.4" cy="624.2" r="0.64" opacity="0.71"/>
+<circle cx="228.3" cy="621.4" r="0.55" opacity="0.70"/>
+<circle cx="282.0" cy="660.6" r="0.74" opacity="0.77"/>
+<circle cx="211.4" cy="589.9" r="0.95" opacity="0.86"/>
+<circle cx="229.3" cy="635.3" r="0.76" opacity="0.34"/>
+<circle cx="202.6" cy="613.4" r="0.52" opacity="0.34"/>
+<circle cx="197.2" cy="605.3" r="0.54" opacity="0.32"/>
+<circle cx="274.6" cy="664.7" r="0.45" opacity="0.54"/>
+<circle cx="240.7" cy="648.1" r="1.04" opacity="0.63"/>
+<circle cx="244.2" cy="642.0" r="0.52" opacity="0.49"/>
+<circle cx="274.7" cy="668.9" r="1.01" opacity="0.67"/>
+<circle cx="207.1" cy="610.8" r="0.67" opacity="0.98"/>
+<circle cx="275.0" cy="658.8" r="0.54" opacity="0.42"/>
+<circle cx="254.7" cy="656.8" r="0.51" opacity="0.46"/>
+<circle cx="287.7" cy="662.3" r="0.89" opacity="0.87"/>
+<circle cx="266.7" cy="675.9" r="0.53" opacity="0.32"/>
+<circle cx="196.5" cy="612.9" r="0.80" opacity="0.97"/>
+<circle cx="259.4" cy="619.7" r="1.01" opacity="0.56"/>
+<circle cx="216.7" cy="626.8" r="0.41" opacity="0.74"/>
+<circle cx="285.4" cy="658.5" r="0.77" opacity="0.86"/>
+<circle cx="193.7" cy="580.8" r="0.88" opacity="0.83"/>
+<circle cx="246.5" cy="660.5" r="0.52" opacity="0.86"/>
+<circle cx="280.9" cy="686.4" r="1.01" opacity="0.81"/>
+<circle cx="214.3" cy="619.3" r="0.97" opacity="0.86"/>
+<circle cx="219.3" cy="576.9" r="0.78" opacity="0.55"/>
+<circle cx="248.0" cy="645.6" r="1.03" opacity="0.75"/>
+<circle cx="252.8" cy="636.1" r="0.95" opacity="0.88"/>
+<circle cx="215.0" cy="628.5" r="0.44" opacity="0.71"/>
+<circle cx="215.9" cy="624.4" r="0.98" opacity="0.55"/>
+<circle cx="223.5" cy="621.5" r="0.59" opacity="0.94"/>
+<circle cx="233.1" cy="636.7" r="0.26" opacity="0.61"/>
+<circle cx="226.7" cy="615.3" r="0.39" opacity="0.63"/>
+<circle cx="257.2" cy="653.7" r="0.66" opacity="0.69"/>
+<circle cx="277.6" cy="673.8" r="0.45" opacity="0.49"/>
+<circle cx="258.1" cy="660.9" r="0.86" opacity="0.94"/>
+<circle cx="229.9" cy="624.7" r="0.66" opacity="0.78"/>
+<circle cx="229.0" cy="632.9" r="1.00" opacity="0.79"/>
+<circle cx="284.1" cy="666.3" r="0.70" opacity="0.96"/>
+<circle cx="277.5" cy="672.6" r="0.60" opacity="0.35"/>
+<circle cx="228.5" cy="628.5" r="0.88" opacity="0.93"/>
+<circle cx="207.2" cy="592.2" r="0.36" opacity="0.92"/>
+<circle cx="290.7" cy="711.3" r="0.57" opacity="0.64"/>
+<circle cx="291.4" cy="672.0" r="0.60" opacity="0.66"/>
+<circle cx="229.6" cy="638.7" r="0.83" opacity="0.31"/>
+<circle cx="246.2" cy="645.3" r="0.52" opacity="0.74"/>
+<circle cx="265.0" cy="656.9" r="0.88" opacity="0.98"/>
+<circle cx="204.7" cy="612.3" r="0.87" opacity="0.49"/>
+<circle cx="191.8" cy="624.8" r="0.91" opacity="0.48"/>
+<circle cx="218.3" cy="603.1" r="0.81" opacity="0.36"/>
+<circle cx="197.3" cy="591.0" r="0.31" opacity="0.96"/>
+<circle cx="256.3" cy="645.2" r="0.93" opacity="0.35"/>
+<circle cx="270.0" cy="672.7" r="0.69" opacity="0.95"/>
+<circle cx="227.2" cy="633.9" r="0.44" opacity="0.38"/>
+<circle cx="215.4" cy="615.8" r="0.50" opacity="0.51"/>
+<circle cx="264.8" cy="676.7" r="0.39" opacity="0.54"/>
+<circle cx="196.7" cy="603.9" r="0.84" opacity="0.69"/>
+<circle cx="194.5" cy="620.3" r="0.34" opacity="0.87"/>
+<circle cx="220.9" cy="635.4" r="0.56" opacity="0.65"/>
+<circle cx="267.6" cy="653.6" r="0.92" opacity="0.79"/>
+<circle cx="249.3" cy="658.2" r="0.29" opacity="0.39"/>
+<circle cx="201.4" cy="594.9" r="0.38" opacity="0.36"/>
+<circle cx="283.1" cy="652.1" r="0.48" opacity="0.47"/>
+<circle cx="218.3" cy="625.5" r="0.61" opacity="0.48"/>
+<circle cx="296.3" cy="673.9" r="0.45" opacity="0.98"/>
+<circle cx="224.2" cy="625.3" r="0.56" opacity="0.63"/>
+<circle cx="245.6" cy="656.0" r="0.25" opacity="0.48"/>
+<circle cx="201.6" cy="609.6" r="0.27" opacity="0.51"/>
+<circle cx="208.7" cy="609.8" r="0.85" opacity="0.76"/>
+<circle cx="268.8" cy="647.7" r="0.51" opacity="0.99"/>
+<circle cx="207.3" cy="592.1" r="0.29" opacity="0.88"/>
+<circle cx="270.7" cy="655.0" r="0.90" opacity="0.40"/>
+<circle cx="229.6" cy="641.2" r="0.89" opacity="0.88"/>
+<circle cx="260.0" cy="633.5" r="0.80" opacity="0.46"/>
+<circle cx="203.0" cy="612.3" r="0.33" opacity="0.89"/>
+<circle cx="240.3" cy="630.6" r="0.79" opacity="0.64"/>
+<circle cx="199.2" cy="578.0" r="0.65" opacity="0.67"/>
+<circle cx="269.6" cy="662.0" r="0.45" opacity="0.35"/>
+<circle cx="219.5" cy="611.8" r="0.84" opacity="0.98"/>
+<circle cx="235.2" cy="650.3" r="0.80" opacity="0.84"/>
+<circle cx="251.6" cy="645.0" r="0.37" opacity="0.48"/>
+<circle cx="262.1" cy="676.5" r="0.26" opacity="0.34"/>
+<circle cx="214.8" cy="602.5" r="0.79" opacity="0.50"/>
+<circle cx="235.3" cy="644.8" r="0.34" opacity="0.93"/>
+<circle cx="232.5" cy="611.4" r="0.26" opacity="0.62"/>
+<circle cx="281.5" cy="662.5" r="0.46" opacity="0.45"/>
+<circle cx="287.4" cy="693.6" r="0.36" opacity="0.67"/>
+<circle cx="295.5" cy="695.4" r="0.66" opacity="0.92"/>
+<circle cx="263.8" cy="686.0" r="0.64" opacity="0.32"/>
+<circle cx="186.6" cy="601.1" r="0.49" opacity="0.40"/>
+<circle cx="221.5" cy="652.1" r="0.25" opacity="0.83"/>
+<circle cx="288.0" cy="689.0" r="0.82" opacity="0.93"/>
+<circle cx="217.0" cy="633.2" r="1.05" opacity="0.71"/>
+<circle cx="223.5" cy="633.8" r="0.29" opacity="0.37"/>
+<circle cx="270.1" cy="698.7" r="0.45" opacity="0.49"/>
+<circle cx="246.4" cy="653.5" r="1.01" opacity="0.92"/>
+<circle cx="260.1" cy="642.3" r="1.00" opacity="0.68"/>
+<circle cx="275.7" cy="664.5" r="0.61" opacity="0.83"/>
+<circle cx="255.7" cy="655.9" r="0.99" opacity="0.39"/>
+<circle cx="236.1" cy="647.6" r="0.84" opacity="0.98"/>
+<circle cx="215.9" cy="611.0" r="0.70" opacity="0.58"/>
+<circle cx="213.8" cy="621.5" r="0.97" opacity="0.65"/>
+<circle cx="238.3" cy="591.5" r="0.61" opacity="0.40"/>
+<circle cx="219.4" cy="622.3" r="0.32" opacity="0.47"/>
+<circle cx="204.4" cy="608.3" r="0.85" opacity="0.59"/>
+<circle cx="226.6" cy="631.1" r="0.52" opacity="0.34"/>
+<circle cx="225.4" cy="620.7" r="0.65" opacity="0.74"/>
+<circle cx="278.3" cy="679.9" r="0.45" opacity="0.58"/>
+<circle cx="252.3" cy="627.9" r="0.95" opacity="0.32"/>
+<circle cx="193.8" cy="573.8" r="0.63" opacity="0.71"/>
+<circle cx="180.8" cy="620.2" r="0.91" opacity="0.90"/>
+<circle cx="287.4" cy="684.5" r="0.37" opacity="0.67"/>
+<circle cx="271.7" cy="646.5" r="0.77" opacity="0.84"/>
+<circle cx="236.3" cy="635.3" r="0.88" opacity="0.46"/>
+<circle cx="278.2" cy="664.2" r="0.35" opacity="0.48"/>
+<circle cx="254.2" cy="644.4" r="0.31" opacity="0.67"/>
+<circle cx="246.0" cy="653.1" r="0.73" opacity="0.31"/>
+<circle cx="204.0" cy="632.8" r="0.77" opacity="0.92"/>
+<circle cx="240.7" cy="648.5" r="1.02" opacity="0.79"/>
+<circle cx="233.5" cy="626.8" r="0.79" opacity="0.59"/>
+<circle cx="210.4" cy="592.9" r="0.43" opacity="0.32"/>
+<circle cx="216.5" cy="637.2" r="0.41" opacity="0.86"/>
+<circle cx="259.8" cy="658.8" r="1.03" opacity="0.52"/>
+<circle cx="273.6" cy="675.4" r="0.86" opacity="0.51"/>
+<circle cx="280.3" cy="676.4" r="0.43" opacity="0.59"/>
+<circle cx="262.5" cy="650.7" r="0.56" opacity="0.45"/>
+<circle cx="289.2" cy="681.5" r="0.30" opacity="0.58"/>
+<circle cx="290.0" cy="656.7" r="1.05" opacity="0.95"/>
+<circle cx="233.7" cy="656.5" r="0.85" opacity="0.32"/>
+<circle cx="252.5" cy="662.5" r="0.52" opacity="0.42"/>
+</g><!--/ONDAS-->
+                        <use href="#faisca" transform="translate(240 640) scale(.8)"/>
+                        <use href="#faisca" transform="translate(655 628) scale(.6)"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="texto pos" style="--x: 57; --y: 592; --w: 190">
+                <p class="rotulo">03 <span aria-hidden="true">—</span> Metodologia</p>
+                <h2 id="titulo-metodologia">Da complexidade <em>à clareza.</em></h2>
+                <p class="introducao">Um processo estruturado que transforma análise em ação e ação em evolução.</p>
+            </div>
+
+            <ol class="etapas">
+                <li class="pos" style="--x: 295; --y: 622; --w: 80"><svg class="icone" aria-hidden="true"><use href="#i-lupa"/></svg>Diagnóstico</li>
+                <li class="pos" style="--x: 422; --y: 622; --w: 80"><svg class="icone" aria-hidden="true"><use href="#i-alvo"/></svg>Estratégia</li>
+                <li class="pos" style="--x: 550; --y: 622; --w: 80"><svg class="icone" aria-hidden="true"><use href="#i-camadas"/></svg>Execução</li>
+                <li class="pos" style="--x: 678; --y: 622; --w: 80"><svg class="icone" aria-hidden="true"><use href="#i-barras"/></svg>Evolução</li>
+            </ol>
+        </section>
+
+        <section class="secao diferenciais" id="diferenciais" style="--y0: 695; --altura: 113" aria-labelledby="titulo-diferenciais">
+            <div class="palco" style="--px: 230; --pw: 623; --py: 690; --ph: 118" aria-hidden="true">
+                <div class="cena">
+                    <svg class="arte" viewBox="0 695 853 113" focusable="false">
+                        <ellipse cx="540" cy="760" rx="300" ry="60" fill="url(#halo)"/>
+                        <path class="rocha" d="M0 770L22 760L44 778L52 806L0 808Z"/>
+                        <g class="degraus">
+                            <path class="degraus__topo" d="M232 790L262 772L828 772L850 790Z"/>
+                            <path class="degraus__frente" d="M232 790H850V801H232Z"/>
+                            <path class="degraus__topo" d="M224 800L246 790L262 790L246 800Z"/>
+                            <path class="degraus__topo" d="M800 782L812 772L846 772L853 782Z"/>
+                        </g>
+                        <use href="#faisca" transform="translate(534 788) scale(1.2)"/>
+                        <use href="#faisca" transform="translate(300 790) scale(.6)"/>
+                        <use href="#faisca" transform="translate(780 792) scale(.6)"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="texto pos" style="--x: 57; --y: 703; --w: 210">
+                <p class="rotulo">04 <span aria-hidden="true">—</span> Diferenciais</p>
+                <h2 id="titulo-diferenciais">Pilares que geram<br>confiança <em>e resultados.</em></h2>
+                <p class="introducao">Mais precisão, mais controle,<br>mais crescimento.</p>
+            </div>
+
+            <ul class="pilares">
+                <li class="pilar pos" style="--x: 277; --y: 714; --w: 92; --a: 70"><svg class="icone" aria-hidden="true"><use href="#i-pessoa"/></svg>Atendimento personalizado</li>
+                <li class="pilar pos" style="--x: 381; --y: 712; --w: 94; --a: 71"><svg class="icone" aria-hidden="true"><use href="#i-camadas"/></svg>Clareza nas decisões</li>
+                <li class="pilar pilar--destaque pos" style="--x: 479; --y: 697; --w: 111; --a: 84"><svg class="icone" aria-hidden="true"><use href="#i-alvo"/></svg>Planejamento estratégico</li>
+                <li class="pilar pos" style="--x: 601; --y: 707; --w: 100; --a: 70"><svg class="icone" aria-hidden="true"><use href="#i-barras"/></svg>Acompanhamento profissional</li>
+                <li class="pilar pos" style="--x: 716; --y: 712; --w: 84; --a: 64"><svg class="icone" aria-hidden="true"><use href="#i-bandeira"/></svg>Foco nos objetivos do cliente</li>
+            </ul>
+        </section>
+
+        <section class="secao resultados" id="resultados" style="--y0: 808; --altura: 117" aria-labelledby="titulo-resultados">
+            <div class="palco" style="--px: 190; --pw: 420; --py: 800; --ph: 125" aria-hidden="true">
+                <div class="cena">
+                    <svg class="arte" viewBox="0 808 853 117" focusable="false">
+                        <ellipse cx="400" cy="880" rx="250" ry="60" fill="url(#halo)"/>
+                        <path class="rocha" d="M853 790L836 798L816 822L812 852L830 866L853 862Z"/>
+                        <path class="rocha rocha--clara" d="M836 798L853 806L853 830L826 826Z"/>
+                        <path class="rocha" d="M0 836L18 830L34 852L28 884L0 892Z"/>
+                        <g class="toro">
+                            <ellipse class="toro__corpo" cx="392" cy="866" rx="192" ry="46" transform="rotate(-4 392 866)"/>
+                            <ellipse class="toro__borda" cx="392" cy="866" rx="198" ry="52" transform="rotate(-4 392 866)"/>
+                        </g>
+                        <!--PEDESTAL_RESULTADOS--><ellipse class="anel-luz" cx="410" cy="916" rx="200" ry="15"/><path class="disco__lateral" d="M234 910A176 11 0 0 0 586 910L586 916A176 11 0 0 1 234 916Z"/><ellipse class="disco__tampo" cx="410" cy="910" rx="176" ry="11"/><path class="disco__aresta" d="M234 910A176 11 0 0 0 586 910"/><ellipse class="disco__sulco" cx="410" cy="910" rx="137.3" ry="8.6"/><path class="disco__lateral" d="M260 905A150 8 0 0 0 560 905L560 909A150 8 0 0 1 260 909Z"/><ellipse class="disco__tampo" cx="410" cy="905" rx="150" ry="8"/><path class="disco__aresta" d="M260 905A150 8 0 0 0 560 905"/><ellipse class="disco__sulco" cx="410" cy="905" rx="117.0" ry="6.2"/><!--/PEDESTAL_RESULTADOS-->
+                        <path class="ascensao" d="M262 904C300 896 330 888 362 878C396 868 428 856 458 842C492 826 520 812 548 806"/>
+                        <path class="ascensao ascensao--luz" pathLength="100" d="M262 904C300 896 330 888 362 878C396 868 428 856 458 842C492 826 520 812 548 806"/>
+                        <g class="ascensao__pontos"><circle cx="300" cy="895" r="1.8"/><circle cx="346" cy="882" r="1.8"/><circle cx="394" cy="868" r="1.8"/><circle cx="440" cy="850" r="1.8"/><circle cx="486" cy="830" r="1.8"/><circle cx="530" cy="812" r="2.2"/></g>
+                        <use href="#faisca" transform="translate(548 806) scale(.9)"/>
+                        <use href="#faisca" transform="translate(240 912) scale(.7)"/>
+                    </svg>
+                    <div class="colunas">
+                        <i class="pos" style="--x: 285; --y: 897; --w: 37; --a: 20; --ordem: 0"></i>
+                        <i class="pos" style="--x: 332; --y: 885; --w: 38; --a: 32; --ordem: 1"></i>
+                        <i class="pos" style="--x: 380; --y: 873; --w: 36; --a: 44; --ordem: 2"></i>
+                        <i class="pos" style="--x: 427; --y: 856; --w: 35; --a: 61; --ordem: 3"></i>
+                        <i class="pos" style="--x: 470; --y: 841; --w: 36; --a: 76; --ordem: 4"></i>
+                        <i class="pos" style="--x: 511; --y: 821; --w: 34; --a: 96; --ordem: 5"></i>
                     </div>
                 </div>
-                <a class="continuidade" href="#sobre">Role para explorar <span aria-hidden="true"></span></a>
-                <ul class="prisma-abertura" aria-label="Princípios da consultoria">
-                    <li><i class="simbolo simbolo--agenda" aria-hidden="true"></i><span>Clareza<small>Na análise</small></span></li>
-                    <li><i class="simbolo simbolo--camadas" aria-hidden="true"></i><span>Direção<small>Nas decisões</small></span></li>
-                    <li><i class="simbolo simbolo--evolucao" aria-hidden="true"></i><span>Evolução<small>No percurso</small></span></li>
-                </ul>
-            </section>
-            <section class="capitulo capitulo--faixa identidade" id="sobre" aria-labelledby="titulo-sobre">
-                <div class="faixa-palco" aria-hidden="true"><i></i><i></i><i></i></div>
-                <div class="arte-identidade" aria-hidden="true">
-                    <div class="fuselagem fuselagem--identidade"><i></i><i></i></div>
-                    <div class="laminario">
-                        <i style="--indice: 0"></i><i style="--indice: 1"></i><i style="--indice: 2"></i><i style="--indice: 3"></i><i style="--indice: 4"></i>
-                    </div>
-                    <span class="arco-identidade"></span>
-                    <i class="cintila"></i>
-                </div>
-                <div class="texto">
-                    <p class="rotulo">01 <span aria-hidden="true">—</span> Sobre Daniel</p>
-                    <h2 id="titulo-sobre">Identidade, <em>propósito e visão.</em></h2>
-                    <p class="introducao">Daniel Brandão. Consultoria profissional orientada por clareza nas decisões e direção para agir.</p>
-                </div>
-                <dl class="tracado-identidade">
-                    <div><dt>Identidade</dt><dd>Direção estratégica.</dd></div>
-                    <div><dt>Propósito</dt><dd>Dar estrutura a questões complexas.</dd></div>
-                    <div><dt>Valores</dt><dd>Clareza e coerência nas escolhas.</dd></div>
-                    <div><dt>Visão</dt><dd>Conectar escolhas aos próximos passos.</dd></div>
+            </div>
+
+            <div class="texto pos" style="--x: 58; --y: 814; --w: 190">
+                <p class="rotulo">05 <span aria-hidden="true">—</span> Resultados</p>
+                <h2 id="titulo-resultados">Evolução<br>com dados <em>reais.</em></h2>
+                <p class="introducao">Estratégia aplicada, performance mensurável e crescimento sustentável.</p>
+            </div>
+
+            <div class="painel-resultados pos" style="--x: 594; --y: 826; --w: 220">
+                <p class="painel-resultados__titulo">Evolução estratégica</p>
+                <dl class="metricas">
+                    <div><dt>Eficiência</dt><dd>+<span class="contador" style="--alvo: 42">42</span>%</dd></div>
+                    <div><dt>Produtividade</dt><dd>+<span class="contador" style="--alvo: 67">67</span>%</dd></div>
+                    <div><dt>Crescimento</dt><dd>+<span class="contador" style="--alvo: 120">120</span>%</dd></div>
                 </dl>
-            </section>
-            <section class="capitulo capitulo--faixa solucoes" id="solucoes" aria-labelledby="titulo-solucoes">
-                <div class="faixa-palco" aria-hidden="true"><i></i><i></i><i></i></div>
-                <div class="texto">
-                    <p class="rotulo">02 <span aria-hidden="true">—</span> Soluções</p>
-                    <h2 id="titulo-solucoes">Soluções que<br>estruturam o <em>seu crescimento.</em></h2>
-                    <p class="introducao">Um ciclo, da análise à evolução contínua.</p>
+            </div>
+        </section>
+
+        <section class="secao perguntas" id="faq" style="--y0: 925; --altura: 143" aria-labelledby="titulo-faq">
+            <div class="palco" style="--px: 40; --pw: 400; --py: 925; --ph: 143" aria-hidden="true">
+                <div class="cena">
+                    <svg class="arte" viewBox="0 925 853 143" focusable="false">
+                        <ellipse cx="300" cy="1000" rx="230" ry="70" fill="url(#halo)"/>
+                        <path class="fita" d="M0 912C70 930 150 960 236 952C300 946 340 930 400 934L398 944C340 942 300 958 236 964C150 972 70 944 0 928Z"/>
+                        <path class="fita" d="M690 930C760 916 820 930 853 960L853 1056C842 1010 812 960 760 946C730 938 708 938 690 942Z"/>
+                        <path class="fita fita--fina" d="M470 1062C560 1046 700 1044 853 1060L853 1068H470Z"/>
+                        <rect class="painel-faq" x="472" y="936" width="330" height="128" rx="10"/>
+                        <g class="laminas">
+                            <path d="M398 952L430 958L430 1050L398 1058Z"/>
+                            <path d="M364 948L404 955L404 1054L364 1062Z"/>
+                            <path d="M326 944L374 952L374 1058L326 1066Z"/>
+                            <path d="M286 940L340 949L340 1062L286 1068Z"/>
+                            <path d="M246 936L306 946L306 1064L246 1068Z"/>
+                        </g>
+                        <path class="rocha" d="M0 1002L24 996L48 1014L70 1040L64 1068L0 1068Z"/>
+                        <path class="rocha rocha--clara" d="M24 996L48 1014L36 1034L14 1026Z"/>
+                        <path class="rocha" d="M853 1024L832 1032L808 1052L800 1068L853 1068Z"/>
+                        <use href="#faisca" transform="translate(236 958) scale(1.1)"/>
+                        <use href="#faisca" transform="translate(300 1060) scale(.7)"/>
+                        <use href="#faisca" transform="translate(846 1000) scale(.6)"/>
+                    </svg>
                 </div>
-                <div class="fuselagem fuselagem--solucoes" aria-hidden="true"><i></i><i></i></div>
-                <div class="paineis">
-                    <details name="frentes" class="painel" style="--inclinar: -12deg; --subida: 0">
-                        <summary><i class="simbolo simbolo--lupa" aria-hidden="true"></i>Diagnóstico</summary>
-                        <p>Delimitar o problema, seu contexto e as perguntas que precisam de resposta.</p>
+            </div>
+
+            <figure class="depoimento">
+                <p class="rotulo rotulo--duplo pos" style="--x: 87; --y: 944; --w: 140">O que dizem <span>nossos clientes</span></p>
+                <blockquote class="pos" style="--x: 60; --y: 975; --w: 226">
+                    <p>“A consultoria do Daniel trouxe clareza, organização e um crescimento real para o nosso negócio.”</p>
+                </blockquote>
+                <figcaption class="estrelas pos" style="--x: 178; --y: 1031; --w: 64" aria-label="Avaliação: cinco de cinco estrelas">
+                    <svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg>
+                </figcaption>
+            </figure>
+
+            <div class="texto texto--faq pos" style="--x: 489; --y: 944; --w: 297">
+                <p class="rotulo">06 <span aria-hidden="true">—</span> Perguntas frequentes</p>
+                <h2 id="titulo-faq">Tire suas <em>dúvidas.</em></h2>
+                <div class="duvidas">
+                    <details name="duvida">
+                        <summary>Como funciona a consultoria?<svg class="icone" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+                        <p>Começa com um diagnóstico do cenário atual, segue para o planejamento e a execução e tem acompanhamento contínuo para ajustar a rota.</p>
                     </details>
-                    <details name="frentes" class="painel" style="--inclinar: 4deg; --subida: -5">
-                        <summary><i class="simbolo simbolo--camadas" aria-hidden="true"></i>Planejamento</summary>
-                        <p>Definir prioridades, avaliar alternativas e organizar uma direção de trabalho.</p>
+                    <details name="duvida">
+                        <summary>Para quem é indicada?<svg class="icone" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+                        <p>Para profissionais e empresas que buscam organizar a gestão e crescer de forma sustentável.</p>
                     </details>
-                    <details name="frentes" class="painel" style="--inclinar: -7deg; --subida: -8">
-                        <summary><i class="simbolo simbolo--alvo" aria-hidden="true"></i>Execução</summary>
-                        <p>Desdobrar as prioridades em ações que possam ser acompanhadas.</p>
+                    <details name="duvida">
+                        <summary>Qual é o prazo para ver resultados?<svg class="icone" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+                        <p>Depende do ponto de partida e dos objetivos. Os marcos de evolução são definidos já no planejamento.</p>
                     </details>
-                    <details name="frentes" class="painel" style="--inclinar: 7deg; --subida: -13">
-                        <summary><i class="simbolo simbolo--infinito" aria-hidden="true"></i>Acompanhamento</summary>
-                        <p>Revisar os sinais de avanço e ajustar o plano quando o contexto mudar.</p>
+                    <details name="duvida">
+                        <summary>Como é feito o acompanhamento?<svg class="icone" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+                        <p>Com encontros periódicos de revisão dos indicadores, ajustando prioridades e próximos passos.</p>
                     </details>
                 </div>
-            </section>
-            <section class="capitulo capitulo--faixa metodologia" id="metodologia" aria-labelledby="titulo-metodologia">
-                <div class="faixa-palco" aria-hidden="true"><i></i><i></i><i></i></div>
-                <div class="texto">
-                    <p class="rotulo">03 <span aria-hidden="true">—</span> Metodologia</p>
-                    <h2 id="titulo-metodologia">Da complexidade <em>à clareza.</em></h2>
-                    <p class="introducao">Organizar perguntas, orientar escolhas e transformar decisões em ação.</p>
-                </div>
-                <div class="trama" aria-hidden="true">
-                    <i style="--ordem: -5"></i><i style="--ordem: -4"></i><i style="--ordem: -3"></i>
-                    <i style="--ordem: -2"></i><i style="--ordem: -1"></i><i class="trama__eixo" style="--ordem: 0"></i>
-                    <i style="--ordem: 1"></i><i style="--ordem: 2"></i><i style="--ordem: 3"></i>
-                    <i style="--ordem: 4"></i><i style="--ordem: 5"></i>
-                </div>
-                <ol class="etapas">
-                    <li><i class="simbolo simbolo--lupa" aria-hidden="true"></i>Diagnóstico</li>
-                    <li><i class="simbolo simbolo--alvo" aria-hidden="true"></i>Estratégia</li>
-                    <li><i class="simbolo simbolo--camadas" aria-hidden="true"></i>Execução</li>
-                    <li><i class="simbolo simbolo--barras" aria-hidden="true"></i>Evolução</li>
-                </ol>
-            </section>
-            <section class="capitulo capitulo--faixa confianca" id="diferenciais" aria-labelledby="titulo-diferenciais">
-                <div class="faixa-palco" aria-hidden="true"><i></i><i></i><i></i></div>
-                <div class="texto">
-                    <p class="rotulo">04 <span aria-hidden="true">—</span> Diferenciais</p>
-                    <h2 id="titulo-diferenciais">Pilares que geram<br><em>confiança.</em></h2>
-                    <p class="introducao">Critérios claros e coerência entre as decisões e as ações.</p>
-                </div>
-                <ul class="pilares">
-                    <li style="--nivel: 0"><i class="simbolo simbolo--agenda" aria-hidden="true"></i>Escuta</li>
-                    <li style="--nivel: 3"><i class="simbolo simbolo--camadas" aria-hidden="true"></i>Clareza nas decisões</li>
-                    <li style="--nivel: 14"><i class="simbolo simbolo--alvo" aria-hidden="true"></i>Planejamento estratégico</li>
-                    <li style="--nivel: 5"><i class="simbolo simbolo--barras" aria-hidden="true"></i>Consistência</li>
-                    <li style="--nivel: 2"><i class="simbolo simbolo--marco" aria-hidden="true"></i>Direção</li>
-                </ul>
-            </section>
-            <section class="capitulo capitulo--faixa resultados" id="resultados" aria-labelledby="titulo-resultados">
-                <div class="faixa-palco" aria-hidden="true"><i></i><i></i><i></i></div>
-                <div class="texto">
-                    <p class="rotulo">05 <span aria-hidden="true">—</span> Resultados</p>
-                    <h2 id="titulo-resultados">Evolução<br>com <em>direção.</em></h2>
-                    <p class="introducao">Acompanhar o progresso ajuda a revisar prioridades e próximos passos.</p>
-                </div>
-                <div class="arte-resultados" aria-hidden="true">
-                    <div class="fuselagem fuselagem--resultados"><i></i><i></i></div>
-                    <div class="colunata">
-                        <i style="--altura: 16; --indice: 0"></i><i style="--altura: 28; --indice: 1"></i>
-                        <i style="--altura: 40; --indice: 2"></i><i style="--altura: 52; --indice: 3"></i>
-                        <i style="--altura: 72; --indice: 4"></i><i style="--altura: 91; --indice: 5"></i>
+            </div>
+        </section>
+
+        <section class="secao contato" id="contato" style="--y0: 1068; --altura: 212" aria-labelledby="titulo-contato">
+            <div class="palco" style="--px: 120; --pw: 470; --py: 1068; --ph: 200" aria-hidden="true">
+                <div class="cena">
+                    <svg class="arte" viewBox="0 1068 853 212" focusable="false">
+                        <ellipse cx="350" cy="1170" rx="300" ry="120" fill="url(#halo)"/>
+                        <g class="arcos">
+                            <ellipse class="arcos__fita" cx="92" cy="1206" rx="116" ry="128" transform="rotate(28 92 1206)"/>
+                            <ellipse class="arcos__fita" cx="58" cy="1236" rx="96" ry="150" transform="rotate(-24 58 1236)"/>
+                            <ellipse class="arcos__fio" cx="120" cy="1190" rx="150" ry="70" transform="rotate(-8 120 1190)"/>
+                        </g>
+                        <rect x="0" y="1150" width="60" height="130" fill="url(#fachada)" opacity=".55"/>
+                        <g class="mostrador mostrador--final">
+                            <ellipse cx="370" cy="1140" rx="200" ry="74" transform="rotate(-10 370 1140)"/>
+                            <ellipse class="mostrador__marcas" cx="370" cy="1140" rx="190" ry="68" transform="rotate(-10 370 1140)"/>
+                        </g>
+                        <g class="orbita orbita--tras" transform="rotate(-14 352 1150)">
+                            <ellipse cx="352" cy="1150" rx="182" ry="50"/>
+                        </g>
+                        <rect x="318" y="1068" width="1.6" height="160" fill="url(#feixe)"/>
+                        <path class="fita" d="M853 1088C830 1110 812 1150 818 1200L832 1202C828 1158 840 1120 853 1104Z"/>
+                        <path class="fita fita--fina" d="M560 1080C640 1060 760 1062 853 1100L853 1110C760 1076 650 1074 566 1090Z"/>
+                        <path class="rocha" d="M853 1176L828 1186L800 1214L786 1250L800 1280H853Z"/>
+                        <path class="rocha rocha--clara" d="M828 1186L846 1196L834 1226L806 1222Z"/>
+                        <path class="rocha" d="M0 1240L30 1232L56 1250L70 1280H0Z"/>
+                        <!--PEDESTAL_CONTATO--><ellipse class="anel-luz" cx="362" cy="1252" rx="260" ry="24"/><path class="disco__lateral" d="M146 1240A216 18 0 0 0 578 1240L578 1248A216 18 0 0 1 146 1248Z"/><ellipse class="disco__tampo" cx="362" cy="1240" rx="216" ry="18"/><path class="disco__aresta" d="M146 1240A216 18 0 0 0 578 1240"/><ellipse class="disco__sulco" cx="362" cy="1240" rx="168.5" ry="14.0"/><path class="disco__lateral" d="M196 1232A166 13 0 0 0 528 1232L528 1239A166 13 0 0 1 196 1239Z"/><ellipse class="disco__tampo" cx="362" cy="1232" rx="166" ry="13"/><path class="disco__aresta" d="M196 1232A166 13 0 0 0 528 1232"/><ellipse class="disco__sulco" cx="362" cy="1232" rx="129.5" ry="10.1"/><path class="disco__lateral" d="M238 1225A124 9 0 0 0 486 1225L486 1230A124 9 0 0 1 238 1230Z"/><ellipse class="disco__tampo" cx="362" cy="1225" rx="124" ry="9"/><path class="disco__aresta" d="M238 1225A124 9 0 0 0 486 1225"/><ellipse class="disco__sulco" cx="362" cy="1225" rx="96.7" ry="7.0"/><rect class="reflexo" x="450.2" y="1258" width="1.4" height="16.9"/><rect class="reflexo" x="317.3" y="1258" width="1.0" height="17.4"/><rect class="reflexo" x="516.2" y="1258" width="1.4" height="17.2"/><rect class="reflexo" x="439.7" y="1258" width="1.1" height="20.5"/><rect class="reflexo" x="283.0" y="1258" width="1.2" height="16.6"/><rect class="reflexo" x="273.6" y="1258" width="1.3" height="16.3"/><rect class="reflexo" x="212.7" y="1258" width="0.7" height="16.2"/><rect class="reflexo" x="520.8" y="1258" width="0.9" height="15.2"/><rect class="reflexo" x="389.2" y="1258" width="0.7" height="9.3"/><rect class="reflexo" x="517.6" y="1258" width="2.1" height="12.0"/><rect class="reflexo" x="241.1" y="1258" width="0.7" height="10.2"/><rect class="reflexo" x="248.2" y="1258" width="2.0" height="15.5"/><rect class="reflexo" x="388.3" y="1258" width="0.8" height="18.3"/><rect class="reflexo" x="456.2" y="1258" width="1.3" height="14.4"/><rect class="reflexo" x="326.5" y="1258" width="1.6" height="10.4"/><rect class="reflexo" x="201.9" y="1258" width="0.9" height="14.7"/><rect class="reflexo" x="282.0" y="1258" width="1.2" height="21.9"/><rect class="reflexo" x="498.3" y="1258" width="0.7" height="19.1"/><rect class="reflexo" x="320.7" y="1258" width="1.9" height="16.6"/><rect class="reflexo" x="216.3" y="1258" width="2.1" height="12.9"/><rect class="reflexo" x="343.7" y="1258" width="0.7" height="20.6"/><rect class="reflexo" x="520.3" y="1258" width="0.7" height="20.0"/><rect class="reflexo" x="392.9" y="1258" width="1.8" height="9.2"/><rect class="reflexo" x="449.0" y="1258" width="1.3" height="16.4"/><rect class="reflexo" x="407.6" y="1258" width="0.9" height="21.7"/><rect class="reflexo" x="526.2" y="1258" width="1.7" height="14.7"/><rect class="reflexo" x="442.6" y="1258" width="1.9" height="8.8"/><rect class="reflexo" x="386.3" y="1258" width="0.7" height="19.3"/><rect class="reflexo" x="201.4" y="1258" width="0.6" height="14.1"/><rect class="reflexo" x="524.5" y="1258" width="2.0" height="11.0"/><use href="#faisca" transform="translate(362 1258) scale(1.2)"/><use href="#faisca" transform="translate(250 1250) scale(0.6)"/><use href="#faisca" transform="translate(480 1248) scale(0.6)"/><!--/PEDESTAL_CONTATO-->
+                    </svg>
+                    <div class="monograma monograma--final">
+                        <span class="letra letra--d pos" data-letra="D" style="--x: 243; --y: 1056">D</span>
+                        <span class="letra letra--g pos" data-letra="G" style="--x: 362; --y: 1110">G</span>
                     </div>
+                    <svg class="arte arte--frente" viewBox="0 1068 853 212" focusable="false">
+                        <g class="orbita orbita--frente" transform="rotate(-14 352 1150)">
+                            <path d="M170 1150A182 50 0 0 0 534 1150"/>
+                            <circle class="orbita__luz" r="2.4">
+                                <animateMotion dur="8s" repeatCount="indefinite" path="M170 1150A182 50 0 0 0 534 1150A182 50 0 0 0 170 1150"/>
+                            </circle>
+                        </g>
+                        <circle class="esfera" cx="214" cy="1112" r="8"/>
+                        <use href="#faisca" transform="translate(214 1112) scale(.9)"/>
+                        <use href="#faisca" transform="translate(470 1100) scale(1.1)"/>
+                        <use href="#faisca" transform="translate(360 1232) scale(1.3)"/>
+                    </svg>
+                    <div class="fagulhas"><i></i><i></i><i></i><i></i><i></i><i></i></div>
                 </div>
-                <div class="legenda-resultados">
-                    <p>Evolução estratégica</p>
-                    <div><span>Critérios</span><span>Leitura</span><span>Ajustes</span></div>
-                    <small>Representação ilustrativa de progresso</small>
-                </div>
-            </section>
-            <section class="capitulo capitulo--faixa perguntas" id="perguntas" aria-labelledby="titulo-perguntas">
-                <div class="faixa-palco" aria-hidden="true"><i></i><i></i><i></i></div>
-                <div class="arte-perguntas" aria-hidden="true">
-                    <i style="--indice: 4"></i><i style="--indice: 3"></i><i style="--indice: 2"></i><i style="--indice: 1"></i><i style="--indice: 0"></i>
-                    <span class="cintila"></span>
-                </div>
-                <aside class="nota-perguntas">
-                    <p class="rotulo">Pontos de partida</p>
-                    <p>O primeiro passo é entender a questão que precisa de clareza.</p>
-                </aside>
-                <div class="texto">
-                    <p class="rotulo">06 <span aria-hidden="true">—</span> Perguntas frequentes</p>
-                    <h2 id="titulo-perguntas">Tire suas <em>dúvidas.</em></h2>
-                    <div class="expansoes">
-                        <details name="perguntas"><summary>Como funciona a consultoria?</summary><p>Veja no capítulo <a href="#metodologia">Metodologia</a> como contexto, escolhas e ação se relacionam.</p></details>
-                        <details name="perguntas"><summary>Para quem ela é indicada?</summary><p>Explore as <a href="#solucoes">frentes de trabalho</a> para organizar um problema ou avaliar caminhos.</p></details>
-                        <details name="perguntas"><summary>Como é realizado o primeiro atendimento?</summary><p>Para preparar uma primeira conversa, reúna o contexto do desafio e o que você deseja decidir.</p></details>
-                        <details name="perguntas"><summary>Como funciona o acompanhamento?</summary><p>O <a href="#resultados">capítulo sobre evolução</a> apresenta o papel do acompanhamento na revisão de prioridades e próximos passos.</p></details>
-                        <details name="perguntas"><summary>Como posso agendar uma conversa?</summary><p>Veja a <a href="#contato">seção de contato</a> para conferir a disponibilidade de um canal de atendimento.</p></details>
-                    </div>
-                </div>
-            </section>
-            <section class="capitulo capitulo--faixa contato" id="contato" aria-labelledby="titulo-contato">
-                <div class="faixa-palco" aria-hidden="true"><i></i><i></i><i></i></div>
-                <div class="arte-marca arte-marca--final" aria-hidden="true">
-                    <div class="halo-marca"></div>
-                    <div class="estrado"><i></i><i></i><i></i></div>
-                    <div class="orbita-marca orbita-marca--traseira"></div>
-                    <div class="monograma">
-                        <span class="chapa" style="--fatia: 15"></span>
-                        <span class="chapa" style="--fatia: 14"></span>
-                        <span class="chapa" style="--fatia: 13"></span>
-                        <span class="chapa" style="--fatia: 12"></span>
-                        <span class="chapa" style="--fatia: 11"></span>
-                        <span class="chapa" style="--fatia: 10"></span>
-                        <span class="chapa" style="--fatia: 9"></span>
-                        <span class="chapa" style="--fatia: 8"></span>
-                        <span class="chapa" style="--fatia: 7"></span>
-                        <span class="chapa" style="--fatia: 6"></span>
-                        <span class="chapa" style="--fatia: 5"></span>
-                        <span class="chapa" style="--fatia: 4"></span>
-                        <span class="chapa" style="--fatia: 3"></span>
-                        <span class="chapa" style="--fatia: 2"></span>
-                        <span class="chapa" style="--fatia: 1"></span>
-                        <span class="chapa chapa--frente" style="--fatia: 0"><i></i><i></i></span>
-                        <span class="monograma__alternativo">DG</span>
-                    </div>
-                    <div class="orbita-marca orbita-marca--frontal"><i class="cintila"></i><i class="cintila"></i></div>
-                    <div class="orbita-marca orbita-marca--fina"></div>
-                    <div class="facho-marca"></div>
-                    <i class="cintila arte-marca__base"></i>
-                </div>
-                <div class="texto">
-                    <h2 id="titulo-contato"><span>Vamos construir</span><em>o próximo passo?</em></h2>
-                    <p class="introducao">O canal de atendimento ainda não está disponível.</p>
-                    <div class="acoes"><a class="botao botao--principal" href="#origem">Voltar ao início <span class="seta-diagonal" aria-hidden="true"></span></a></div>
-                </div>
-            </section>
-        </div>
+            </div>
+
+            <div class="texto texto--contato pos" style="--x: 565; --y: 1126; --w: 240">
+                <h2 id="titulo-contato"><span>Vamos construir</span> <em>o próximo passo?</em></h2>
+                <p class="introducao">Fale comigo e descubra como a estratégia certa pode transformar seus resultados.</p>
+                <a class="botao botao--ouro" href="#contato">Agendar uma conversa <svg class="icone" aria-hidden="true"><use href="#i-diagonal"/></svg></a>
+            </div>
+        </section>
     </main>
-    <footer class="rodape"><span>Daniel Brandão · Consultoria profissional</span><span>Desenvolvimento RNCWEB</span></footer>
 </body>
 </html>
