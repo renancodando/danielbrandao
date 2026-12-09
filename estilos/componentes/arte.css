@@ -104,10 +104,11 @@
 }
 .tambor__sombra { fill: url(#sombra-tambor); }
 .tambor__vinco { fill: none; stroke: #0a0705; stroke-width: .7; opacity: .7; }
+.tambor__faixa { fill: none; stroke: #ffcf8a; stroke-width: .4; opacity: .45; }
 .tambor__tampo { fill: url(#tampo-polido); }
 .tambor__anel { fill: none; stroke: #e7a75a; stroke-width: .35; opacity: .55; }
 .tambor__reflexo { fill: url(#luz); opacity: .5; mix-blend-mode: screen; }
-.tambor__aro { fill: none; stroke: #b98a56; stroke-width: .5; opacity: .6; }
+.tambor__aro { fill: none; stroke: #e6cba4; stroke-width: .8; opacity: .75; }
 .tambor__borda { fill: none; stroke: #ffdca0; stroke-width: .9; filter: url(#brilho); }
 .tambor__pe { fill: none; stroke: #c98a44; stroke-width: .5; opacity: .6; }
 .espelho { fill: url(#espelho); mix-blend-mode: screen; }
