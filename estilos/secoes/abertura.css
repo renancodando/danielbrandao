@@ -111,6 +111,7 @@ h1 { max-width: none; font-size: calc(27 * var(--unidade)); }
 h2 { max-width: none; font-size: calc(23 * var(--unidade)); }
 h1 em, h2 em { color: #f1c27d; font-weight: 400; }
 h1 em { display: inline-block; }
+.abertura .introducao { margin-top: .36em; }
 
 .introducao {
     max-width: none;

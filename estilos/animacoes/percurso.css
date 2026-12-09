@@ -7,7 +7,7 @@
     @supports (animation-timeline: view()) and (animation-range: entry 0% entry 100%) {
         .capitulo { view-timeline: --andamento block; }
 
-        .capitulo :where(.chapa--frente, .chapa:nth-child(6n), .orbita-marca--frontal, .laminario i, .painel, .trama i, .pilares li, .colunata i, .arte-perguntas i) {
+        .capitulo :where(.chapa--frente, .chapa:nth-child(6n), .orbita-marca--frontal, .laminario i, .painel, .trama i:nth-child(odd), .trama__eixo, .pilares li, .colunata i, .arte-perguntas i) {
             animation-duration: auto;
             animation-timing-function: linear;
             animation-fill-mode: both;
@@ -37,7 +37,7 @@
 
         .identidade .laminario i { animation-name: abrir-laminario; }
         .solucoes .painel { animation-name: organizar-paineis; }
-        .metodologia .trama i {
+        .metodologia .trama :is(i:nth-child(odd), .trama__eixo) {
             animation-name: alinhar-trama;
             animation-range: entry 0% exit 65%;
         }

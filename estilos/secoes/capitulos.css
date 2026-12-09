@@ -351,3 +351,13 @@ main {
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+.identidade .faixa-palco::before, .perguntas .faixa-palco::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, transparent 12%,#bc713681 13%,transparent 14%,transparent 42%,#c5824694 42.5%,transparent 43%,transparent 90%,#ce894e71 91%,transparent 92%) 0 0 / 36% 100%,
+        repeating-linear-gradient(90deg, transparent 0 3%,#8d542e64 3.13% 3.3%,#38271762 3.35% 3.8%,transparent 4% 6.2%);
+    mask-image: radial-gradient(ellipse 32% 76% at 19% 27%,#000 15%,transparent 93%);
+}

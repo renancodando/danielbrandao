@@ -102,7 +102,7 @@
     background:
         radial-gradient(ellipse closest-side, transparent 77%, #5e39192b 82%, #efaa5166 86%, transparent 87% 90%, #c180396b 91%, transparent 93%),
         repeating-conic-gradient(from 6deg, #e6ad65a1 0 .5deg, transparent .6deg 3.9deg);
-    mask-image: radial-gradient(ellipse closest-side, transparent 76%, #000 83% 93%, transparent 97%);
+    mask-image: radial-gradient(ellipse closest-side, transparent 86%, #000 87% 94%, transparent 97%);
     transform: rotate(-15deg);
 }
 
@@ -199,12 +199,42 @@
     box-shadow: 0 0 calc(10 * var(--unidade)) #ea943c83;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .orbita-marca--frontal .cintila { animation: circular-reflexo 7s ease-in-out infinite alternate; }
-    .orbita-marca--frontal .cintila:first-child { animation-delay: -3.5s; }
+.chapa--frente i:first-child {
+    transform: scale(.965, .972);
+    background:
+        radial-gradient(ellipse 13% 8% at 17% 78%, #fff5d7 0%, #f6b761a6 32%, transparent 89%),
+        linear-gradient(90deg, #763813 2%, #ffbf68ab 7%, transparent 11%, #e39e5270 17%, #684126b8 22%, transparent 30%),
+        repeating-linear-gradient(0deg, transparent 0 10%, #ffe1b026 10.2% 10.6%, transparent 11% 18%),
+        linear-gradient(147deg, transparent 29%, #fff0cb77 30% 31%, transparent 33% 55%, #f4ceb17d 55.6% 56.5%, transparent 58%),
+        conic-gradient(from -34deg at 30% 46%, #25170d, #382c24 10deg, #886338 20deg, #fff2d4 37deg, #65432a 57deg, #b79880 72deg, #5f4a3d 87deg, #272626 106deg, #f9e6c3 122deg, #362719 137deg, #90562e 154deg, #fff1c1 174deg, #9d5a28 194deg, #493025 242deg, #a7642c 299deg, #25170d);
 }
 
-@keyframes circular-reflexo {
-    from { opacity: .68; transform: translateY(-4%) scale(.91); }
-    to { opacity: 1; transform: translateY(4%) scale(1.07); }
+.chapa--frente i:last-child {
+    transform: scale(.967, .978);
+    background:
+        linear-gradient(122deg, transparent 48%, #fff8d853 49%, transparent 51%),
+        linear-gradient(89deg, transparent 59%, #150f0c80 68%, #f3b27045 72%, transparent 78%, #f8c28b9c 88%, #895431 93%, #ffedc3 98%),
+        linear-gradient(160deg, #70431c, #f3b371 9%, #fff2d5 17%, #57371f 23%, #977655 34%, #30231b 49%, #f7c179 55%, #6a451f 64%, #24211f 73%, #e9aa64 83%, #593719 93%, #ffe6a1);
+}
+
+.orbita-marca--frontal { left: 2.2%; width: 94%; }
+.facho-marca {
+    inset-inline: 43% 40%;
+    background:
+        linear-gradient(90deg, transparent, #e9985b6b 28%, #ffefd9c9 47% 54%, #e6974c94 68%, transparent) center / 8% 100% no-repeat,
+        radial-gradient(ellipse 13% 54% at 50% 51%, #ffac5572, transparent),
+        linear-gradient(90deg, transparent, #a84f243a 42% 61%, transparent);
+}
+.arte-marca--abertura .arte-marca__base { left: 36.5%; }
+
+.estrado::after {
+    content: "";
+    position: absolute;
+    inset: 62% 1% 0;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse 5% 6% at 28% 22%, #ffedc5, #e28d3e, transparent),
+        radial-gradient(ellipse 8% 4% at 47% 23%, #fff2cb, #e89b52a0, transparent),
+        radial-gradient(ellipse 9% 4% at 84% 14%, #ffebad, #e3974caa, transparent),
+        radial-gradient(ellipse 1% 54% at 47% 44%, #ffd17d99, transparent);
 }
