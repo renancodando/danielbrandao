@@ -49,6 +49,7 @@
     display: grid;
     place-items: center;
     perspective: 155cqi;
+    transform-style: preserve-3d;
     perspective-origin: 50% 45%;
 }
 
@@ -194,7 +195,7 @@
     box-shadow: 0 0 9px #e5a65758;
 }
 
-.orbita::before {
+.orbita:nth-of-type(3n)::before {
     content: "";
     position: absolute;
     inset: -1px;

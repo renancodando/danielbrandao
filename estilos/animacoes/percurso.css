@@ -46,8 +46,14 @@
         .modulo b { animation-name: gravar-modulo; }
         .marcos { animation-name: revelar-marcos; }
 
-        .ambiente::after {
-            animation: horizonte 1ms linear both;
+        .cabecalho::after {
+            content: "";
+            position: absolute;
+            inset: auto 0 -1px;
+            height: 1px;
+            background: var(--cor-dourado);
+            transform-origin: left;
+            animation: acompanhar-percurso 1ms linear both;
             animation-timeline: scroll(root block);
         }
 

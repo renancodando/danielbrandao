@@ -7,7 +7,13 @@
 @media (prefers-reduced-motion: no-preference) {
     .engenharia { animation: montar-volume 1.15s var(--curva) both; }
     .abertura :is(h1, .rotulo, .introducao) { animation: revelar-tipografia .82s var(--curva) both; }
-    .fundacao::before { animation: conduzir-reflexo 19s linear infinite; }
+    @supports (offset-path: ellipse(48% 48% at 50% 50%)) {
+        .orbita:nth-of-type(3n)::after {
+            inset: 0 auto auto 0;
+            offset-path: ellipse(48% 48% at 50% 50%);
+            animation: conduzir-reflexo 24s linear infinite;
+        }
+    }
 }
 
 @keyframes montar-volume {
@@ -21,7 +27,7 @@
 }
 
 @keyframes conduzir-reflexo {
-    to { transform: rotate(360deg); }
+    to { offset-distance: 100%; }
 }
 
 @keyframes gravar-modulo {

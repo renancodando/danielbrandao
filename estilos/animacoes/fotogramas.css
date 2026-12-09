@@ -126,7 +126,7 @@
     76% { opacity: 0; transform: translateY(-2cqi); }
 }
 
-@keyframes horizonte {
-    from { transform: translateX(-6%) rotate(-4deg); }
-    to { transform: translateX(6%) rotate(4deg); }
+@keyframes acompanhar-percurso {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
 }
