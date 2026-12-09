@@ -4,19 +4,29 @@
 .fita--clara { fill: url(#fita-clara); stroke: #fff0cc; stroke-width: .5; filter: url(#brilho); }
 .fita--fina { fill: url(#fita-h); stroke-width: .5; opacity: .85; }
 .rocha { fill: url(#rocha); stroke: #6a5a48; stroke-width: .5; filter: url(#pedra); }
+.fita-torcida { fill: url(#fita-v); stroke: #f0bd7a; stroke-width: .4; }
+.fita-torcida__fundo { fill: #17110d; stroke: #9a6a3a; stroke-width: .5; opacity: .9; }
+.fita-torcida__brilho { fill: none; stroke: #fff0cf; stroke-width: 1.2; stroke-linecap: round; filter: url(#brilho); opacity: .8; }
+.predio path { fill: none; stroke: #6a4a2c; stroke-width: .6; }
+.predio__janelas rect { fill: #ffb45c; filter: url(#brilho); }
+.clarao ellipse { fill: url(#luz); opacity: .55; mix-blend-mode: screen; }
+.lampada { fill: #fff3d6; filter: url(#brilho-forte); }
+.fio-ouro { fill: none; stroke: #e7ad62; stroke-width: .9; filter: url(#brilho); }
+.brasa { fill: #ff9a3a; opacity: .35; filter: url(#difuso); }
 .rocha--clara { fill: #3c3936; stroke: #8a827a; opacity: .8; }
 .rocha--media { fill: #22201e; stroke: #5d5650; }
 
-.mostrador circle, .mostrador ellipse { fill: none; stroke: #73502e; stroke-width: .8; opacity: .75; }
-.mostrador .mostrador__marcas { stroke: #a5703c; stroke-width: 7; stroke-dasharray: .9 4.3; opacity: .55; }
+.mostrador circle, .mostrador ellipse { fill: none; stroke: #8a6a4a; stroke-width: 1; opacity: .8; }
+.mostrador .mostrador__marcas { stroke: #b0906c; stroke-width: 9; stroke-dasharray: 1 4.2; opacity: .7; }
 .mostrador--final ellipse { opacity: .8; stroke: #c48a4c; }
 
 .orbita ellipse, .orbita path { fill: none; stroke: #ffc477; stroke-width: 1.1; }
-.orbita--tras { opacity: .5; }
+.orbita--tras { opacity: .75; }
+.abertura .orbita--tras > ellipse:first-child { stroke-width: 3.2; stroke: #e9b878; filter: url(#brilho); }
 .orbita__fina { stroke-width: .5; opacity: .7; }
-.orbita--frente .orbita__vidro { stroke: #ffdcaa; stroke-width: 7; opacity: .14; filter: none; }
-.orbita--frente .orbita__fina { stroke: #fff1d2; stroke-width: .8; opacity: .9; }
-.orbita--frente path { stroke: #ffd796; stroke-width: 2.3; filter: url(#brilho); }
+.orbita--frente .orbita__vidro { stroke: #f2cd98; stroke-width: 8; opacity: .3; filter: none; }
+.orbita--frente .orbita__fina { stroke: #fff1d2; stroke-width: .7; opacity: .8; }
+.orbita--frente path { stroke: #ffc879; stroke-width: 3; filter: url(#brilho); }
 .orbita__luz { fill: #fff7e4; filter: url(#brilho-forte); }
 
 .anel-luz { fill: none; stroke: #ffc46c; stroke-width: 1; filter: url(#brilho); }

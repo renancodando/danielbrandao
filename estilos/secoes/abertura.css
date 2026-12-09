@@ -2,10 +2,10 @@
     display: flex;
     align-items: center;
     gap: calc(9 * var(--u));
-    margin-top: calc(8 * var(--u));
+    margin-top: calc(10 * var(--u));
 }
 
-.texto--abertura .introducao { width: calc(212 * var(--u)); font-size: calc(9 * var(--u)); line-height: 1.33; }
+.texto--abertura .introducao { margin-top: calc(9 * var(--u)); width: calc(212 * var(--u)); font-size: calc(9 * var(--u)); line-height: 1.27; }
 
 .indicadores { display: grid; gap: calc(4.5 * var(--u)); }
 
@@ -26,6 +26,8 @@
     transition: border-color .35s, box-shadow .35s, translate .35s var(--curva);
 }
 
+.indicadores li:nth-child(2) { padding-bottom: calc(3 * var(--u)); }
+.indicadores li:nth-child(3) { padding-bottom: calc(8 * var(--u)); }
 .indicadores li:hover { translate: calc(-2 * var(--u)) 0; border-color: #ffcd86; }
 .indicadores .icone { width: calc(17 * var(--u)); height: calc(17 * var(--u)); color: #e8a95a; stroke-width: 1.4; }
 .indicadores p { font-size: calc(6.7 * var(--u)); line-height: 1.2; color: #dcd1c3; }

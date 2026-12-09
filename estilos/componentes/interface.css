@@ -7,7 +7,7 @@ main {
     margin-inline: auto;
     outline: 0;
     background:
-        radial-gradient(46% 11% at 52% 12%, #261a10, #0000 72%),
+        radial-gradient(46% 11% at 52% 12%, #1a120b, #0000 72%),
         radial-gradient(40% 9% at 22% 30%, #2f2219, #0000 72%),
         radial-gradient(48% 10% at 62% 43%, #33251a, #0000 72%),
         radial-gradient(44% 9% at 46% 57%, #2c2017, #0000 72%),
@@ -56,7 +56,7 @@ main {
 }
 
 h1, h2 { font-family: var(--serifa); font-weight: 500; color: #f4efe8; text-wrap: balance; }
-h1 { margin-top: calc(4 * var(--u)); font-size: calc(29.4 * var(--u)); line-height: .82; letter-spacing: -.004em; }
+h1 { margin-top: calc(7.5 * var(--u)); font-size: calc(29.4 * var(--u)); line-height: .72; letter-spacing: -.004em; }
 h2 { margin-top: calc(5 * var(--u)); font: 300 calc(21.5 * var(--u))/.9 var(--titulo); letter-spacing: 0; }
 h1 em, h2 em {
     font-family: var(--serifa);
@@ -94,7 +94,7 @@ h1 em { display: block; font-size: 1.17em; }
 .marca {
     position: absolute;
     left: calc(51 * var(--u));
-    top: calc(7 * var(--u));
+    top: calc(2 * var(--u));
     display: flex;
     align-items: center;
 }
@@ -139,8 +139,7 @@ h1 em { display: block; font-size: 1.17em; }
 .navegacao a {
     position: relative;
     padding-block: calc(4 * var(--u));
-    font-size: calc(9.8 * var(--u));
-    line-height: 1;
+    font: 400 calc(9.8 * var(--u))/1 var(--titulo);
     color: #ece6dd;
     transition: color .3s;
 }
@@ -211,10 +210,20 @@ h1 em { display: block; font-size: 1.17em; }
     height: calc(24 * var(--u));
 }
 
+.botao--agenda { justify-content: flex-start; gap: calc(8 * var(--u)); padding-left: calc(9 * var(--u)); font: 400 calc(9.35 * var(--u))/1 var(--titulo); }
+.botao--agenda .icone--seta { margin-left: calc(3 * var(--u)); }
+
+@media (min-width: 841px) {
+    .navegacao a:nth-child(2) { margin-left: calc(-1 * var(--u)); }
+    .navegacao a:nth-child(3) { margin-left: calc(7 * var(--u)); }
+    .navegacao a:nth-child(4) { margin-left: calc(5 * var(--u)); }
+    .navegacao a:nth-child(5) { margin-left: calc(2 * var(--u)); }
+    .navegacao a:nth-child(6) { margin-left: calc(-3 * var(--u)); }
+}
 .botao--agenda .icone:first-child { width: calc(14 * var(--u)); height: calc(14 * var(--u)); }
 
 .botao--brilho {
-    width: calc(116 * var(--u));
+    width: calc(114 * var(--u));
     height: calc(24.5 * var(--u));
     border-color: #f0b56c;
     font-size: calc(9.2 * var(--u));
