@@ -1,4 +1,4 @@
-.resultados h2 { font-size: calc(19.8 * var(--u)); line-height: .92; }
+.resultados h2 { font-size: calc(23 * var(--u)); line-height: .8; }
 .resultados h2 em { display: block; }
 .resultados .introducao { width: calc(170 * var(--u)); font-size: calc(7.8 * var(--u)); line-height: 1.3; }
 
@@ -88,7 +88,7 @@
 .estrelas { display: flex; justify-content: space-between; color: #ffbe5c; filter: drop-shadow(0 0 calc(3 * var(--u)) #ff9a33); }
 .estrelas .icone { width: calc(10 * var(--u)); height: calc(10 * var(--u)); stroke: none; fill: currentColor; }
 
-.texto--faq h2 { font-size: calc(19.5 * var(--u)); line-height: 1; }
+.texto--faq h2 { font-size: calc(22.8 * var(--u)); line-height: 1; }
 .duvidas { display: grid; gap: calc(2.2 * var(--u)); margin-top: calc(8 * var(--u)); }
 .duvidas details {
     border: 1px solid #b99a7a73;

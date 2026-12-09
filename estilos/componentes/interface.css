@@ -46,12 +46,13 @@ main {
     background: linear-gradient(90deg, #d39b5c, #8a5a2c80);
 }
 
-h1, h2 { font-family: var(--serifa); font-weight: 600; color: #f4efe8; text-wrap: balance; }
-h1 { margin-top: calc(6 * var(--u)); font-size: calc(27.6 * var(--u)); line-height: .88; letter-spacing: -.004em; }
-h2 { margin-top: calc(5 * var(--u)); font-size: calc(21.5 * var(--u)); line-height: .9; }
+h1, h2 { font-family: var(--serifa); font-weight: 500; color: #f4efe8; text-wrap: balance; }
+h1 { margin-top: calc(4 * var(--u)); font-size: calc(29.4 * var(--u)); line-height: .82; letter-spacing: -.004em; }
+h2 { margin-top: calc(5 * var(--u)); font: 300 calc(21.5 * var(--u))/.9 var(--titulo); letter-spacing: 0; }
 h1 em, h2 em {
+    font-family: var(--serifa);
     font-style: italic;
-    font-weight: 600;
+    font-weight: 700;
     font-size: 1.1em;
     letter-spacing: .012em;
     padding-right: .06em;
@@ -60,7 +61,7 @@ h1 em, h2 em {
     background-clip: text;
     color: transparent;
 }
-h1 em { display: block; }
+h1 em { display: block; font-size: 1.17em; }
 
 .introducao {
     margin-top: calc(6 * var(--u));

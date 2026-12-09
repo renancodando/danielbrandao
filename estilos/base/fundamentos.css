@@ -2,6 +2,7 @@
 @font-face { font-family: "Cormorant"; src: url("../../recursos/fontes/cormorant-italico.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Montserrat"; src: url("../../recursos/fontes/montserrat.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Monograma"; src: url("../../recursos/fontes/playfair-dg.woff2") format("woff2"); font-weight: 400 900; font-display: block; }
+@font-face { font-family: "Lato"; src: url("../../recursos/fontes/lato-leve.woff2") format("woff2"); font-weight: 300; font-display: swap; }
 
 @property --x { syntax: "*"; inherits: false; }
 @property --y { syntax: "*"; inherits: false; }
@@ -18,6 +19,7 @@
     --chama: #ff9a2e;
     --serifa: "Cormorant", "Cormorant Garamond", Georgia, serif;
     --sans: "Montserrat", system-ui, sans-serif;
+    --titulo: "Lato", "Helvetica Neue", system-ui, sans-serif;
     --curva: cubic-bezier(.22, 1, .36, 1);
     --ouro-texto: linear-gradient(176deg, #ffe7b4 8%, #f2b866 42%, #c98436 70%, #f7cf8a 96%);
 }

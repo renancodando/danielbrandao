@@ -1,53 +1,13 @@
-.monograma { position: absolute; inset: 0; }
-
-.letra {
-    --e: var(--u);
-    font: 600 calc(var(--t) * var(--u))/1 "Monograma", "Playfair Display", Didot, serif;
-    color: transparent;
-    scale: var(--sx, 1) 1;
-    transform-origin: 0 0;
-    text-shadow:
-        calc(-.8 * var(--e)) calc(-.3 * var(--e)) 0 #f3c47f,
-        calc(-1.8 * var(--e)) calc(-.65 * var(--e)) 0 #6b4220,
-        calc(-2.8 * var(--e)) calc(-1 * var(--e)) 0 #94602d,
-        calc(-3.8 * var(--e)) calc(-1.35 * var(--e)) 0 #4a2c14,
-        calc(-4.8 * var(--e)) calc(-1.7 * var(--e)) 0 #c98a45,
-        calc(-5.8 * var(--e)) calc(-2.05 * var(--e)) 0 #2f1c0d,
-        calc(-6.8 * var(--e)) calc(-2.4 * var(--e)) 0 #20130a,
-        calc(-7.8 * var(--e)) calc(-2.75 * var(--e)) 0 #140c06,
-        0 0 calc(18 * var(--u)) #ff8c2a4d;
-    filter: drop-shadow(0 0 calc(4 * var(--u)) #ff9a3a40);
-    user-select: none;
-}
-
-.letra::before, .letra::after {
-    content: attr(data-letra);
-    position: absolute;
-    inset: 0;
-    text-shadow: none;
-}
-
-/* O degradê em faixas imita o vidro dourado da referência; sem ele a letra vira plástico laranja. */
-.letra::before {
-    background:
-        linear-gradient(100deg, transparent 0 26%, #fffdf5d9 29%, transparent 33% 60%, #fff3d899 63%, transparent 66%) 0 0 / 260% 100% no-repeat,
-        linear-gradient(180deg, #ffffff38, transparent 28% 72%, #ffb45a59),
-        linear-gradient(95deg, #3b2714 0%, #fff6e0 6%, #d9a868 10%, #4a2f18d9 16%, #14100cb3 24%, #a37445e6 31%, #ffeccc 35%, #b07a40 40%, #2a1c11c7 50%, #6e4b2ae6 58%, #f6d29a 66%, #fff8ea 69%, #a8692e 74%, #1c130cc7 84%, #d59a52 92%, #fff0cf 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-stroke: calc(1.1 * var(--u)) #ffe0a3;
-}
-
-.letra::after {
-    -webkit-text-stroke: calc(.5 * var(--u)) #fff8e8e6;
-    translate: calc(1.6 * var(--u)) calc(1.3 * var(--u));
-    scale: .982;
-    mask-image: linear-gradient(125deg, #000 0 30%, transparent 46% 62%, #000 82%);
-    opacity: .8;
-}
-
-.monograma--abertura .letra--d { --t: 246; --sx: 1.15; }
-.monograma--abertura .letra--g { --t: 226; }
-.monograma--final .letra { --e: calc(var(--u) * .8); }
-.monograma--final .letra--d { --t: 200; --sx: 1.22; }
-.monograma--final .letra--g { --t: 150; --sx: 1.02; }
+/* DG em vetor: o glifo da Playfair 900 virou path, então dá pra empilhar vidro, bisel e brilho sem depender de text-shadow. */
+.dg__halo { fill: #ff8a24; opacity: .42; filter: url(#difuso); }
+.dg__lado use { fill: #23150b; fill-opacity: .82; stroke: #8a5526; stroke-width: .35; stroke-opacity: .5; }
+.dg__lado .dg__fundo { fill: url(#dg-lado); stroke: #ffc46e; stroke-width: 1.2; stroke-opacity: 1; filter: url(#brilho); }
+.dg__face { fill: url(#dg-face); }
+.dg__faixas { fill: url(#dg-faixas); mix-blend-mode: screen; }
+.dg__facetas { fill: url(#dg-facetas); mix-blend-mode: screen; }
+.dg__calor { fill: none; stroke: #ff9f38; stroke-width: 24; opacity: .42; filter: url(#difuso); }
+.dg__sombra { fill: none; stroke: #1a0d05; stroke-width: 10; opacity: .45; }
+.dg__bisel { fill: none; stroke: url(#dg-aro); stroke-width: 5.5; }
+.dg__fio { fill: none; stroke: #ffe9c0; stroke-width: .6; opacity: .7; }
+.dg--contato .dg__sombra { stroke-width: 9; }
+.dg--contato .dg__bisel { stroke-width: 4.5; }
