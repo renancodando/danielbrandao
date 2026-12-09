@@ -1,58 +1,186 @@
-.arte-estatica--marca {
-    display: grid;
-    place-items: center;
-    position: relative;
-    width: 100%;
-    aspect-ratio: 1.2;
-    container-type: inline-size;
-    background: radial-gradient(ellipse, #352310 0%, transparent 68%);
-}
-
-.marca-procedural {
-    display: grid;
-    place-items: center;
-    position: relative;
-    width: 100%;
-    height: 100%;
-    perspective: 1050px;
-}
-
-.marca-procedural__volume {
-    display: grid;
-    place-items: center;
-    width: 100%;
-    height: 90%;
-    transform-style: preserve-3d;
-    transform: rotateX(8deg) rotateY(-13deg);
-}
-
-.lamina {
-    grid-area: 1 / 1;
-    display: block;
-    padding-inline: .07em .15em;
-    color: transparent;
-    -webkit-text-stroke: .018em #91663c;
-    background: linear-gradient(148deg, #ffda9b, #746048 24%, #382719 34%, #131415 48%, #6f4d26 68%, #221810 80%, #9f7848);
-    background-clip: text;
-    font: 700 clamp(6rem, 21vw, 25rem)/.93 var(--fonte-editorial);
-    font: 700 60cqi/.93 var(--fonte-editorial);
-    letter-spacing: -.17em;
-    transform: translateZ(calc(var(--ordem) * 1.8px));
-}
-
-.lamina--frente {
-    -webkit-text-stroke: .006em #f0c688;
-    background-image: linear-gradient(131deg, #3a2821 13%, #ffe6ae 23%, #8b623c 30%, #2d221b 38%, #e0b680 45%, #59412b 51%, #1f1b19 59%, #a47442 70%, #ffe3aa 76%, #4e3324 86%);
-}
-
-.anel-abertura {
+.arte-marca {
+    --passo-metal: calc(var(--unidade) * .9);
     position: absolute;
-    inset: 8% 5%;
-    border: 1px solid #9d7147a6;
-    border-top-color: var(--cor-luz);
-    border-radius: 50%;
-    transform: rotateX(54deg) rotateZ(-25deg);
-    box-shadow: inset 0 1px 6px #edab622c, 0 1px 7px #edab6230;
+    isolation: isolate;
+    pointer-events: none;
+    width: calc(451 * var(--unidade));
+    height: calc(253 * var(--unidade));
 }
 
-.anel-abertura:nth-child(2) { inset: 3% 12%; transform: rotateX(49deg) rotateY(-30deg) rotateZ(35deg); }
+.arte-marca--abertura { left: 29.95%; top: calc(24 * var(--unidade)); }
+.arte-marca--final { left: 14.4%; top: 0; }
+
+.monograma {
+    --d: shape(evenodd from 0% 0%,
+        line to 37% 0%, curve to 99% 49% with 77% -1% / 100% 15%,
+        curve to 46% 99% with 100% 81% / 77% 99%, line to 1% 100%,
+        line to 1% 96%, curve to 14% 88% with 11% 95% / 14% 93%,
+        line to 14% 15%, curve to 0% 4% with 14% 9% / 11% 5%, close,
+        move to 31% 5%, line to 31% 89%,
+        curve to 40% 94% with 31% 92% / 32% 94%,
+        curve to 77% 50% with 65% 93% / 77% 76%,
+        curve to 36% 5% with 77% 23% / 65% 5%, close);
+    --g: shape(from 97% 4%,
+        line to 98% 30%, line to 88% 30%,
+        curve to 58% 5% with 83% 15% / 72% 6%,
+        curve to 20% 51% with 35% 4% / 20% 26%,
+        curve to 59% 96% with 20% 76% / 38% 96%,
+        curve to 80% 89% with 68% 96% / 76% 94%,
+        line to 80% 63%, curve to 67% 58% with 78% 59% / 73% 57%, line to 48% 61%, line to 59% 51%,
+        line to 100% 51%, line to 100% 56%, curve to 93% 65% with 96% 56% / 93% 60%,
+        line to 93% 86%, curve to 57% 100% with 86% 95% / 72% 100%,
+        curve to 0% 52% with 25% 100% / 0% 81%,
+        curve to 59% 0% with 0% 22% / 23% 0%,
+        curve to 97% 4% with 76% 0% / 88% 4%, close);
+    --reflexos-letra:
+        linear-gradient(104deg, #fff0cd 0%, #9c6b3c 3%, #2a190d 7%, #f9b862 11%, #52300f 15%, transparent 24%, #0e0b0880 68%, #fff4dcbe 92%, #7f460e 100%),
+        linear-gradient(173deg, #6a3d19 0%, #ffe2a9 2%, #9b5d20 5%, #23130a 12%, #f6bc77 19%, #ffe9bc 24%, #58402d 31%, #2c211d 52%, #826042 59%, #25211d 67%, #f9c07c 79%, #775033 89%, #fff0c8 95%, #ce7430 100%);
+    position: absolute;
+    inset: 15.1% auto auto 12.65%;
+    z-index: 3;
+    width: 63.8%;
+    height: 65.5%;
+    transform-origin: 48% 72%;
+}
+
+.chapa {
+    position: absolute;
+    inset: 0;
+    transform: translate(calc(var(--fatia) * var(--passo-metal) * -1), calc(var(--fatia) * var(--passo-metal) * -.18));
+}
+
+.chapa::before, .chapa::after, .chapa--frente i {
+    content: "";
+    position: absolute;
+    width: 60%;
+    height: 100%;
+    background: repeating-linear-gradient(168deg, transparent 0 8%, #ffe0af35 8.3% 8.8%, transparent 9% 14%), var(--reflexos-letra);
+}
+
+.chapa::before, .chapa--frente i:first-child { left: 0; clip-path: var(--d); z-index: 2; }
+.chapa::after, .chapa--frente i:last-child { right: 0; width: 48%; height: 94%; bottom: 0; clip-path: var(--g); }
+.chapa:nth-child(n + 3):nth-child(-n + 7) { opacity: .74; }
+.chapa:nth-child(n + 8):nth-child(-n + 12) { opacity: .85; }
+
+.chapa--frente::before, .chapa--frente::after {
+    background: linear-gradient(146deg, #fffbe0 1%, #b17a40 3%, #684019 9%, #fff8d9 21%, #bb7941 36%, #fff1c8 56%, #60300c 68%, #ffd38c 84%, #fff2c3 94%, #df8c39 100%);
+}
+
+.chapa--frente i {
+    z-index: 1;
+    inset: 1px auto auto;
+    transform: scale(.982, .979);
+    background:
+        repeating-linear-gradient(0deg, transparent 0 12%, #ffdfa524 12.3% 12.65%, transparent 13% 18%),
+        linear-gradient(150deg, transparent 21%, #fff0dc70 23%, transparent 24% 47%, #ffd39c55 49%, transparent 50% 82%, #ffedc189 85%, transparent 86%),
+        linear-gradient(116deg, #ac5e20, #fff5d8 8%, #785133 16%, #caa281 23%, #383231 33%, #a07a48 43%, #211914 53%, #ffd99d 61%, #b0713a 73%, #24170e 84%, #ffdf9a 100%);
+}
+
+.chapa--frente i:first-child { z-index: 3; }
+.chapa--frente i:last-child { top: auto; }
+
+.monograma__alternativo { display: none; }
+
+@supports not (clip-path: shape(from 0% 0%, line to 100% 100%, close)) {
+    .chapa { display: none; }
+    .monograma__alternativo {
+        display: block;
+        font: 700 calc(195 * var(--unidade))/.83 var(--fonte-editorial);
+        letter-spacing: -.17em;
+        color: #d79c59;
+        background: var(--reflexos-letra);
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        -webkit-text-stroke: 1px #edbf7f;
+    }
+}
+
+.halo-marca {
+    position: absolute;
+    inset: -2% 13% 3% 8%;
+    border-radius: 50%;
+    background:
+        radial-gradient(ellipse closest-side, transparent 77%, #5e39192b 82%, #efaa5166 86%, transparent 87% 90%, #c180396b 91%, transparent 93%),
+        repeating-conic-gradient(from 6deg, #e6ad65a1 0 .5deg, transparent .6deg 3.9deg);
+    mask-image: radial-gradient(ellipse closest-side, transparent 76%, #000 83% 93%, transparent 97%);
+    transform: rotate(-15deg);
+}
+
+.orbita-marca {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 37%;
+    top: 18%;
+    border: 1px solid #a26536;
+    border-radius: 50%;
+    transform: rotate(-21deg);
+    pointer-events: none;
+}
+
+.orbita-marca--traseira { top: 25%; left: 11%; width: 89%; height: 33%; transform: rotate(-30deg); opacity: .6; border-color: #d9a86f; }
+
+.orbita-marca--frontal {
+    z-index: 4;
+    border-color: transparent #ffcf81 #fff1c2 #f6b165;
+    border-bottom-width: max(1px, calc(1.8 * var(--unidade)));
+    box-shadow: 0 6px 7px -7px #fff3bb, 0 9px 15px -10px #fa8e1b, inset 0 -5px 8px -8px #fff7d1;
+}
+
+.orbita-marca--frontal::before {
+    content: "";
+    position: absolute;
+    inset: 0 -1px 1px;
+    border-radius: inherit;
+    background: conic-gradient(from 33deg, #ffda88, transparent 19%, #fff5d5 28%, #d98634 39%, #fff0b5 49%, #ffbc6022 67%, transparent 72%, #fbc688 76%, #aa612b55 93%, #ffda88);
+    mask-image: radial-gradient(ellipse closest-side, transparent 96%, #000 97%);
+    opacity: .72;
+}
+
+.orbita-marca--frontal .cintila:first-child { left: -1.2%; top: 45%; --tamanho-faisca: 9%; }
+.orbita-marca--frontal .cintila:last-child { right: -1.4%; top: 38%; --tamanho-faisca: 12%; }
+.orbita-marca--fina { top: 27%; left: 10%; width: 91%; height: 33%; border-color: #c6935870; transform: rotate(-17deg); z-index: 5; mask-image: linear-gradient(90deg,#000,transparent 36% 52%,#000); }
+
+.estrado {
+    position: absolute;
+    inset: 66% -7% auto -18%;
+    height: 33%;
+}
+
+.estrado i {
+    position: absolute;
+    inset: 12% 1% 4%;
+    border: 1px solid #ad7541;
+    border-radius: 50% / 44%;
+    background:
+        linear-gradient(0deg, #0b0909 1%, #f6a250 6%, #291710 14%, transparent 31%),
+        repeating-linear-gradient(90deg, #080807 0 2%, #9f5c28 2.2%, #ca8c50 2.5%, #20140d 3%, #0b0a09 9%, #21120b 14%),
+        linear-gradient(90deg, #130e0b, #ffc37d 40%, #21160f 52%, #d59147 90%, #090807);
+    box-shadow: 0 calc(5 * var(--unidade)) calc(8 * var(--unidade)) #000c;
+}
+
+.estrado i::before {
+    content: "";
+    position: absolute;
+    inset: -1px -1px 38%;
+    border: 1px solid #ffd18d;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at 50% 59%, #160f0a 0 26%, #332116 33%, #975729 34%, #151617 37%, #120e0b 54%, #fbbe76 55%, #52321c 57%, #24160f 58% 62%, #de9855 63%, #080808 66%, #0a0908);
+}
+
+.estrado i:nth-child(2) { inset: 1% 10% 31%; }
+.estrado i:nth-child(3) { inset: -6% 20% 46%; }
+
+.facho-marca {
+    position: absolute;
+    z-index: 4;
+    inset: -3% 40% 0 36%;
+    opacity: .8;
+    background:
+        linear-gradient(90deg, transparent 49%, #ffe7bacc 50%, transparent 52%) center / 11% 100% no-repeat,
+        radial-gradient(ellipse 13% 54% at 50% 51%, #ffac555e, transparent),
+        linear-gradient(90deg, transparent, #a84f243a 42% 61%, transparent);
+    mask-image: linear-gradient(0deg, transparent, #000 14% 35%, transparent 51% 64%, #000 77% 89%, transparent);
+}
+
+.arte-marca__base { z-index: 5; left: 39%; top: 66%; --tamanho-faisca: 15%; }

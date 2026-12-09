@@ -1,12 +1,9 @@
 /* Daniel Brandão · Desenvolvimento RNCWEB */
 @import url("base/fundamentos.css");
 @import url("componentes/interface.css");
-@import url("componentes/monograma.css");
-@import url("componentes/estrutura.css");
-@import url("componentes/composicoes-estaticas.css");
 @import url("secoes/composicao.css");
 @import url("secoes/leitura.css");
-@import url("responsividade/adaptacoes.css");
-@import url("animacoes/fotogramas.css");
-@import url("animacoes/ambiente.css");
-@import url("animacoes/percurso.css");
+@import url("componentes/composicoes-estaticas.css");
+@import url("componentes/metal.css");
+@import url("componentes/monograma.css");
+@import url("secoes/abertura.css");
