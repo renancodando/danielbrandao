@@ -311,3 +311,42 @@
     mask-image: linear-gradient(#000, #0005 42%, #000 82%, transparent);
 }
 @media (max-width:720px) { .tracado-identidade::before { display: none; } }
+
+/* As luzes e os fundos cruzam as juntas entre as faixas. */
+main {
+    background:
+        radial-gradient(ellipse at 51% 17%, #392619, transparent 20%),
+        radial-gradient(ellipse at 44% 46%, #241912, transparent 35%),
+        radial-gradient(ellipse at 39% 83%, #392518, transparent 29%), #080809;
+}
+.capitulo--faixa { background: transparent; }
+.capitulo--faixa::before {
+    content: "";
+    position: absolute;
+    z-index: -2;
+    inset: -6% 0;
+    pointer-events: none;
+    background: var(--fundo-capitulo);
+    mask-image: linear-gradient(transparent, #000 17% 83%, transparent);
+}
+.capitulo--faixa .faixa-palco::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse calc(43 * var(--unidade)) calc(2.5 * var(--unidade)) at var(--luz-primaria, 52% 91%), #ffedd4b9, #e78b36a3 33%, transparent),
+        radial-gradient(ellipse calc(22 * var(--unidade)) calc(13 * var(--unidade)) at var(--luz-primaria, 52% 91%), #ffbe695e, transparent 90%),
+        radial-gradient(ellipse calc(25 * var(--unidade)) calc(1.8 * var(--unidade)) at var(--luz-secundaria, 87% 15%), #ffdfac9e, #e78b3670 33%, transparent),
+        radial-gradient(ellipse calc(20 * var(--unidade)) calc(13 * var(--unidade)) at var(--luz-secundaria, 87% 15%), #ffa75053, transparent 90%);
+}
+.identidade { --luz-primaria: 50% 94%; --luz-secundaria: 72% 8%; }
+.solucoes { --luz-primaria: 54% 87%; --luz-secundaria: 89% 4%; }
+.metodologia { --luz-primaria: 92% 21%; --luz-secundaria: 3% 93%; }
+.confianca { --luz-primaria: 53% 79%; --luz-secundaria: 85% 21%; }
+.resultados { --luz-primaria: 5% 98%; --luz-secundaria: 63% 18%; }
+.perguntas { --luz-primaria: 27% 91%; --luz-secundaria: 85% 3%; }
+.contato { --luz-primaria: 79% 94%; --luz-secundaria: 14% 74%; }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+}
