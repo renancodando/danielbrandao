@@ -110,3 +110,23 @@
     color: var(--cor-secundaria);
     font-size: .75rem;
 }
+
+.seta-diagonal {
+    display: inline-block;
+    position: relative;
+    width: .61rem;
+    aspect-ratio: 1;
+    border-top: 1px solid currentColor;
+    border-right: 1px solid currentColor;
+}
+
+.seta-diagonal::after {
+    content: "";
+    position: absolute;
+    top: -.02rem;
+    right: 0;
+    width: .77rem;
+    border-top: 1px solid currentColor;
+    transform: rotate(-45deg);
+    transform-origin: right;
+}

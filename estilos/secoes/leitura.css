@@ -117,7 +117,3 @@
     .quadro-direita .texto { grid-column: 1; }
     .quadro-direita .arte-estatica { grid-area: 1 / 1; }
 }
-
-@media (max-width: 920px) {
-    .navegacao a:not(.botao) { display: none; }
-}

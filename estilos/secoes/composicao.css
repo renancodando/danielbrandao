@@ -38,10 +38,10 @@ h1, h2 {
     font-weight: 400;
     line-height: .99;
     letter-spacing: -.055em;
-    text-wrap: balance;
+    text-wrap: pretty;
 }
 
-h1 { max-width: 13ch; font-size: clamp(3.5rem, 6vw, 7.25rem); }
+h1 { max-width: 16ch; font-size: clamp(3.1rem, 5.32vw, 7.25rem); }
 h2 { max-width: 14ch; font-size: clamp(2.75rem, 5vw, 5.8rem); }
 h1 em, h2 em { color: var(--cor-luz); font-weight: 400; }
 

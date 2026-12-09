@@ -25,3 +25,25 @@
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+@media (max-width: 920px) {
+    :root { --altura-cabecalho: 6.3rem; }
+    .cabecalho { flex-wrap: wrap; gap: 0; padding-block: .38rem 0; }
+    .navegacao {
+        width: 100%;
+        gap: clamp(.8rem, 3.4vw, 1.5rem);
+        overflow-x: auto;
+        scrollbar-width: thin;
+        scrollbar-color: var(--cor-bronze) transparent;
+        padding-inline: 5px;
+        margin-inline: -5px;
+    }
+    .navegacao a:not(.botao) { display: inline-flex; white-space: nowrap; }
+    .navegacao a:focus-visible { outline-offset: -2px; }
+    .navegacao .botao {
+        position: absolute;
+        top: .45rem;
+        right: var(--margem);
+        min-height: 44px;
+    }
+}

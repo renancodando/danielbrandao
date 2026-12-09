@@ -20,7 +20,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { scroll-padding-top: var(--altura-cabecalho); }
+:is(a, summary):focus { scroll-margin-top: calc(var(--altura-cabecalho) + .75rem); }
 
 body {
     margin: 0;
