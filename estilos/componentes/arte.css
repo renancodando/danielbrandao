@@ -7,9 +7,10 @@
 .fita--fina { fill: url(#fita-h); stroke-width: .5; opacity: .85; }
 .rocha { fill: url(#rocha); stroke: #6a5a48; stroke-width: .5; filter: url(#pedra); }
 .abertura .fita, .abertura .fita-torcida { filter: url(#espessura); }
-.fita-torcida { fill: url(#fita-v); stroke: #f0bd7a; stroke-width: .4; }
+.fita-torcida { fill: url(#fita-v); stroke: #d8aa70; stroke-width: .4; }
 .fita-torcida__fundo { fill: #17110d; stroke: #9a6a3a; stroke-width: .5; opacity: .9; }
-.fita-torcida__brilho { fill: none; stroke: #fff0cf; stroke-width: 1.2; stroke-linecap: round; filter: url(#brilho); opacity: .8; }
+.fita-torcida__brilho { fill: none; stroke: #f2cf9a; stroke-width: 1.4; stroke-linecap: round; filter: url(#difuso); opacity: .7; }
+.fita-torcida__dobra { fill: #2a1d13; opacity: .85; }
 .predio__corpo { fill: #0c0a08; }
 .predio__montantes path { stroke: #2c2219; stroke-width: .7; }
 .predio__laje { fill: none; stroke: #e2a866; stroke-width: 1.6; filter: url(#brilho); }
@@ -21,6 +22,7 @@
 .lampada { fill: #fff3d6; filter: url(#brilho-forte); }
 .fio-ouro { fill: none; stroke: #e7ad62; stroke-width: .9; filter: url(#brilho); }
 .brasa { fill: #ff9a3a; opacity: .35; filter: url(#difuso); }
+.rocha__aresta { fill: none; stroke: #a8998a; stroke-width: .6; opacity: .55; }
 .rocha--clara { fill: #2a2725; stroke: #a89a88; opacity: .8; }
 .rocha--media { fill: #141312; stroke: #4d4640; }
 

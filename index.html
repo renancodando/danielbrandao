@@ -86,8 +86,8 @@
             <linearGradient id="vidro-lamina" x1="0" y1="0" x2="1" y2="1">
                 <stop offset="0" stop-color="#fff6e6" stop-opacity=".26"/><stop offset=".22" stop-color="#ffe8c8" stop-opacity=".07"/><stop offset=".6" stop-color="#0c0806" stop-opacity=".22"/><stop offset="1" stop-color="#ffbf70" stop-opacity=".2"/>
             </linearGradient>
-            <linearGradient id="fita-v" x1="0" x2="1">
-                <stop offset="0" stop-color="#1a130d"/><stop offset=".3" stop-color="#4a3626"/><stop offset=".6" stop-color="#8a6a48"/><stop offset=".82" stop-color="#e8c48e"/><stop offset=".92" stop-color="#fff0d0"/><stop offset="1" stop-color="#6a4a2c"/>
+            <linearGradient id="fita-v" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="58" y2="6">
+                <stop offset="0" stop-color="#1e150e"/><stop offset=".4" stop-color="#5a3e28"/><stop offset=".66" stop-color="#9a7450"/><stop offset=".82" stop-color="#c49c6c"/><stop offset=".93" stop-color="#ecc894"/><stop offset="1" stop-color="#6a4a2c"/>
             </linearGradient>
             <radialGradient id="tampo" cx=".5" cy=".45" r=".6">
                 <stop offset="0" stop-color="#3a2515"/><stop offset=".55" stop-color="#140f0c"/><stop offset=".86" stop-color="#2b1b10"/><stop offset="1" stop-color="#8d5726"/>
@@ -134,8 +134,8 @@
             </filter>
             <filter id="pedra" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
                 <feTurbulence type="fractalNoise" baseFrequency=".11" numOctaves="4" seed="5" result="r"/>
-                <feDiffuseLighting in="r" surfaceScale="4" lighting-color="#8a7a68" result="l"><feDistantLight azimuth="225" elevation="42"/></feDiffuseLighting>
-                <feComposite in="l" in2="SourceGraphic" operator="arithmetic" k1=".95" k2=".12" k3=".22" result="t"/>
+                <feDiffuseLighting in="r" surfaceScale="4" lighting-color="#7a7068" result="l"><feDistantLight azimuth="225" elevation="42"/></feDiffuseLighting>
+                <feComposite in="l" in2="SourceGraphic" operator="arithmetic" k1=".8" k2=".1" k3=".12" result="t"/>
                 <feComposite in="t" in2="SourceAlpha" operator="in"/>
             </filter>
             <filter id="espessura" x="-10%" y="-10%" width="130%" height="130%">
@@ -223,13 +223,10 @@
                         
                         <path class="rocha" d="M656 230L668 223L678 216L686 210L692 206L699 213L707 219L716 221L726 216L736 212L745 208L752 205L758 213L764 222L768 230Z"/><path class="rocha rocha--clara" d="M686 210L692 206L699 213L690 218Z"/><path class="rocha rocha--clara" d="M745 208L752 205L758 213L748 216Z"/>
                         <g class="lateral-esquerda">
-                            <g transform="scale(1.12 1.22)"><path class="fita-torcida__fundo" d="M0 26C12 36 20 56 19 80C18 98 10 112 0 122Z"/>
-                            <path class="fita-torcida" d="M8 0C28 10 46 26 50 48C53 72 46 96 34 116C26 128 14 140 2 148L0 134C10 124 20 110 26 96C33 78 33 58 27 42C21 28 10 18 0 12Z"/>
-                            <path class="fita-torcida__brilho" d="M30 14C44 26 50 44 50 60"/></g>
-                            <circle class="lampada" cx="8" cy="146" r="2.2"/>
-                            <path class="rocha" d="M0 166L9 170L17 178L27 185L35 197L45 211L53 227L61 243L71 257L80 271L85 289L81 305H0Z"/>
-                            <path class="rocha rocha--clara" d="M9 170L17 178L22 196L10 204L2 190Z"/>
-                            <path class="rocha rocha--media" d="M35 197L45 211L42 232L28 228L26 210Z"/>
+                            <path class="fita-torcida__fundo" d="M0 0H16C22 10 25 22 26 36L0 30Z"/><path class="fita-torcida" d="M4 12C16 14 30 30 42 52C52 72 57 92 55 112C53 132 44 152 30 170C22 180 12 188 0 194L0 172C10 162 18 150 22 136C28 116 29 96 26 78C22 58 14 38 0 26Z"/><path class="fita-torcida__dobra" d="M4 12C16 14 30 30 42 52C34 44 22 36 10 32C6 26 4 18 4 12Z"/><path class="fita-torcida__brilho" d="M38 44C50 64 54 90 50 118C48 134 42 148 34 160"/>
+                            <path class="rocha" d="M0 182L10 179L19 184L28 191L36 200L45 212L53 227L61 243L71 257L80 271L85 289L81 305H0Z"/>
+                            <path class="rocha rocha--clara" d="M10 179L19 184L22 198L10 204L2 192Z"/><path class="rocha__aresta" d="M0 182L10 179L19 184L28 191L36 200L45 212L53 227L61 243L71 257L80 271"/>
+                            <path class="rocha rocha--media" d="M36 200L45 212L42 232L28 228L27 210Z"/>
                             <path class="rocha rocha--clara" d="M53 227L61 243L58 262L46 256L44 238Z"/>
                             <path class="rocha rocha--media" d="M71 257L80 271L76 290L62 286L60 268Z"/>
                             <path class="rocha" d="M92 246L104 238L116 244L128 248L134 256H90Z"/>
