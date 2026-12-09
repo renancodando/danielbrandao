@@ -5,6 +5,7 @@
 .dg__face { fill: url(#dg-face); }
 .dg__faixas { fill: url(#dg-faixas); mix-blend-mode: screen; }
 .dg__facetas { fill: url(#dg-facetas); mix-blend-mode: screen; }
-.dg__calor { fill: none; stroke: #ff9f38; stroke-width: 24; opacity: .18; filter: url(#difuso); }
+.dg__cristal path { opacity: .26; mix-blend-mode: overlay; }
+.dg__calor { fill: none; stroke: #ff9f38; stroke-width: 24; opacity: .3; filter: url(#difuso); }
 .dg__biseis path { stroke-width: .35; stroke-linejoin: round; }
 .dg__fio { fill: none; stroke: #fff2d4; stroke-width: .5; opacity: .75; }
