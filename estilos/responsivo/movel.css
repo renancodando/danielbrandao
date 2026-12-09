@@ -39,8 +39,9 @@
     .cabeca__resumo { margin-top: 16px; font-size: 17px; }
     .cabeca__resumo::after { width: 56px; margin-top: 20px; }
 
-    .abertura { --altura-cena: 100vw; }
-    .abertura .quadro { margin-top: -22vw; }
+    .abertura { --altura-cena: 106vw; }
+    .abertura .camada { top: 12vw; }
+    .abertura .quadro { margin-top: -6vw; }
     .abertura h1 { margin-top: 18px; font-size: clamp(40px, 11.6vw, 60px); }
     .abertura__resumo { width: auto; margin: 18px 0 0; font-size: 17px; }
     .abertura .botao { height: 50px; margin: 26px 0 0; padding: 0 28px; font-size: 16px; }

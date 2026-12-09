@@ -2,11 +2,11 @@
 
 Site institucional de Daniel Brandão, consultoria e estratégia, desenvolvido por RNCWEB em português brasileiro.
 
-Para visualizar localmente, execute `python3 -m http.server 3000` na raiz e abra `http://localhost:3000/`. Qualquer hospedagem estática serve o projeto.
+Para ver localmente, rode `python3 -m http.server 3000` na raiz e abra `http://localhost:3000/`. Qualquer hospedagem estática serve o projeto.
 
-A página reproduz o quadro de referência de 853 × 1280 px apenas com HTML, CSS e SVG inline. Não há imagens rasterizadas: o monograma DG, as fitas metálicas, os pedestais, o vidro, as ondas e os ícones são desenhados em código. Fontes próprias (Cormorant, Montserrat, Lato Light e o recorte da Playfair do selo) ficam em `recursos/fontes`.
+São seis seções em tela cheia: Sobre, Soluções, Metodologia, Diferenciais, Resultados e Contato. Todas seguem a mesma linguagem de papel dobrado: facetas creme, arestas douradas acesas e fundo preto. Não há imagens rasterizadas. Cada cena é SVG inline gerado por `ferramentas/cenas.py`, e as fontes ficam em `recursos/fontes`.
 
 - [Arquitetura e composição](documentacao/arquitetura.md)
 - [Movimento](documentacao/animacoes.md)
 - [Validação](documentacao/validacao.md)
-- [Pendências editoriais](documentacao/pendencias.md)
+- [Pendências](documentacao/pendencias.md)
