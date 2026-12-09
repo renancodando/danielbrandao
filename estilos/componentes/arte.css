@@ -36,9 +36,9 @@
 .orbita__aresta { stroke: #ffe1ae !important; stroke-width: .7 !important; }
 .orbita__aresta--interna { opacity: .55; }
 .orbita__fina { stroke-width: .5; opacity: .7; }
-.orbita--frente .orbita__vidro { stroke: #f2cd98; stroke-width: 8; opacity: .3; filter: none; }
+.orbita--frente .orbita__vidro { stroke: #f2cd98; stroke-width: 5; opacity: .16; filter: none; }
 .orbita--frente .orbita__fina { stroke: #fff1d2; stroke-width: .7; opacity: .8; }
-.orbita--frente path { stroke: #ffc879; stroke-width: 3; filter: url(#brilho); }
+.orbita--frente path { stroke: #ffd08a; stroke-width: 1.6; filter: url(#brilho); }
 .orbita__luz { fill: #fff7e4; filter: url(#brilho-forte); }
 
 .anel-luz { fill: none; stroke: #ffc46c; stroke-width: 1; filter: url(#brilho); }
