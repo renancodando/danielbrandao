@@ -172,7 +172,7 @@
     box-shadow: inset 0 1px 6px #ffe1ab6b, 4px 5px 0 #3a2719, 5px 6px 1px #d89a4f7a;
 }
 .painel summary::after { inset: 5% 6%; border-color: #e1b2814a; }
-.painel summary:is(:hover, :focus-visible, [open] > summary)::before, .painel[open] summary::before {
+.painel summary:is(:hover, :focus-visible)::before, .painel[open] summary::before {
     border-color: #fff1c9;
     box-shadow: inset 0 1px 8px #ffe1ab7d, 4px 5px 0 #452b18, 0 4px 10px #ffac5477;
 }
@@ -212,6 +212,7 @@
     position: absolute;
     inset: 4% 0;
     background: linear-gradient(98deg, transparent, #f7b261a8 15%, #c5793e 22%, #dca56899 34%, #f2bc789c 46%, #925b34b9 64%, #ffae55b0 83%, #b57f4f54 92%, transparent);
+    clip-path: polygon(0 87%, 11% 23%, 25% 59%, 44% 39%, 63% 65%, 82% 40%, 100% 78%, 100% 80%, 82% 42%, 63% 67%, 44% 41%, 25% 61%, 11% 25%, 0 89%);
     clip-path: shape(from 0% 87%, curve to 11% 23% with 5% 85% / 4% 19%, curve to 25% 59% with 17% 24% / 20% 75%, curve to 44% 39% with 33% 21% / 39% 29%, curve to 63% 65% with 51% 39% / 57% 70%, curve to 82% 40% with 70% 56% / 76% 29%, curve to 100% 78% with 93% 48% / 96% 82%, line to 100% 80%, curve to 82% 42% with 96% 84% / 93% 50%, curve to 63% 67% with 76% 31% / 70% 58%, curve to 44% 41% with 57% 72% / 51% 41%, curve to 25% 61% with 39% 31% / 33% 23%, curve to 11% 25% with 20% 77% / 17% 26%, curve to 0% 89% with 4% 21% / 5% 87%, close);
     opacity: .49;
     transform: translateY(calc(var(--ordem) * 2.35%)) scaleY(calc(1 + var(--ordem) * .062)) rotate(calc(var(--ordem) * .17deg));
@@ -251,7 +252,7 @@
 }
 .etapas .simbolo::before, .etapas .simbolo::after { scale: .62; }
 
-@media (max-width:720px) {
+@media (max-width: 720px), (pointer: coarse) and (max-width: 1024px) {
     .capitulo--faixa { min-height: auto; padding: 1.15rem 1.25rem 1.45rem; }
     .capitulo--faixa > .texto { position: relative; inset: auto; width: min(100%, 36rem); margin-inline: auto; }
     .capitulo--faixa h2 { font-size: clamp(1.85rem, 7.3vw, 3.5rem); }
@@ -310,7 +311,7 @@
     box-shadow: -4px 0 10px -4px #ffb16c, inset -9px -5px 11px -11px #ffb274;
     mask-image: linear-gradient(#000, #0005 42%, #000 82%, transparent);
 }
-@media (max-width:720px) { .tracado-identidade::before { display: none; } }
+@media (max-width: 720px), (pointer: coarse) and (max-width: 1024px) { .tracado-identidade::before { display: none; } }
 
 /* As luzes e os fundos cruzam as juntas entre as faixas. */
 main {

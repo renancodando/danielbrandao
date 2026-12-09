@@ -184,3 +184,27 @@
 }
 
 .arte-marca__base { z-index: 5; left: 39%; top: 66%; --tamanho-faisca: 15%; }
+
+/* As duas extremidades recebem luz lateral e as arestas preservam o metal escuro. */
+.arte-marca--final .orbita-marca--traseira::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 4%;
+    width: calc(17 * var(--unidade));
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px solid #ae6a37;
+    background: radial-gradient(circle at 32% 28%, #fff4bd 0 8%, #eba24f 14%, #6a3418 35%, #1b120c 56%, #f0a253 70%, #8e4a1b 87%);
+    box-shadow: 0 0 calc(10 * var(--unidade)) #ea943c83;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .orbita-marca--frontal .cintila { animation: circular-reflexo 7s ease-in-out infinite alternate; }
+    .orbita-marca--frontal .cintila:first-child { animation-delay: -3.5s; }
+}
+
+@keyframes circular-reflexo {
+    from { opacity: .68; transform: translateY(-4%) scale(.91); }
+    to { opacity: 1; transform: translateY(4%) scale(1.07); }
+}

@@ -1,86 +1,139 @@
-@supports (animation-timeline: view()) and (animation-range: contain 0% contain 100%) {
-    @media (prefers-reduced-motion: no-preference) and (min-height: 36rem) {
-        main {
-            --altura-cena: 165svh;
-            display: grid;
-            isolation: isolate;
-            view-timeline: --percurso block;
-        }
+/* As formas têm um estado estático completo antes do aprimoramento por rolagem. */
+@media (prefers-reduced-motion: no-preference) {
+    .abertura h1 {
+        animation: apresentar-titulo .56s var(--curva) both;
+    }
 
-        .palco, .percurso { grid-area: 1 / 1; min-width: 0; }
+    @supports (animation-timeline: view()) and (animation-range: entry 0% entry 100%) {
+        .capitulo { view-timeline: --andamento block; }
 
-        .palco {
-            display: block;
-            position: sticky;
-            top: 0;
-            align-self: start;
-            height: 100svh;
-            overflow: clip;
-            pointer-events: none;
-        }
-
-        .percurso { z-index: 1; }
-        .capitulo { min-height: var(--altura-cena); }
-        .contato { min-height: calc(var(--altura-cena) + 100svh); }
-        .capitulo .quadro {
-            position: sticky;
-            top: 0;
-            min-height: 100svh;
-        }
-
-        .percurso .arte-estatica { display: none; }
-        .estrutura, .reticula, .palco .lamina, .orbita, .fundacao, .modulo, .modulo b, .marcos {
+        .capitulo :where(.chapa--frente, .chapa:nth-child(6n), .orbita-marca--frontal, .laminario i, .painel, .trama i, .pilares li, .colunata i, .arte-perguntas i) {
             animation-duration: auto;
             animation-timing-function: linear;
             animation-fill-mode: both;
-            animation-timeline: --percurso;
-            animation-range: contain 0% contain 100%;
+            animation-timeline: --andamento;
+            animation-range: entry 0% entry 100%;
         }
 
-        .estrutura { animation-name: posicionar-estrutura; }
-        .reticula { animation-name: iluminar-reticula; }
-        .palco .lamina { animation-name: distribuir-lamina; }
-        .orbita { animation-name: conduzir-orbita; }
-        .fundacao { animation-name: transformar-fundacao; }
-        .modulo { animation-name: articular-modulo; }
-        .modulo b { animation-name: gravar-modulo; }
-        .marcos { animation-name: revelar-marcos; }
+        .abertura :is(.chapa--frente, .chapa:nth-child(6n)) {
+            animation-name: desdobrar-laminas;
+            animation-range: exit 0% exit 100%;
+        }
+        .contato :is(.chapa--frente, .chapa:nth-child(6n)) {
+            animation-name: desdobrar-laminas;
+            animation-direction: reverse;
+        }
+
+        .abertura .orbita-marca--frontal {
+            --inclinacao-orbita: -21deg;
+            animation-name: liberar-orbita;
+            animation-range: exit 0% exit 100%;
+        }
+        .contato .orbita-marca--frontal {
+            --inclinacao-orbita: -17deg;
+            animation-name: liberar-orbita;
+            animation-direction: reverse;
+        }
+
+        .identidade .laminario i { animation-name: abrir-laminario; }
+        .solucoes .painel { animation-name: organizar-paineis; }
+        .metodologia .trama i {
+            animation-name: alinhar-trama;
+            animation-range: entry 0% exit 65%;
+        }
+        .confianca .pilares li { animation-name: encaixar-pilares; }
+        .resultados .colunata i {
+            animation-name: elevar-colunas;
+            transform-origin: 50% 100%;
+        }
+        .perguntas .arte-perguntas i { animation-name: recolher-folhas; }
 
         .cabecalho::after {
             content: "";
             position: absolute;
-            inset: auto 0 -1px;
+            inset: auto 0 0;
             height: 1px;
-            background: var(--cor-dourado);
+            background: #ffb5647c;
             transform-origin: left;
-            animation: acompanhar-percurso 1ms linear both;
+            animation: ampliar-regua auto linear both;
             animation-timeline: scroll(root block);
         }
-
-        @media (max-width: 760px) {
-            main { --altura-cena: 155svh; }
-            .estrutura {
-                --largura-estrutura: min(94vw, 53svh, 34rem);
-                top: 29%;
-                animation-name: posicionar-estrutura-celular;
-            }
-            .percurso .capitulo .quadro {
-                align-content: start;
-                padding-top: max(48svh, calc(var(--altura-cabecalho) + 2rem));
-                padding-bottom: 2.85rem;
-            }
-            .capitulo .texto { width: min(100%, 36rem); margin-inline: auto; }
-            .percurso :is(.perguntas, .solucoes) .quadro { padding-top: max(36svh, calc(var(--altura-cabecalho) + 2rem)); }
-            .percurso .texto::before {
-                content: "";
-                position: absolute;
-                z-index: -1;
-                inset: -.9rem -1rem -1rem;
-                background: radial-gradient(ellipse at 45% 50%, #0a0b0df5 38%, #0a0b0d00 78%);
-                pointer-events: none;
-            }
-            .abertura .continuidade { bottom: .4rem; }
-            .orbita:nth-of-type(even) { display: none; }
-        }
     }
+}
+
+@keyframes apresentar-titulo {
+    from { opacity: .82; transform: translateY(.18em); }
+    to { opacity: 1; transform: none; }
+}
+
+@keyframes desdobrar-laminas {
+    0% {
+        transform: translate(calc(var(--fatia) * var(--passo-metal) * -1), calc(var(--fatia) * var(--passo-metal) * -.18));
+        opacity: 1;
+    }
+    25% {
+        transform: translate(calc(var(--fatia) * var(--passo-metal) * -1.4), calc(var(--fatia) * var(--passo-metal) * .25)) rotate(-1.5deg);
+        opacity: .94;
+    }
+    50% {
+        transform: translate(calc(var(--fatia) * var(--passo-metal) * -2.1), calc(var(--fatia) * var(--passo-metal) * .5)) rotate(calc(-1deg - var(--fatia) * .2deg));
+        opacity: .85;
+    }
+    75% {
+        transform: translate(calc(var(--fatia) * var(--passo-metal) * -2.5), calc((5 + var(--fatia)) * var(--passo-metal))) rotateY(calc(12deg + var(--fatia) * 2deg));
+        opacity: .75;
+    }
+    100% {
+        transform: translate(calc(var(--fatia) * var(--passo-metal) * -3), calc((16 + var(--fatia)) * var(--passo-metal))) rotateY(calc(24deg + var(--fatia) * 2.5deg));
+        opacity: .65;
+    }
+}
+
+@keyframes liberar-orbita {
+    0% { transform: rotate(var(--inclinacao-orbita)); }
+    25% { transform: rotate(calc(var(--inclinacao-orbita) + 1.5deg)) scale(1.015); }
+    50% { transform: translateY(4%) rotate(calc(var(--inclinacao-orbita) + 3deg)) scale(1.044); }
+    75% { transform: translateY(7%) rotate(calc(var(--inclinacao-orbita) + 5deg)) scale(1.076); }
+    100% { transform: translateY(12%) rotate(calc(var(--inclinacao-orbita) + 8deg)) scale(1.09); }
+}
+
+@keyframes abrir-laminario {
+    from { transform: translateX(calc((2 - var(--indice)) * var(--unidade) * 4.7)) rotateY(57deg) skewY(-18deg); opacity: .68; }
+    to { transform: rotateY(39deg) skewY(-14deg); opacity: 1; }
+}
+
+@keyframes organizar-paineis {
+    from { rotate: y -10deg; scale: .93; translate: 0 calc((17 - var(--subida)) * var(--unidade)); opacity: .75; }
+    to { rotate: y 0deg; scale: 1; translate: 0 0; opacity: 1; }
+}
+
+@keyframes alinhar-trama {
+    0% { transform: translateY(calc(var(--ordem) * 5.1%)) scaleY(calc(1 + var(--ordem) * .14)) rotate(calc(var(--ordem) * 2.3deg)); }
+    25% { transform: translateY(calc(var(--ordem) * 3.45%)) scaleY(calc(1 + var(--ordem) * .09)) rotate(calc(var(--ordem) * 1.25deg)); }
+    50% { transform: translateY(calc(var(--ordem) * 2.35%)) scaleY(calc(1 + var(--ordem) * .062)) rotate(calc(var(--ordem) * .17deg)); }
+    75% { transform: translateY(calc(var(--ordem) * 1.65%)) scaleY(calc(1 + var(--ordem) * .036)); }
+    100% { transform: translateY(calc(var(--ordem) * .62%)) scaleY(calc(1 + var(--ordem) * .018)); }
+}
+
+@keyframes encaixar-pilares {
+    from { translate: calc((var(--nivel) - 5) * var(--unidade)) calc((13 - var(--nivel) * 2) * var(--unidade)); rotate: y -8deg; }
+    to { translate: 0 0; rotate: y 0deg; }
+}
+
+@keyframes elevar-colunas {
+    from { transform: scaleY(.26); }
+    25% { transform: scaleY(.46); }
+    50% { transform: scaleY(.64); }
+    75% { transform: scaleY(.85); }
+    to { transform: scaleY(1); }
+}
+
+@keyframes recolher-folhas {
+    from { translate: calc(var(--indice) * var(--unidade) * 3) calc(var(--indice) * var(--unidade) * -.9); rotate: z -8deg; }
+    to { translate: 0 0; rotate: z 0deg; }
+}
+
+@keyframes ampliar-regua {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
 }

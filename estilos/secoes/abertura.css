@@ -162,6 +162,12 @@ h1 em { display: inline-block; }
 .prisma-abertura .simbolo { width: 1.13em; color: #f9ca7d; }
 
 .abertura .continuidade {
+    position: absolute;
+    z-index: 5;
+    display: inline-flex;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
     bottom: calc(1 * var(--unidade));
     left: 50%;
     transform: translateX(-50%);
@@ -182,7 +188,7 @@ h1 em { display: inline-block; }
     transform: translateY(-25%) rotate(45deg);
 }
 
-@media (max-width: 720px) {
+@media (max-width: 720px), (pointer: coarse) and (max-width: 1024px) {
     :root { --unidade: calc(100vw / 535); --altura-cabecalho: 6.2rem; }
     .cabecalho { flex-wrap: wrap; align-content: start; gap: 0; padding: .3rem 1.15rem; }
     .marca { min-height: 48px; }
@@ -234,4 +240,18 @@ h1 em { display: inline-block; }
     .navegacao { gap: .68rem; }
     .navegacao .botao .simbolo { display: none; }
     .marca__nome { letter-spacing: .075em; }
+}
+
+.abertura .faixa-palco::before, .contato .faixa-palco::before {
+    content: "";
+    position: absolute;
+    inset: 50% 0 0;
+    clip-path: polygon(0 17%, 4% 30%, 6% 51%, 13% 62%, 16% 81%, 26% 91%, 23% 100%, 0 100%, 0 17%, 88% 85%, 92% 65%, 96% 48%, 99% 13%, 100% 5%, 100% 100%, 86% 100%, 88% 85%);
+    background:
+        linear-gradient(141deg, #292827 1%, #090a0c 9%, #343231 12%, #100f10 16%, #2c2521 23%, #111216 28%, transparent 32% 75%, #262323 86%, #121212 94%, #493729 96%),
+        linear-gradient(33deg, #1e2022 4%, #675747 9%, #1c1b1a 13%, #0c0b0c 31%, transparent 49%);
+    mask-image: linear-gradient(#000, #000 81%, #0006);
+}
+@media (max-width:720px), (pointer:coarse) and (max-width:1024px) {
+    .abertura .faixa-palco::before, .contato .faixa-palco::before { opacity: .5; }
 }
