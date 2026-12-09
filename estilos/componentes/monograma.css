@@ -11,3 +11,4 @@
 .dg__fio { fill: none; stroke: #fff2d4; stroke-width: .5; opacity: .75; }
 .dg__vinco { fill: none; stroke: #ffd994; stroke-width: .4; opacity: .7; }
 .dg__brilhos { fill: #fff; filter: url(#purpurina); opacity: .55; }
+.dg--abertura .dg__luz { filter: url(#florescer); }
