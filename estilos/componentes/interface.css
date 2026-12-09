@@ -211,7 +211,7 @@ h1 em { display: block; font-size: 1.17em; }
 }
 
 .botao--agenda { justify-content: flex-start; gap: calc(8 * var(--u)); padding-left: calc(9 * var(--u)); font: 400 calc(9.35 * var(--u))/1 var(--titulo); }
-.botao--agenda .icone--seta { margin-left: calc(3 * var(--u)); }
+.botao--agenda .icone--seta { margin-left: calc(-5 * var(--u)); }
 
 @media (min-width: 841px) {
     .navegacao a:nth-child(2) { margin-left: calc(-1 * var(--u)); }
