@@ -4,6 +4,7 @@
 .fita--clara { fill: url(#fita-clara); stroke: #fff0cc; stroke-width: .5; filter: url(#brilho); }
 .fita--fina { fill: url(#fita-h); stroke-width: .5; opacity: .85; }
 .rocha { fill: url(#rocha); stroke: #6a5a48; stroke-width: .5; filter: url(#pedra); }
+.abertura .fita, .abertura .fita-torcida { filter: url(#espessura); }
 .fita-torcida { fill: url(#fita-v); stroke: #f0bd7a; stroke-width: .4; }
 .fita-torcida__fundo { fill: #17110d; stroke: #9a6a3a; stroke-width: .5; opacity: .9; }
 .fita-torcida__brilho { fill: none; stroke: #fff0cf; stroke-width: 1.2; stroke-linecap: round; filter: url(#brilho); opacity: .8; }
@@ -36,7 +37,7 @@
 .disco__tampo { fill: url(#tampo); stroke: #8a6a4a; stroke-width: .5; }
 .disco__aresta { fill: none; stroke: #ffe2b0; stroke-width: .8; filter: url(#brilho); }
 .disco__sulco { fill: none; stroke: #9a6330; stroke-width: .5; opacity: .7; }
-.reflexo { fill: url(#feixe); opacity: .45; }
+.reflexo { fill: url(#feixe); opacity: .65; }
 
 .anel-grande__corpo { fill: none; stroke: #20160e; stroke-width: 11; opacity: .9; }
 .anel-grande__borda { fill: none; stroke: #ffc06e; stroke-width: 1.2; filter: url(#brilho); }

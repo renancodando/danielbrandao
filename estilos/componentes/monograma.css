@@ -1,13 +1,10 @@
-/* DG em vetor: o glifo da Playfair 900 virou path, então dá pra empilhar vidro, bisel e brilho sem depender de text-shadow. */
+/* DG em vetor com relevo de verdade: paredes e chanfro saem do contorno da Playfair 900, cada face com a sua luz. */
 .dg__halo { fill: #ff8a24; opacity: .12; filter: url(#difuso); }
-.dg__lado use { fill: url(#dg-lado); fill-opacity: .3; stroke: #ffd79a; stroke-width: .3; stroke-opacity: .35; }
-.dg__lado .dg__fundo { fill: url(#dg-lado); stroke: #ffc46e; stroke-width: 1.2; stroke-opacity: 1; filter: url(#brilho); }
+.dg__costas { fill: #120a05; }
+.dg__paredes path { stroke-width: .45; stroke-linejoin: round; }
 .dg__face { fill: url(#dg-face); }
 .dg__faixas { fill: url(#dg-faixas); mix-blend-mode: screen; }
 .dg__facetas { fill: url(#dg-facetas); mix-blend-mode: screen; }
 .dg__calor { fill: none; stroke: #ff9f38; stroke-width: 24; opacity: .18; filter: url(#difuso); }
-.dg__sombra { fill: none; stroke: #140a04; stroke-width: 13; opacity: .6; }
-.dg__bisel { fill: none; stroke: url(#dg-aro); stroke-width: 8; }
-.dg__fio { fill: none; stroke: #ffe9c0; stroke-width: .6; opacity: .7; }
-.dg--contato .dg__sombra { stroke-width: 10.5; }
-.dg--contato .dg__bisel { stroke-width: 6.5; }
+.dg__biseis path { stroke-width: .35; stroke-linejoin: round; }
+.dg__fio { fill: none; stroke: #fff2d4; stroke-width: .5; opacity: .75; }
