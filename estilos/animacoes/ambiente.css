@@ -1,0 +1,30 @@
+@property --espessura {
+    syntax: "<number>";
+    inherits: true;
+    initial-value: .45;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .engenharia { animation: montar-volume 1.15s var(--curva) both; }
+    .abertura :is(h1, .rotulo, .introducao) { animation: revelar-tipografia .82s var(--curva) both; }
+    .fundacao::before { animation: conduzir-reflexo 19s linear infinite; }
+}
+
+@keyframes montar-volume {
+    from { transform: translateY(.75rem) scale(.975); opacity: .63; }
+    to { transform: none; opacity: 1; }
+}
+
+@keyframes revelar-tipografia {
+    from { transform: translateY(.45rem); opacity: .68; clip-path: inset(0 0 8%); }
+    to { transform: none; opacity: 1; clip-path: inset(0 -5% -12%); }
+}
+
+@keyframes conduzir-reflexo {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes gravar-modulo {
+    0%, 22%, 37.5%, 100% { opacity: 0; }
+    29%, 33% { opacity: 1; }
+}

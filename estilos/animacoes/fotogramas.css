@@ -1,6 +1,6 @@
 /* Cada capítulo ocupa um oitavo da timeline de contenção do percurso. */
 @keyframes posicionar-estrutura {
-    0%, 6.25% { transform: translate( -15%, -51%); }
+    0%, 6.25% { transform: translate(-15%, -51%); }
     10% { transform: translate(-25%, -51%); }
     12.5% { transform: translate(-68%, -50%) scale(.85); }
     18.75% { transform: translate(-83%, -49%) scale(.89); }
@@ -103,15 +103,15 @@
 @keyframes articular-modulo {
     0%, 15%, 100% { transform: translateX(calc(var(--indice) * 4cqi)) rotateX(12deg) rotateY(86deg) scale(.36); opacity: 0; }
     22% { transform: translate3d(calc(var(--indice) * 9cqi), calc(var(--indice) * -3cqi), calc(var(--indice) * 4cqi)) rotateX(16deg) rotateY(58deg) scale(.84); opacity: .45; }
-    25% { transform: translate3d(calc(var(--indice) * 13cqi), calc(var(--indice) * -3.4cqi), calc(var(--indice) * -4cqi)) rotateX(15deg) rotateY(-26deg) scale(.91); opacity: .86; }
-    31.25% { transform: translate3d(calc(var(--indice) * 19cqi), calc(var(--indice) * -3.8cqi), calc(var(--indice) * -5cqi)) rotateX(12deg) rotateY(-22deg) scale(1.06); opacity: 1; }
+    25% { --espessura: .27; transform: translate3d(calc(var(--indice) * 13cqi), calc(var(--indice) * -3.4cqi), calc(var(--indice) * -4cqi)) rotateX(15deg) rotateY(-26deg) scale(.91); opacity: .86; }
+    31.25% { --espessura: .28; transform: translate3d(calc(var(--indice) * 19cqi), calc(var(--indice) * -3.8cqi), calc(var(--indice) * -5cqi)) rotateX(12deg) rotateY(-22deg) scale(1.06); opacity: 1; }
     37.5% { transform: translateX(calc(var(--indice) * 20cqi)) rotateX(12deg) rotateY(-15deg) scale(.83, .15); opacity: .64; }
     46.875% { transform: translateX(calc(var(--indice) * 22cqi)) rotateX(4deg) rotateY(-5deg) scale(.13, .075); opacity: .25; }
-    50% { transform: translate3d(calc(var(--indice) * 22cqi), calc(var(--separacao) * 1cqi), calc(var(--indice) * -5cqi)) rotateX(15deg) rotateY(-33deg) scale(.48, .49); opacity: .72; }
-    56.25% { transform: translate3d(calc(var(--indice) * 16cqi), calc(var(--indice) * -4cqi), calc(var(--indice) * -4cqi)) rotateX(15deg) rotateY(-25deg) scale(.86); opacity: .96; }
-    62.5% { transform: translate3d(calc(var(--indice) * 17cqi), calc(5cqi + var(--indice) * -3.4cqi), calc(var(--indice) * -4cqi)) rotateX(11deg) rotateY(-23deg) scale(.83, .69); opacity: .95; }
-    68.75% { transform: translate3d(calc(var(--indice) * 17cqi), calc(16cqi + var(--indice) * -1.8cqi - var(--altura-coluna) * 12cqi), calc(var(--indice) * -4cqi)) rotateX(8deg) rotateY(-23deg) scale(.82, var(--altura-coluna)); opacity: 1; }
-    75% { transform: translateX(calc(var(--indice) * 18cqi)) rotateX(10deg) rotateY(-12deg) scale(.74, .04); opacity: .46; }
+    50% { --espessura: .62; transform: translate3d(calc(var(--indice) * 22cqi), calc(var(--separacao) * 1cqi), calc(var(--indice) * -5cqi)) rotateX(15deg) rotateY(-33deg) scale(.48, .49); opacity: .72; }
+    56.25% { --espessura: .89; transform: translate3d(calc(var(--indice) * 16cqi), calc(var(--indice) * -4cqi), calc(var(--indice) * -4cqi)) rotateX(15deg) rotateY(-25deg) scale(.86); opacity: .96; }
+    62.5% { --espessura: .81; transform: translate3d(calc(var(--indice) * 17cqi), calc(5cqi + var(--indice) * -3.4cqi), calc(var(--indice) * -4cqi)) rotateX(11deg) rotateY(-23deg) scale(.83, .69); opacity: .95; }
+    68.75% { --espessura: .53; transform: translate3d(calc(var(--indice) * 17cqi), calc(16cqi + var(--indice) * -1.8cqi - var(--altura-coluna) * 12cqi), calc(var(--indice) * -4cqi)) rotateX(8deg) rotateY(-23deg) scale(.82, var(--altura-coluna)); opacity: 1; }
+    75% { --espessura: .25; transform: translateX(calc(var(--indice) * 18cqi)) rotateX(10deg) rotateY(-12deg) scale(.74, .04); opacity: .46; }
     81.25% { transform: translateY(calc(var(--indice) * 8cqi)) scale(3.4, .018); opacity: .32; }
     87.5% { transform: translate3d(calc(var(--indice) * 17cqi), calc(var(--indice) * -4cqi), calc(var(--indice) * -4cqi)) rotateX(13deg) rotateY(40deg) scale(.85, .19); opacity: .57; }
     94% { transform: translateX(calc(var(--indice) * 8cqi)) rotateX(12deg) rotateY(78deg) scale(.56, .63); opacity: .38; }

@@ -29,7 +29,7 @@
         }
 
         .percurso .arte-estatica { display: none; }
-        .estrutura, .reticula, .palco .lamina, .orbita, .fundacao, .modulo, .marcos {
+        .estrutura, .reticula, .palco .lamina, .orbita, .fundacao, .modulo, .modulo b, .marcos {
             animation-duration: auto;
             animation-timing-function: linear;
             animation-fill-mode: both;
@@ -43,6 +43,7 @@
         .orbita { animation-name: conduzir-orbita; }
         .fundacao { animation-name: transformar-fundacao; }
         .modulo { animation-name: articular-modulo; }
+        .modulo b { animation-name: gravar-modulo; }
         .marcos { animation-name: revelar-marcos; }
 
         .ambiente::after {
@@ -52,8 +53,11 @@
 
         @media (max-width: 760px) {
             main { --altura-cena: 155svh; }
-            .estrutura { --largura-estrutura: min(94vw, 53svh, 34rem); top: 29%; }
-            .estrutura { animation-name: posicionar-estrutura-celular; }
+            .estrutura {
+                --largura-estrutura: min(94vw, 53svh, 34rem);
+                top: 29%;
+                animation-name: posicionar-estrutura-celular;
+            }
             .percurso .capitulo .quadro {
                 align-content: start;
                 padding-top: max(48svh, calc(var(--altura-cabecalho) + 2rem));

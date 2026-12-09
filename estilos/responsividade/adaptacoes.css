@@ -47,3 +47,9 @@
         min-height: 44px;
     }
 }
+
+@media (max-width: 350px) {
+    .cabecalho .marca__nome { letter-spacing: .07em; }
+    .cabecalho .marca__nome small { letter-spacing: .07em; }
+    .navegacao .botao { gap: .4rem; }
+}
