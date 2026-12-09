@@ -1,24 +1,18 @@
 # Animações e continuidade · RNCWEB
 
-## Timeline
+Cada faixa define a timeline CSS local `--andamento`. O navegador interpola as transformações durante a entrada ou a saída da faixa. As áreas editoriais ficam no fluxo normal, permitindo uma composição compacta e rolagem nativa. Faixas de metal, superfícies escuras e reflexos cruzam visualmente as juntas dos capítulos.
 
-O palco decorativo é um único elemento sticky, sobreposto ao percurso no mesmo grid de `main`. A timeline nomeada acompanha a faixa de contenção de `main`, do alinhamento de sua borda inicial com o topo do visor até o alinhamento da borda final com a base do visor. Oito intervalos têm a mesma extensão. Cada capítulo mede ao menos `--altura-cena`; o capítulo final acrescenta um visor para que a reconstrução possa terminar com o palco ainda visível.
+| Capítulo | Intervalo | Transformação |
+| --- | --- | --- |
+| A origem | `exit 0% exit 100%` | Separação de lâminas em três planos móveis e expansão da órbita frontal |
+| Sobre | `entry 0% entry 100%` | Lâminas de vidro abrem com inclinações independentes |
+| Soluções | `entry 0% entry 100%` | Painéis entram sobrepostos em perspectiva inversa e se alinham sobre a base |
+| Metodologia | `entry 0% exit 65%` | Os mesmos trajetos curvos saem de um feixe disperso para uma direção comum |
+| Diferenciais | `entry 0% entry 100%` | Cinco peças se alinham com a plataforma |
+| Resultados | `entry 0% entry 100%` | Seis colunas ganham altura com origem fixa na base |
+| Perguntas | `entry 0% entry 100%` | As folhas deslizam e formam uma sequência atrás da nota |
+| Contato | `entry 0% entry 100%` | As mesmas regras do DG são executadas no sentido inverso para recompor lâminas e órbita |
 
-A posição inicial de cada capítulo é um múltiplo de 12,5%. O progresso local de 25%, 50% e 75% corresponde, respectivamente, a 3,125, 6,25 e 9,375 pontos percentuais depois daquele início. As transformações são interpoladas pelo navegador e retrocedem com a rolagem. A janela de leitura tem seu próprio sticky, deixando o texto entrar e sair no fluxo nativo sobre o palco que permanece em cena.
+Abertura e encerramento têm instâncias distintas da mesma geometria CSS. Os perfis das lâminas, os raios orbitais e os materiais são reutilizados. A continuidade é construída pelo desenho das juntas e pela sobreposição das formas vizinhas. O indicador de avanço no cabeçalho usa `scroll(root block)`. A tipografia inicial usa uma transição temporal curta.
 
-| Capítulo | Início | Transformação principal | Quadro estático |
-| --- | ---: | --- | --- |
-| A origem | 0% | DG montado, giro discreto, aumento da separação, abertura em leque | DG montado com anéis |
-| Sobre | 12,5% | Lâminas abertas ganham inclinações independentes, os painéis entram quase de perfil | Lâminas metálicas suspensas |
-| Soluções | 25% | Painéis se abrem sobre a base; no final, as faces se achatam e expõem as bordas | Quatro painéis alinhados sobre uma órbita |
-| Metodologia | 37,5% | As mesmas oito elipses se organizam em quatro estágios e convergem para um feixe | Curvas alinhadas |
-| Diferenciais | 50% | Os painéis ganham espessura e se encaixam em uma base comum | Quatro módulos apoiados |
-| Resultados | 62,5% | Os mesmos módulos se elevam a partir da base; os marcos acompanham a mudança de direção | Colunas ilustrativas |
-| Perguntas | 75% | As órbitas e os módulos se achatam em linhas horizontais e perdem intensidade | Linhas discretas |
-| Contato | 87,5% | As órbitas se curvam, as faces recolhem e as lâminas voltam à posição de origem | DG reconstruído |
-
-O monograma tem 16 lâminas por composição. O celular exibe oito lâminas no palco, preservando a face frontal, e quatro das oito órbitas. A superfície frontal combina contorno fino e gradiente recortado à tipografia. As faces laterais escuras de cada módulo usam pseudoelementos com rotação real no plano 3D. A espessura interpolável é controlada por `@property` quando disponível.
-
-A revelação inicial e o reflexo que percorre as órbitas têm duração própria. O indicador sob o cabeçalho usa `scroll(root block)` para sinalizar o avanço pelo percurso. Montagem, posição, profundidade e opacidade das formas narrativas dependem da posição da rolagem. CSS aproxima a transformação entre tipos de geometria por alinhamento, rotação, achatamento e sobreposição. As letras e os módulos são famílias distintas de elementos e se cruzam de perfil nas duas passagens. As elipses, a base e os módulos persistem enquanto mudam de função.
-
-Para ajustar um trecho, mantenha os tempos no arquivo `estilos/animacoes/fotogramas.css`. Os objetos usam proporções em unidades do contêiner e índices em variáveis personalizadas. As fallback estáticas são estilizadas em `estilos/componentes/composicoes-estaticas.css`. A página mantém rolagem, toque, teclado e links nativos.
+A maioria dos fotogramas varia transformação e opacidade. Em celulares fora da largura de referência, a composição responsiva reposiciona a arte e reduz a quantidade de lâminas. No modo de movimento reduzido e em navegadores sem suporte às timelines, cada faixa apresenta seu estado estático completo. Os links, painéis e perguntas usam controles nativos.

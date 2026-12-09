@@ -2,11 +2,11 @@
 
 Site institucional **Arquitetura da Estratégia**, desenvolvido por RNCWEB em português brasileiro.
 
-Para visualizar localmente, execute `python3 -m http.server 3000` na raiz e acesse `http://localhost:3000/`. O projeto também pode ser servido diretamente por qualquer hospedagem estática.
+Para visualizar localmente, execute `python3 -m http.server 3000` na raiz e abra `http://localhost:3000/`. O projeto também pode ser servido por qualquer hospedagem estática.
 
-A experiência contém oito capítulos e um palco tridimensional compartilhado, inteiramente em HTML e CSS. As transformações acompanham a rolagem onde o navegador oferece suporte. As composições estáticas preservam os oito capítulos em navegadores alternativos e no modo de movimento reduzido.
+Oito faixas compõem a experiência. A reconstrução segue o quadro de referência de 853 × 1280 px, com monograma construído em CSS, metal facetado, vidro, órbitas e curvas contínuas. Em celulares, as faixas se reorganizam para leitura e toque. As transformações por rolagem são um aprimoramento progressivo.
 
-- [Arquitetura e direção de arte](documentacao/arquitetura.md)
-- [Timeline e composições](documentacao/animacoes.md)
-- [Validação](documentacao/validacao.md)
+- [Arquitetura e composição](documentacao/arquitetura.md)
+- [Movimento e estados estáticos](documentacao/animacoes.md)
+- [Validação visual e técnica](documentacao/validacao.md)
 - [Pendências editoriais e de produção](documentacao/pendencias.md)
