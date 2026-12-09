@@ -100,9 +100,7 @@
                 inset: -13% -11% -19% -9%;
                 pointer-events: none;
                 background: radial-gradient(ellipse at 42% 46%, #090705e6 8%, #090705bb 36%, transparent 74%);
-                animation: preservar-leitura auto linear both;
-                animation-timeline: --capitulo;
-                animation-range: var(--intervalo-dg);
+                opacity: .79;
             }
             .dobra-espacial {
                 display: block;
@@ -212,9 +210,4 @@
 @keyframes abrir-respiro {
     0%, 25% { opacity: 1; transform: none; }
     100% { opacity: .88; transform: translateY(-6px); }
-}
-
-@keyframes preservar-leitura {
-    0%, 20% { opacity: 0; }
-    60%, 100% { opacity: .9; }
 }
