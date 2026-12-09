@@ -19,13 +19,14 @@
 .orbita--frente path { stroke: #ffd796; stroke-width: 2.3; filter: url(#brilho); }
 .orbita__luz { fill: #fff7e4; filter: url(#brilho-forte); }
 
-.anel-luz { fill: none; stroke: #ffc46c; stroke-width: 1.5; filter: url(#brilho-forte); }
+.anel-luz { fill: none; stroke: #ffc46c; stroke-width: 1; filter: url(#brilho); }
 .anel-luz--fraco { opacity: .4; }
+.anel-luz--fino { stroke-width: .8; opacity: .8; }
 .disco__lateral { fill: url(#lateral); }
-.disco__tampo { fill: url(#tampo); stroke: #c48845; stroke-width: .6; }
-.disco__aresta { fill: none; stroke: #ffd690; stroke-width: 1.1; filter: url(#brilho); }
+.disco__tampo { fill: url(#tampo); stroke: #8a6a4a; stroke-width: .5; }
+.disco__aresta { fill: none; stroke: #ffe2b0; stroke-width: .8; filter: url(#brilho); }
 .disco__sulco { fill: none; stroke: #9a6330; stroke-width: .5; opacity: .7; }
-.reflexo { fill: url(#feixe); opacity: .32; }
+.reflexo { fill: url(#feixe); opacity: .45; }
 
 .anel-grande__corpo { fill: none; stroke: #20160e; stroke-width: 11; opacity: .9; }
 .anel-grande__borda { fill: none; stroke: #ffc06e; stroke-width: 1.2; filter: url(#brilho); }
