@@ -1,3 +1,4 @@
+/* RNCWEB · as cenas decorativas acompanham a rolagem nativa. */
 @property --n { syntax: "<integer>"; inherits: true; initial-value: 0; }
 
 .contador {
@@ -18,97 +19,46 @@
     color: #f7f1e8;
 }
 
+.orbita__luz { visibility: hidden; }
+
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .orbita__luz { display: none; }
+    *, *::before, *::after { transition-duration: 0s !important; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-    .texto--abertura > * { animation: surgir 1.1s var(--curva) both; }
-    .texto--abertura > :nth-child(2) { animation-delay: .12s; }
-    .texto--abertura > :nth-child(3) { animation-delay: .24s; }
-    .texto--abertura > :nth-child(4) { animation-delay: .36s; }
-    .indicadores li { animation: deslizar 1s var(--curva) both; }
-    .indicadores li:nth-child(2) { animation-delay: .15s; }
-    .indicadores li:nth-child(3) { animation-delay: .3s; }
-    .dg--abertura { animation: erguer 1.6s var(--curva) both; }
-    .abertura .contador { animation: contar 2.2s var(--curva) .5s both; }
+    @supports (animation-timeline: view()) and (animation-range: entry 0% exit 100%) {
+        .secao { view-timeline: --capitulo block; view-timeline-inset: 0; }
 
-
-    .fagulhas i { animation: subir 6.5s linear infinite; }
-    .fagulhas i:nth-child(2) { animation-duration: 5.2s; animation-delay: -1.1s; }
-    .fagulhas i:nth-child(3) { animation-duration: 7.4s; animation-delay: -2.6s; }
-    .fagulhas i:nth-child(4) { animation-duration: 5.8s; animation-delay: -3.4s; }
-    .fagulhas i:nth-child(5) { animation-duration: 6.9s; animation-delay: -4.2s; }
-    .fagulhas i:nth-child(6) { animation-duration: 5.5s; animation-delay: -.6s; }
-    .fagulhas i:nth-child(7) { animation-duration: 7.8s; animation-delay: -5.1s; }
-    .fagulhas i:nth-child(8) { animation-duration: 6.1s; animation-delay: -2s; }
-
-    .arte use { animation: cintilar 3.4s ease-in-out infinite; }
-    .arte use:nth-of-type(2n) { animation-duration: 4.6s; animation-delay: -1.3s; }
-    .arte use:nth-of-type(3n) { animation-duration: 2.8s; animation-delay: -2.1s; }
-
-    .trilha--brilho { animation: percorrer 4.8s linear infinite; }
-    .ondas__pulso { animation: percorrer 3.8s linear infinite; }
-    .ascensao--luz { animation: percorrer 3.2s linear infinite; }
-    .marcos circle { animation: pulsar 2.6s ease-in-out infinite; }
-    .marcos circle:nth-child(2) { animation-delay: .65s; }
-    .marcos circle:nth-child(3) { animation-delay: 1.3s; }
-    .marcos circle:nth-child(4) { animation-delay: 1.95s; }
-
-    .cartao { animation: flutuar 6s ease-in-out infinite; }
-    .cartao:nth-child(2) { animation-delay: -1.5s; }
-    .cartao:nth-child(3) { animation-delay: -3s; }
-    .cartao:nth-child(4) { animation-delay: -4.5s; }
-
-    .etapas .icone { animation: acender 3.2s ease-in-out infinite; }
-    .etapas li:nth-child(2) .icone { animation-delay: .8s; }
-    .etapas li:nth-child(3) .icone { animation-delay: 1.6s; }
-    .etapas li:nth-child(4) .icone { animation-delay: 2.4s; }
-    .pilar--destaque { animation: respirar 4s ease-in-out infinite; }
-
-    @supports (animation-timeline: scroll()) {
-        .cabecalho { animation: assentar linear both; animation-timeline: scroll(); animation-range: 0 140px; }
-    }
-
-    @supports (animation-timeline: view()) {
-        .secao:not(.abertura) :is(.texto > *, .painel-resultados, .depoimento > *, .trajetoria li) {
-            animation: surgir linear both;
-            animation-timeline: view();
-            animation-range: entry 0% entry 70%;
+        .cabecalho {
+            animation: assentar auto linear both;
+            animation-timeline: scroll(root block);
+            animation-range: 0 140px;
         }
-        .colunas i { animation: crescer linear both; animation-timeline: view(); animation-range: entry 10% cover 45%; }
-        .metricas .contador { animation: contar linear both; animation-timeline: view(); animation-range: entry 20% cover 45%; }
-        .pilar { animation: encaixar linear both; animation-timeline: view(); animation-range: entry 0% entry 80%; }
-        .pilar--destaque { animation: encaixar linear both, respirar 4s ease-in-out infinite; animation-timeline: view(), auto; }
+
+        .cabecalho::after {
+            content: "";
+            position: absolute;
+            inset: auto 0 0;
+            height: 1px;
+            pointer-events: none;
+            background: linear-gradient(90deg, #704723, #ffd692);
+            transform-origin: left;
+            animation: medir-percurso auto linear both;
+            animation-timeline: scroll(root block);
+        }
     }
 
     @supports (interpolate-size: allow-keywords) and selector(details::details-content) {
         .duvidas { interpolate-size: allow-keywords; }
-        .duvidas details::details-content { height: 0; overflow: clip; transition: height .45s var(--curva), content-visibility .45s allow-discrete; }
+        .duvidas details::details-content {
+            height: 0;
+            overflow: clip;
+            transition: height .35s var(--curva), content-visibility .35s allow-discrete;
+        }
         .duvidas details[open]::details-content { height: auto; }
     }
 }
 
-@keyframes surgir { from { opacity: 0; translate: 0 18px; filter: blur(4px); } }
-@keyframes deslizar { from { opacity: 0; translate: 24px 0; } }
-@keyframes erguer { from { opacity: 0; translate: 0 16px; filter: blur(6px) brightness(1.6); } }
-@keyframes contar { from { --n: 0; } }
-@keyframes reluzir {
-    0% { background-position: 140% 0, 0 0, 0 0; }
-    55%, 100% { background-position: -50% 0, 0 0, 0 0; }
-}
-@keyframes subir {
-    0% { opacity: 0; translate: 0 0; }
-    15% { opacity: 1; }
-    100% { opacity: 0; translate: calc(8 * var(--u)) calc(-80 * var(--u)); }
-}
-@keyframes cintilar { 50% { opacity: .35; } }
-@keyframes percorrer { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
-@keyframes pulsar { 50% { opacity: .45; } }
-@keyframes flutuar { 50% { translate: 0 calc(-3 * var(--u)); } }
-@keyframes acender { 50% { box-shadow: 0 0 calc(14 * var(--u)) #ffa645, inset 0 0 calc(7 * var(--u)) #ffbf6a; } }
-@keyframes respirar { 50% { box-shadow: inset 0 0 calc(22 * var(--u)) #ffc274a6, 0 0 calc(28 * var(--u)) #ff9a3ab3; } }
-@keyframes assentar { to { background-color: #060606e6; box-shadow: 0 1px 0 #c48a4b33; backdrop-filter: blur(10px); } }
-@keyframes crescer { from { scale: 1 .12; } }
-@keyframes encaixar { from { opacity: 0; translate: 0 calc(14 * var(--u)); } }
+@keyframes assentar { to { background-color: #060606ed; box-shadow: 0 1px 0 #c48a4b33; } }
+@keyframes medir-percurso { from { transform: scaleX(0); } to { transform: scaleX(1); } }
