@@ -1,12 +1,12 @@
 # Daniel Brandão · DG
 
-Site institucional **Arquitetura da Estratégia**, desenvolvido por RNCWEB em português brasileiro.
+Site institucional de Daniel Brandão, consultoria e estratégia, desenvolvido por RNCWEB em português brasileiro.
 
-Para visualizar localmente, execute `python3 -m http.server 3000` na raiz e abra `http://localhost:3000/`. O projeto também pode ser servido por qualquer hospedagem estática.
+Para visualizar localmente, execute `python3 -m http.server 3000` na raiz e abra `http://localhost:3000/`. Qualquer hospedagem estática serve o projeto.
 
-Oito faixas compõem a experiência. A reconstrução segue o quadro de referência de 853 × 1280 px, com monograma construído em CSS, metal facetado, vidro, órbitas e curvas contínuas. Em celulares, as faixas se reorganizam para leitura e toque. As transformações por rolagem são um aprimoramento progressivo.
+A página reproduz o quadro de referência de 853 × 1280 px apenas com HTML, CSS e SVG inline. Não há imagens rasterizadas: o monograma DG, as fitas metálicas, os pedestais, o vidro, as ondas e os ícones são desenhados em código. Fontes próprias ficam em `recursos/fontes`.
 
 - [Arquitetura e composição](documentacao/arquitetura.md)
-- [Movimento e estados estáticos](documentacao/animacoes.md)
-- [Validação visual e técnica](documentacao/validacao.md)
-- [Pendências editoriais e de produção](documentacao/pendencias.md)
+- [Movimento](documentacao/animacoes.md)
+- [Validação](documentacao/validacao.md)
+- [Pendências editoriais](documentacao/pendencias.md)

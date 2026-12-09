@@ -1,11 +1,11 @@
-# Pendências editoriais e de produção · RNCWEB
+# Pendências editoriais · RNCWEB
 
-| Informação a confirmar | Composição atual |
+| Item | Situação |
 | --- | --- |
-| Trajetória, formação, certificações e informações biográficas de Daniel Brandão | Apresentação institucional curta e texto conceitual |
-| Serviços, público atendido, proposta de valor e diferenciais aprovados | Frentes conceituais e princípios gerais de estratégia |
-| Metodologia comercial, atendimento, acompanhamento e respostas definitivas das perguntas | Etapas conceituais e respostas editoriais para aprovação |
-| Estudos de caso, indicadores, autorização de publicação e depoimentos verificáveis | Ilustração de progresso identificada como tal, sem valores |
-| WhatsApp, Instagram, e-mail ou endereço de agendamento autorizado | Seção de contato com aviso de indisponibilidade |
-| Domínio oficial e hospedagem de produção | Metadados institucionais com título, descrição e idioma. URL canônica e `og:url` aguardam o domínio |
-| Dados institucionais adicionais e referências verificadas | Dados estruturados aguardam confirmação |
+| Indicadores (5+ anos, 120+ clientes, 97% de satisfação) e métricas (+42%, +67%, +120%) | Copiados do layout de referência. Confirmar com o cliente antes de publicar |
+| Trajetória 2019–2026 | Texto do layout. Validar datas e marcos |
+| Depoimento | Texto do layout. Substituir por depoimento real e autorizado |
+| Nome | A referência traz "Daniel Guindani". O site usa Daniel Brandão |
+| Agendar consulta | Botões apontam para `#contato`. Falta o link oficial (WhatsApp, e-mail ou agenda) |
+| Respostas do FAQ | Redigidas a partir da metodologia apresentada. Revisar com o cliente |
+| Domínio | Configurar URL canônica e `og:url` quando houver domínio |

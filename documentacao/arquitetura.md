@@ -1,20 +1,34 @@
 # Arquitetura · RNCWEB
 
-A página tem oito seções HTML5 em português brasileiro. As âncoras levam aos capítulos e ao contato. Os painéis de soluções e as perguntas se abrem com `details` e `summary`. O favicon tipográfico em ICO aparece na aba do navegador.
+## Quadro de referência
+
+`--u` equivale a 1 px do quadro de 853 px. Em telas acima de 840 px, `--u = min(100cqi, 1920px) / 853`, e todo elemento posicionado usa `--x`, `--y` e `--w` nas coordenadas da referência. A classe `.pos` desconta o `--y0` da seção, então as coordenadas do HTML são as mesmas medidas no JPEG.
+
+| Seção | Faixa Y | Altura |
+| --- | ---: | ---: |
+| Abertura | 0–305 | 305 |
+| Sobre | 305–448 | 143 |
+| Soluções | 448–585 | 137 |
+| Metodologia | 585–695 | 110 |
+| Diferenciais | 695–808 | 113 |
+| Resultados | 808–925 | 117 |
+| Depoimento e FAQ | 925–1068 | 143 |
+| Contato | 1068–1280 | 212 |
+
+## Camadas
+
+Cada seção tem um `.palco` decorativo com uma `.cena`. A arte é um SVG inline com `viewBox` nas coordenadas globais da faixa. Gradientes, filtros de brilho, ícones e a faísca ficam definidos uma única vez no topo do `body`. O DG usa a fonte `Monograma`, que é um recorte de Playfair Display só com D e G. A espessura vem de `text-shadow` em camadas, a face de vidro de `background-clip: text` e o bisel de um traço interno mascarado.
+
+Abaixo de 841 px, a cena é reaproveitada com um `--u` local (`100cqi / --pw`), recortada na região `--px`/`--py` de cada seção. Textos, cartões, pilares, métricas e perguntas viram fluxo normal.
 
 | Arquivo | Responsabilidade |
 | --- | --- |
-| `estilos/base/fundamentos.css` | Paleta, tipografia, dimensões globais, normalização e foco |
-| `estilos/componentes/interface.css` | Navegação, botões, foco e rodapé |
-| `estilos/componentes/monograma.css` | Silhuetas das letras, lâminas, metal, órbitas e base do DG |
-| `estilos/componentes/metal.css` | Faixas curvas, luzes pontuais, material compartilhado e ícones CSS |
-| `estilos/secoes/abertura.css` | Cabeçalho, escala de referência e composição da abertura |
-| `estilos/secoes/capitulos.css` | Sobre, soluções, metodologia e juntas entre as faixas |
-| `estilos/secoes/encerramento.css` | Pilares, colunas, perguntas e contato |
-| `estilos/animacoes/percurso.css` | Timelines locais, estados interpolados e alternativas |
+| `estilos/base/fundamentos.css` | Fontes, variáveis, normalização e foco |
+| `estilos/componentes/interface.css` | Unidade, posicionamento, cabeçalho, botões e tipografia |
+| `estilos/componentes/arte.css` | Materiais das formas SVG |
+| `estilos/componentes/monograma.css` | Letras D e G em metal e vidro |
+| `estilos/secoes/*.css` | Abertura, capítulos centrais e encerramento |
+| `estilos/responsivo/movel.css` | Leitura em coluna para celulares e tablets |
+| `estilos/animacoes/movimento.css` | Entradas, contadores, brilhos e rolagem |
 
-A unidade `--unidade` é uma fração da largura da composição. A 853 px, cada unidade equivale a 1 px no desktop. As oito faixas ocupam 308, 146, 130, 108, 114, 132, 142 e 200 unidades, respectivamente. Os elementos artísticos usam percentuais dentro de cada faixa e as zonas de leitura seguem o alinhamento da referência. Larguras compactas e tablets de toque reorganizam arte, texto e controles. A precisão das coordenadas se refere ao quadro de referência de desktop.
-
-O DG é desenhado como duas silhuetas normalizadas por curvas Bézier CSS em `clip-path: shape()`. A letra D tem um recorte interno com preenchimento par-ímpar. Dezesseis lâminas deslocadas criam espessura em desktop. A face frontal usa máscaras, gradientes cônicos e lineares, arestas de contraste e reflexos direcionais. Os anéis frontal e traseiro ocupam níveis separados. Navegadores sem `shape()` recebem o monograma tipográfico com acabamento metálico.
-
-O JPEG fornecido orientou as medidas e serviu como entrada das comparações de laboratório. O site entrega somente HTML, CSS e o favicon. Datas, estatísticas e depoimento do original deram lugar a princípios, etapas e conteúdo conceitual à espera de aprovação. O nome institucional é Daniel Brandão. Consulte [pendências](pendencias.md) para configurar atendimento e domínio.
+As formas repetitivas (pedestais, plataforma, ondas) são geradas por script e inseridas entre comentários marcadores, como `<!--ONDAS-->`.
