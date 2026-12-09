@@ -5,7 +5,7 @@
 .dg__face { fill: url(#dg-face); }
 .dg__faixas { fill: url(#dg-faixas); mix-blend-mode: screen; }
 .dg__facetas { fill: url(#dg-facetas); mix-blend-mode: screen; }
-.dg__calor { fill: none; stroke: #ff9f38; stroke-width: 24; opacity: .42; filter: url(#difuso); }
+.dg__calor { fill: none; stroke: #ff9f38; stroke-width: 24; opacity: .3; filter: url(#difuso); }
 .dg__sombra { fill: none; stroke: #1a0d05; stroke-width: 10; opacity: .45; }
 .dg__bisel { fill: none; stroke: url(#dg-aro); stroke-width: 5.5; }
 .dg__fio { fill: none; stroke: #ffe9c0; stroke-width: .6; opacity: .7; }

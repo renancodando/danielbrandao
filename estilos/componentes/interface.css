@@ -6,6 +6,15 @@ main {
     width: calc(853 * var(--u));
     margin-inline: auto;
     outline: 0;
+    background:
+        radial-gradient(46% 11% at 52% 12%, #3d2b1c, #0000 72%),
+        radial-gradient(40% 9% at 22% 30%, #2f2219, #0000 72%),
+        radial-gradient(48% 10% at 62% 43%, #33251a, #0000 72%),
+        radial-gradient(44% 9% at 46% 57%, #2c2017, #0000 72%),
+        radial-gradient(46% 9% at 50% 71%, #2f2219, #0000 72%),
+        radial-gradient(40% 8% at 24% 80%, #2c2017, #0000 72%),
+        radial-gradient(46% 10% at 42% 92%, #35261a, #0000 72%),
+        linear-gradient(#14100d, #110d0b);
 }
 
 .secao { position: relative; height: calc(var(--altura) * var(--u)); }

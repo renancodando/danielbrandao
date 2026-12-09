@@ -3,7 +3,7 @@
 .fita { fill: url(#fita); stroke: #ffc87e; stroke-width: .8; opacity: .97; }
 .fita--clara { fill: url(#fita-clara); stroke: #fff0cc; stroke-width: .5; filter: url(#brilho); }
 .fita--fina { fill: url(#fita-h); stroke-width: .5; opacity: .85; }
-.rocha { fill: url(#rocha); stroke: #57504a; stroke-width: .5; }
+.rocha { fill: url(#rocha); stroke: #6a5a48; stroke-width: .5; filter: url(#pedra); }
 .rocha--clara { fill: #3c3936; stroke: #8a827a; opacity: .8; }
 .rocha--media { fill: #22201e; stroke: #5d5650; }
 
@@ -31,9 +31,14 @@
 .anel-grande__borda { fill: none; stroke: #ffc06e; stroke-width: 1.2; filter: url(#brilho); }
 .anel-grande__borda--interna { stroke: #9b6431; opacity: .6; filter: none; }
 .lamina { fill: url(#vidro); stroke: #f0bb78; stroke-width: .7; }
-.aro__trilho { fill: none; stroke: #ffcf9a24; stroke-width: 8; }
-.aro__borda { fill: none; stroke: #c98a48; stroke-width: .8; opacity: .8; }
-.aro__frente { fill: none; stroke: #ffd892; stroke-width: 1.6; filter: url(#brilho-forte); }
+.rampa { fill: none; stroke: #18110c; stroke-width: 9; filter: url(#aresta); }
+.rampa--larga { stroke-width: 22; stroke: #120d0a; }
+.rampa--fina { stroke-width: 5; }
+.parede { fill: #f0d2a4; fill-opacity: .13; }
+.parede--tras { opacity: .55; }
+.parede__topo { fill: none; stroke: #ffe2ad; stroke-width: 1.3; filter: url(#brilho); }
+.parede__base { fill: none; stroke: #c98a48; stroke-width: .7; }
+.rampa__luz { stroke: #ffb35a; stroke-width: 5; opacity: .35; filter: url(#difuso); }
 .montanhas { fill: none; stroke: #ffc56c; stroke-width: 1.2; filter: url(#brilho); }
 
 .trilha { fill: none; stroke: #ffab45; stroke-width: 2.4; stroke-linecap: round; filter: url(#brilho-forte); }
@@ -41,7 +46,7 @@
 .linha-tempo { fill: none; stroke: #b37b43; stroke-width: .8; }
 .marcos circle { fill: #fff3d8; stroke: #ffb04c; stroke-width: 1.2; filter: url(#brilho-forte); }
 
-.ondas__feixe { filter: url(#brilho); }
+.ondas__feixe { filter: url(#brilho); opacity: .62; }
 .ondas__feixe path { fill: none; stroke: #ffb553; }
 .ondas__eixo { fill: none; stroke: #ffd38a; stroke-width: 1.7; filter: url(#brilho-forte); }
 .ondas__pulso { fill: none; stroke: #fff6e2; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 5 95; filter: url(#brilho-forte); }
@@ -50,6 +55,7 @@
 .degraus__topo { fill: #24190f; stroke: #ffc477; stroke-width: .9; filter: url(#brilho); }
 .degraus__frente { fill: url(#lateral); opacity: .85; }
 
+.toro { opacity: .35; }
 .toro__corpo { fill: none; stroke: #ffd2a02e; stroke-width: 14; }
 .toro__borda { fill: none; stroke: #ffc77e; stroke-width: .9; filter: url(#brilho); }
 .ascensao { fill: none; stroke: #ffd08a; stroke-width: 1.4; filter: url(#brilho); }
@@ -57,7 +63,7 @@
 .ascensao__pontos circle { fill: #fff3d6; filter: url(#brilho-forte); }
 
 .painel-faq { fill: #0e0c0bb3; stroke: #c8a06e40; stroke-width: .6; }
-.laminas path { fill: #ffd9a81c; stroke: #ffd08c; stroke-width: .9; filter: url(#brilho); }
+.laminas path { fill: url(#vidro-lamina); stroke: #ffd59a; stroke-width: .8; stroke-linejoin: round; filter: url(#brilho); }
 
 .arcos__fita { fill: none; stroke: url(#fita-clara); stroke-width: 9; opacity: .9; }
 .arcos__brilho { fill: none; stroke: #fff0cc; stroke-width: .7; filter: url(#brilho); opacity: .85; }
