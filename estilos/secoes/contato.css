@@ -1,0 +1,35 @@
+/* Contato: dúvidas em <details> nativo e formulário que monta o e-mail; nada de backend. RNCWEB */
+.contato h2 { font-size: calc(92 * var(--u)); line-height: .98; }
+.contato .cabeca__resumo { width: calc(520 * var(--u)); font-size: calc(22 * var(--u)); }
+.duvidas h3, .formulario h3 { font-family: var(--serifa); font-size: calc(30 * var(--u)); font-weight: 500; color: #f4eee6; }
+.duvidas details { border-bottom: 1px solid rgba(217, 164, 106, .2); }
+.duvidas summary {
+    display: flex; align-items: center; justify-content: space-between; gap: calc(20 * var(--u));
+    padding: calc(15 * var(--u)) 0; font-size: calc(17 * var(--u)); font-weight: 400; color: #ece4d8; cursor: pointer; list-style: none;
+}
+.duvidas summary::-webkit-details-marker { display: none; }
+.duvidas summary svg { flex: none; width: calc(20 * var(--u)); height: calc(20 * var(--u)); fill: none; stroke: var(--ouro); stroke-width: 1.6; stroke-linecap: round; transition: rotate .5s var(--curva); }
+.duvidas details[open] summary { color: var(--ouro-claro); }
+.duvidas details[open] summary svg { rotate: 45deg; }
+.duvidas details p { padding-bottom: calc(16 * var(--u)); font-size: calc(15 * var(--u)); line-height: 1.55; color: var(--texto-suave); }
+
+.formulario {
+    display: grid; grid-template-columns: 1fr 1fr; gap: calc(18 * var(--u)) calc(26 * var(--u));
+    padding: calc(30 * var(--u)) calc(36 * var(--u));
+    border: 1px solid rgba(217, 164, 106, .28); border-radius: calc(20 * var(--u));
+    background: linear-gradient(160deg, rgba(36, 29, 23, .78), rgba(12, 10, 9, .86));
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 220, 170, .08);
+    backdrop-filter: blur(8px);
+}
+.formulario h3, .formulario__largo, .formulario .botao, .formulario__aviso { grid-column: 1 / -1; }
+.formulario label { display: grid; gap: calc(8 * var(--u)); font-size: calc(11.5 * var(--u)); font-weight: 400; letter-spacing: .22em; text-transform: uppercase; color: var(--texto-suave); }
+.formulario input, .formulario textarea {
+    width: 100%; padding: calc(8 * var(--u)) 0; border: 0; border-bottom: 1px solid rgba(217, 164, 106, .35); border-radius: 0;
+    background: transparent; font-size: calc(17 * var(--u)); font-weight: 300; letter-spacing: 0; text-transform: none; color: #f3ece2;
+    resize: none; transition: border-color .3s ease, box-shadow .3s ease;
+}
+.formulario input:focus, .formulario textarea:focus { outline: none; border-color: var(--ouro-claro); box-shadow: 0 1px 0 var(--ouro-claro); }
+.formulario [aria-invalid="true"] { border-color: #e07a5a; }
+.formulario .botao { justify-self: start; height: calc(50 * var(--u)); padding: 0 calc(30 * var(--u)); font-size: calc(16.5 * var(--u)); }
+.formulario__aviso { min-height: 1.4em; font-size: calc(14 * var(--u)); color: var(--ouro-claro); }
+.rodape { font-size: calc(13 * var(--u)); letter-spacing: .06em; text-align: right; color: #8d8173; }

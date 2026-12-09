@@ -1,0 +1,14 @@
+/* Soluções: três frentes sobre a plataforma escura; a descrição sobe no hover. Feito pela RNCWEB. */
+.servicos { display: grid; grid-template-columns: 360fr 385fr 365fr; text-align: center; }
+.servicos li { position: relative; display: grid; justify-items: center; }
+.servicos__icone { width: calc(82 * var(--u)); height: calc(82 * var(--u)); fill: none; stroke: #e2a865; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 calc(8 * var(--u)) rgba(240, 160, 80, .4)); transition: transform .6s var(--curva); }
+.servicos h3 { margin-top: calc(14 * var(--u)); font-family: var(--serifa); font-size: calc(35 * var(--u)); font-weight: 500; line-height: 1; color: #f5efe6; }
+.servicos h3::after { content: ""; display: block; width: calc(56 * var(--u)); height: 2px; margin: calc(20 * var(--u)) auto 0; background: var(--dourado); transition: width .6s var(--curva); }
+.servicos p {
+    position: absolute; top: 100%; width: calc(300 * var(--u)); margin-top: calc(14 * var(--u));
+    font-size: calc(14.5 * var(--u)); line-height: 1.5; color: var(--texto-suave);
+    opacity: 0; translate: 0 calc(-8 * var(--u)); transition: opacity .5s ease, translate .6s var(--curva);
+}
+.servicos li:hover .servicos__icone { transform: translateY(calc(-6 * var(--u))); }
+.servicos li:hover h3::after { width: calc(110 * var(--u)); }
+.servicos li:hover p { opacity: 1; translate: 0 0; }

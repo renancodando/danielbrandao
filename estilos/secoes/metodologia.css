@@ -1,0 +1,16 @@
+/* Metodologia: escada de papel; passar o mouse num passo acende o degrau correspondente. RNCWEB */
+.passos { display: grid; gap: calc(12 * var(--u)); }
+.passos li { display: grid; grid-template-columns: calc(48 * var(--u)) 1fr; padding-bottom: calc(12 * var(--u)); border-bottom: 1px solid rgba(217, 164, 106, .18); transition: border-color .4s ease; }
+.passos span { font-family: var(--serifa); font-size: calc(28 * var(--u)); line-height: 1; color: var(--ouro); }
+.passos h3 { font-family: var(--serifa); font-size: calc(27 * var(--u)); font-weight: 500; line-height: 1; color: #f4eee6; }
+.passos p { margin-top: calc(6 * var(--u)); font-size: calc(14.5 * var(--u)); line-height: 1.45; color: var(--texto-suave); }
+.passos li:hover { border-color: var(--ouro); }
+.degraus span {
+    position: absolute; left: calc((22 + var(--k) * 210) * var(--u)); top: calc((790 - var(--k) * 125 - 132) * var(--u));
+    font-family: var(--serifa); font-size: calc(58 * var(--u)); font-weight: 500; line-height: 1; color: #f6d7a8;
+    text-shadow: 0 0 calc(18 * var(--u)) rgba(240, 160, 80, .55); transition: color .4s ease, text-shadow .4s ease;
+}
+.metodologia:has(.passos li[data-passo="1"]:hover) .passo--1,
+.metodologia:has(.passos li[data-passo="2"]:hover) .passo--2,
+.metodologia:has(.passos li[data-passo="3"]:hover) .passo--3,
+.metodologia:has(.passos li[data-passo="4"]:hover) .passo--4 { filter: brightness(1.3) saturate(1.2); }

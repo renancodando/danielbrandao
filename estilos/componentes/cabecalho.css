@@ -1,0 +1,33 @@
+/* Cabeçalho fixo no mesmo quadro das cenas; abaixo de 900px vira menu em tela cheia. Feito pela RNCWEB. */
+.cabecalho { position: fixed; inset: 0 0 auto; z-index: 50; height: calc(118 * var(--u)); }
+.cabecalho::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(#0b0a09f2 30%, #0b0a0900);
+    opacity: 0; transition: opacity .6s ease;
+}
+.rolou .cabecalho::before { opacity: 1; }
+.cabecalho__quadro { position: relative; width: calc(1672 * var(--u)); height: 100%; margin: 0 auto; }
+
+.marca { position: absolute; left: calc(70 * var(--u)); top: calc(28 * var(--u)); display: flex; align-items: center; gap: calc(33 * var(--u)); }
+.marca__selo {
+    padding-right: calc(33 * var(--u)); border-right: 1px solid rgba(217, 164, 106, .55);
+    font: 400 calc(64 * var(--u))/1 "Monograma", var(--serifa); letter-spacing: -.16em;
+    background: linear-gradient(160deg, #f7d9ae, #cf975c 55%, #8d5d34); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.marca__texto { display: grid; gap: calc(12 * var(--u)); line-height: 1; text-transform: uppercase; }
+.marca__texto strong { font-size: calc(23.5 * var(--u)); font-weight: 400; letter-spacing: .2em; color: #f1ebe2; }
+.marca__texto small { font-size: calc(12.4 * var(--u)); font-weight: 400; letter-spacing: .34em; color: var(--ouro); }
+
+.navegacao { position: absolute; right: calc(300 * var(--u)); top: calc(42 * var(--u)); display: flex; gap: calc(66 * var(--u)); }
+.navegacao a { position: relative; padding: calc(4 * var(--u)) 0; font-size: calc(17 * var(--u)); font-weight: 400; color: #ede6dc; transition: color .3s ease; }
+.navegacao a::after {
+    content: ""; position: absolute; left: 6%; right: 6%; bottom: calc(-10 * var(--u)); height: 1px;
+    background: linear-gradient(90deg, transparent, var(--ouro-claro), transparent);
+    transform: scaleX(0); transition: transform .6s var(--curva);
+}
+.navegacao a:hover, .navegacao a[aria-current="true"] { color: var(--ouro-claro); }
+.navegacao a[aria-current="true"]::after { transform: scaleX(1); }
+.navegacao__contato { display: none; }
+
+.botao--contato { position: absolute; left: calc(1453 * var(--u)); top: calc(33 * var(--u)); width: calc(162 * var(--u)); height: calc(42 * var(--u)); font-size: calc(19 * var(--u)); }
+.menu { display: none; }

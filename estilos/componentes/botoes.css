@@ -1,0 +1,15 @@
+/* Botões em pílula com borda dourada; a seta anda um pouco no hover. RNCWEB */
+.botao {
+    display: inline-flex; align-items: center; justify-content: center; gap: .55em;
+    border-radius: 999px; font-weight: 400; line-height: 1; cursor: pointer;
+    transition: background .4s ease, border-color .4s ease, box-shadow .4s ease, color .4s ease;
+}
+.botao .icone { width: 1em; height: 1em; transition: transform .5s var(--curva); }
+.botao:hover .icone { transform: translateX(.25em); }
+.botao--contorno {
+    border: 1px solid rgba(233, 184, 122, .8); color: #f4ecdf; background: rgba(12, 10, 9, .4);
+    box-shadow: 0 0 calc(18 * var(--u)) rgba(217, 140, 60, .14), inset 0 0 calc(10 * var(--u)) rgba(255, 200, 140, .05);
+}
+.botao--contorno:hover { border-color: var(--ouro-claro); background: rgba(217, 164, 106, .14); box-shadow: 0 0 calc(26 * var(--u)) rgba(240, 170, 90, .32); }
+.botao--cheio { border: 0; color: #1c130a; font-weight: 500; background: linear-gradient(135deg, #f6d6a6, #d89f60 55%, #aa7240); box-shadow: 0 8px 30px rgba(217, 140, 60, .25); }
+.botao--cheio:hover { box-shadow: 0 10px 40px rgba(240, 170, 90, .45); }

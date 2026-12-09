@@ -1,0 +1,10 @@
+/* Diferenciais: rosácea de papel à direita e os cinco pilares em duas colunas. RNCWEB */
+.pilares { display: grid; grid-template-columns: 1fr 1fr; gap: 0 calc(40 * var(--u)); }
+.pilares li {
+    display: flex; align-items: center; gap: calc(16 * var(--u)); padding: calc(18 * var(--u)) 0;
+    border-bottom: 1px solid rgba(217, 164, 106, .18); font-size: calc(17.5 * var(--u)); font-weight: 400; color: #ece4d8;
+    transition: border-color .4s ease, color .4s ease;
+}
+.pilares svg { flex: none; width: calc(40 * var(--u)); height: calc(40 * var(--u)); fill: none; stroke: var(--ouro); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; transition: transform .6s var(--curva); }
+.pilares li:hover { border-color: var(--ouro); color: var(--ouro-claro); }
+.pilares li:hover svg { transform: rotate(-8deg) scale(1.08); }

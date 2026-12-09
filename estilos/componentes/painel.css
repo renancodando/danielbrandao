@@ -1,0 +1,24 @@
+/* Painel fixo do rodapé: assinatura, contador 0X / 06 e trilho de progresso. Indicador de rolagem da abertura. RNCWEB */
+.painel { position: fixed; inset: 0; z-index: 40; pointer-events: none; opacity: 0; transition: opacity .7s ease; }
+.painel--visivel { opacity: 1; }
+.painel__quadro { position: absolute; left: 50%; top: 50%; width: calc(1672 * var(--u)); height: calc(941 * var(--u)); translate: -50% -50%; }
+.painel__assinatura {
+    position: absolute; left: calc(102 * var(--u)); top: calc(855 * var(--u)); height: calc(37 * var(--u));
+    display: flex; align-items: center; gap: calc(20 * var(--u)); padding-left: calc(17 * var(--u));
+    border-left: 2px solid var(--ouro);
+}
+.painel__assinatura span { padding-right: calc(21 * var(--u)); border-right: 1px solid rgba(217, 164, 106, .4); font-size: calc(18 * var(--u)); font-weight: 400; letter-spacing: .14em; line-height: 1; color: #efe7db; }
+.painel__assinatura small { font-size: calc(11.5 * var(--u)); font-weight: 400; letter-spacing: .27em; line-height: 1.42; text-transform: uppercase; color: #d8cfc2; }
+.painel__contador { position: absolute; left: calc(639 * var(--u)); top: calc(861 * var(--u)); font-size: calc(13 * var(--u)); font-weight: 400; letter-spacing: .32em; color: #d8cfc2; }
+.painel__contador b { display: inline-block; font-weight: 400; color: var(--ouro); }
+.painel__trilho { position: absolute; left: calc(639 * var(--u)); top: calc(889 * var(--u)); width: calc(392 * var(--u)); height: 1px; background: rgba(217, 164, 106, .22); }
+.painel__trilho span {
+    position: absolute; inset: 0; transform-origin: left; transform: scaleX(var(--progresso, 0));
+    background: linear-gradient(90deg, rgba(217, 164, 106, .15), #ffc985); box-shadow: 0 0 8px #ffb25c;
+    transition: transform .25s linear;
+}
+
+.rolar { display: grid; justify-items: center; gap: calc(10 * var(--u)); color: var(--ouro); }
+.rolar__mouse { position: relative; width: calc(28 * var(--u)); height: calc(45 * var(--u)); border: 1.5px solid rgba(233, 184, 122, .85); border-radius: 999px; }
+.rolar__mouse::after { content: ""; position: absolute; left: 50%; top: 24%; width: 3px; height: 3px; margin-left: -1.5px; border-radius: 50%; background: var(--ouro-claro); }
+.rolar .icone { width: calc(20 * var(--u)); height: calc(20 * var(--u)); }

@@ -1,0 +1,15 @@
+/* Resultados: colunas de papel com os números por cima, depoimento e indicadores. Feito pela RNCWEB. */
+.metricas li {
+    position: absolute; left: calc(var(--x) * var(--u)); top: calc((var(--topo) - 150) * var(--u)); width: calc(212 * var(--u));
+    display: grid; gap: calc(8 * var(--u));
+    font-size: calc(13 * var(--u)); font-weight: 400; letter-spacing: .3em; text-transform: uppercase; color: #ddd3c6;
+}
+.metricas strong { font-family: var(--serifa); font-size: calc(62 * var(--u)); font-weight: 600; line-height: 1; letter-spacing: 0; background: var(--dourado); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.depoimento { padding-left: calc(30 * var(--u)); border-left: 1px solid rgba(217, 164, 106, .5); }
+.depoimento__aspas { width: calc(38 * var(--u)); height: calc(38 * var(--u)); fill: none; stroke: var(--ouro); stroke-width: 1.8; stroke-linejoin: round; }
+.depoimento blockquote { margin-top: calc(14 * var(--u)); font-family: var(--serifa); font-style: italic; font-size: calc(30 * var(--u)); line-height: 1.22; color: #f3ece2; }
+.depoimento figcaption { margin-top: calc(16 * var(--u)); font-size: calc(12.5 * var(--u)); font-weight: 400; letter-spacing: .3em; text-transform: uppercase; color: var(--ouro); }
+.numeros { display: grid; grid-template-columns: repeat(3, 1fr); }
+.numeros div { display: flex; flex-direction: column-reverse; gap: calc(6 * var(--u)); padding-left: calc(18 * var(--u)); border-left: 1px solid rgba(217, 164, 106, .3); }
+.numeros dd { font-family: var(--serifa); font-size: calc(44 * var(--u)); font-weight: 600; line-height: 1; color: var(--ouro-claro); }
+.numeros dt { font-size: calc(12 * var(--u)); font-weight: 400; letter-spacing: .14em; text-transform: uppercase; color: var(--texto-suave); }
