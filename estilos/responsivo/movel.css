@@ -150,7 +150,16 @@
 }
 
 @media (max-width: 380px) {
-    .marca__nome { display: none; }
+    .marca__nome {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        padding: 0;
+        border: 0;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
     .indicadores { grid-template-columns: 1fr; }
     .indicadores li { flex-direction: row; align-items: center; }
     .etapas { grid-template-columns: repeat(2, 1fr); row-gap: 1.6rem; }

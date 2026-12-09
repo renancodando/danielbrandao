@@ -1,0 +1,162 @@
+/* Cada movimento continua subordinado à seção em que a sua geometria existe. */
+@media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) and (animation-range: entry 0% exit 100%) {
+        .secao {
+            --curso: entry 0% cover 59%;
+            --passo: var(--u);
+        }
+
+        .secao :where(.parede, .rampa, .rampa__luz, .trilha--brilho, .ondas__feixe, .ondas__pulso,
+            .degraus, .toro, .colunas i, .ascensao--luz, .laminas path, .arcos) {
+            animation-duration: auto;
+            animation-timing-function: linear;
+            animation-fill-mode: both;
+            animation-timeline: --capitulo;
+            animation-range: var(--curso);
+        }
+
+        .sobre .rampa { animation-name: abrir-rampa; }
+        .sobre .rampa--fina { --andar: -1; }
+        .sobre .rampa--larga { --andar: 1.5; }
+        .sobre .rampa__luz { animation-name: abrir-rampa; --andar: 1; }
+        .sobre .parede {
+            animation-name: levantar-parede;
+            transform-box: fill-box;
+            transform-origin: 50% 100%;
+        }
+
+        .trilha--brilho, .ondas__pulso, .ascensao--luz { animation-name: conduzir-pulso; }
+        .ondas__feixe {
+            animation-name: afinar-ondas;
+            transform-box: fill-box;
+            transform-origin: 55% 60%;
+        }
+
+        .degraus, .toro, .arcos {
+            transform-box: fill-box;
+            transform-origin: center bottom;
+        }
+        .degraus { animation-name: unir-degraus; }
+        .toro { animation-name: abrir-toro; }
+        .arcos {
+            animation-name: unir-arcos;
+            animation-range: entry 0% entry 100%;
+        }
+        .colunas i {
+            animation-name: elevar-coluna;
+            animation-range: entry 8% cover 56%;
+            transform-origin: center bottom;
+        }
+
+        .perguntas .laminas path {
+            transform-box: fill-box;
+            transform-origin: 12% 100%;
+            animation-name: folhear-vidro;
+            --folha: 1;
+        }
+        .perguntas .laminas path:nth-child(even) { --folha: -1; }
+
+        .cartao, .pilar, .etapas li, .trajetoria li {
+            --sentido: 1;
+            animation: articular-peca auto linear both;
+            animation-timeline: view();
+            animation-range: entry 0% cover 38%;
+        }
+        :is(.cartao, .pilar, .etapas li, .trajetoria li):nth-child(odd) { --sentido: -1; }
+
+        .secao:not(.abertura) .texto {
+            animation: aproximar-texto auto linear both;
+            animation-timeline: view();
+            animation-range: entry 0% cover 34%;
+        }
+
+        .metricas .contador {
+            animation: acompanhar-contagem auto linear both;
+            animation-timeline: view();
+            animation-range: entry 12% cover 32%;
+        }
+
+        @media (max-width: 840px) {
+            .secao { --passo: calc(var(--u) * .54); }
+            .cartao, .pilar, .etapas li, .trajetoria li { animation-range: entry 0% cover 29%; }
+            .colunas i { animation-range: entry 0% cover 38%; }
+            .depoimento blockquote {
+                animation: articular-peca auto linear both;
+                animation-timeline: view();
+                animation-range: entry 0% cover 32%;
+                --sentido: -1;
+            }
+        }
+    }
+}
+
+@keyframes abrir-rampa {
+    from { transform: translate(calc(-22 * var(--passo)), calc(var(--andar, 1) * 20 * var(--passo))); }
+    52% { transform: translate(calc(6 * var(--passo)), calc(var(--andar, 1) * -6 * var(--passo))); }
+    to { transform: none; }
+}
+
+@keyframes levantar-parede {
+    0% { transform: translateY(calc(16 * var(--passo))) scale(.89, .37); }
+    61% { transform: skewY(-3deg) scaleY(1.05); }
+    100% { transform: none; }
+}
+
+@keyframes conduzir-pulso {
+    from { stroke-dashoffset: 98; }
+    to { stroke-dashoffset: -2; }
+}
+
+@keyframes afinar-ondas {
+    0% { transform: skewY(-9deg) scale(1.06, 2.3); opacity: .3; }
+    43% { transform: skewY(4deg) scaleY(1.48); opacity: .8; }
+    78% { transform: scaleY(.89); }
+    100% { transform: none; }
+}
+
+@keyframes unir-degraus {
+    from { transform: rotate(-5deg) scaleX(.85); opacity: .55; }
+    60% { transform: rotate(1.4deg) scaleX(1.02); }
+    to { transform: none; }
+}
+
+@keyframes abrir-toro {
+    from { transform: rotate(-12deg) scale(.86, .69); opacity: .15; }
+    to { transform: none; }
+}
+
+@keyframes elevar-coluna {
+    0% { scale: 1 calc(.12 + var(--ordem, 0) * .035); }
+    43% { scale: 1 calc(.43 + var(--ordem, 0) * .036); }
+    78% { scale: 1 1.04; }
+    100% { scale: 1 1; }
+}
+
+@keyframes folhear-vidro {
+    0% { transform: translate(calc(var(--folha) * 17 * var(--passo)), calc(13 * var(--passo))) rotate(calc(var(--folha) * 12deg)); opacity: .42; }
+    62% { transform: rotate(calc(var(--folha) * -3deg)); }
+    100% { transform: none; }
+}
+
+@keyframes unir-arcos {
+    from { transform: scale(1.26, .77) rotate(7deg); opacity: .37; }
+    to { transform: none; }
+}
+
+@keyframes articular-peca {
+    0% {
+        transform: perspective(48rem) translate3d(calc(var(--sentido) * 18 * var(--passo)), calc(21 * var(--passo)), -36px) rotateY(calc(var(--sentido) * 17deg));
+        opacity: .66;
+    }
+    64% { transform: perspective(48rem) translateY(calc(-3 * var(--passo))) rotateY(calc(var(--sentido) * -3deg)); }
+    100% { transform: none; }
+}
+
+@keyframes aproximar-texto {
+    from { translate: 0 10px; opacity: .83; }
+    to { translate: none; opacity: 1; }
+}
+
+@keyframes acompanhar-contagem {
+    from { --n: 0; }
+}

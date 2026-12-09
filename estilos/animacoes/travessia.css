@@ -32,6 +32,10 @@
             transform-origin: center;
             animation-name: separar-letra;
         }
+        /* O halo agregado recomporia as duas letras a cada quadro. Os brilhos
+           menores pertencem às letras e viajam junto com cada uma. */
+        .dg--abertura .dg__luz { filter: none; }
+        .dg--abertura .dg__letra { will-change: transform; }
         .dg__letra--d { --lado: -.57; }
         .dg__letra--g { --lado: 1; }
         .dg__paredes { animation-name: abrir-parede; }
@@ -89,6 +93,17 @@
                     #080706;
             }
             .abertura .enquadramento { height: var(--altura-arte); }
+            .abertura .texto--abertura::before {
+                content: "";
+                position: absolute;
+                z-index: -1;
+                inset: -13% -11% -19% -9%;
+                pointer-events: none;
+                background: radial-gradient(ellipse at 42% 46%, #090705e6 8%, #090705bb 36%, transparent 74%);
+                animation: preservar-leitura auto linear both;
+                animation-timeline: --capitulo;
+                animation-range: var(--intervalo-dg);
+            }
             .dobra-espacial {
                 display: block;
                 position: absolute;
@@ -176,9 +191,10 @@
 }
 
 @keyframes dispersar-fagulha {
-    0%, 100% { opacity: 0; transform: none; }
+    0% { opacity: 0; transform: none; }
     36% { opacity: .9; }
-    82% { opacity: .72; transform: translate(calc(var(--lado) * 31 * var(--u)), calc(-62 * var(--u))) scale(1.6); }
+    82% { opacity: .72; }
+    100% { opacity: 0; transform: translate(calc(var(--lado) * 42 * var(--u)), calc(-80 * var(--u))) scale(1.6); }
 }
 
 @keyframes conduzir-luz {
@@ -196,4 +212,9 @@
 @keyframes abrir-respiro {
     0%, 25% { opacity: 1; transform: none; }
     100% { opacity: .88; transform: translateY(-6px); }
+}
+
+@keyframes preservar-leitura {
+    0%, 20% { opacity: 0; }
+    60%, 100% { opacity: .9; }
 }
