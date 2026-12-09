@@ -5,24 +5,25 @@
 .colunas i {
     height: calc(var(--a) * var(--u));
     border: 1px solid #ffd59a9e;
-    border-radius: calc(2 * var(--u)) calc(2 * var(--u)) 0 0;
+    border-radius: 0;
     background:
-        linear-gradient(90deg, #ff9d3a8c, #ffd9a04d 22%, #ffb35a24 40%, #ff9a338c 62%, #ffe2ad99 84%, #c8742e99),
-        linear-gradient(0deg, #ff8a1f80, transparent 60%);
-    box-shadow: 0 0 calc(10 * var(--u)) #ff8f2a8c, inset 0 0 calc(6 * var(--u)) #fff0c880;
+        linear-gradient(90deg, #ff9d3acc, #ffd9a08c 20%, #ffb35a59 38%, #ff9a33c7 60%, #ffe2adcc 82%, #c8742ecc),
+        linear-gradient(0deg, #ff8a1fb3, #ff9d3a40 70%, #ffd08a59);
+    box-shadow: 0 0 calc(14 * var(--u)) #ff8f2ab3, inset 0 0 calc(7 * var(--u)) #fff0c8a6;
     transform-origin: 50% 100%;
 }
 
 .colunas i::before {
     content: "";
     position: absolute;
-    left: -1px;
-    right: -1px;
-    top: calc(-3.5 * var(--u));
-    height: calc(7 * var(--u));
+    left: calc(1.5 * var(--u));
+    right: calc(-3.5 * var(--u));
+    bottom: 100%;
+    height: calc(5 * var(--u));
     border: 1px solid #ffe7bd;
-    border-radius: 50%;
-    background: radial-gradient(ellipse, #fff3d4, #ffbd66 55%, #b7682a);
+    background: linear-gradient(90deg, #ffe2a8, #fff6e0 40%, #ffc372);
+    transform: skewX(-42deg);
+    transform-origin: bottom;
 }
 
 .painel-resultados { text-align: center; }

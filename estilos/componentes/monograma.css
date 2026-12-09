@@ -49,5 +49,5 @@
 .monograma--abertura .letra--d { --t: 246; --sx: 1.15; }
 .monograma--abertura .letra--g { --t: 226; }
 .monograma--final .letra { --e: calc(var(--u) * .8); }
-.monograma--final .letra--d { --t: 200; --sx: 1.09; }
-.monograma--final .letra--g { --t: 124; --sx: 1.12; }
+.monograma--final .letra--d { --t: 200; --sx: 1.22; }
+.monograma--final .letra--g { --t: 150; --sx: 1.02; }

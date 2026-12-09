@@ -23,7 +23,7 @@
 .solucoes h2 em { display: block; }
 .solucoes .introducao { font-size: calc(8.3 * var(--u)); line-height: 1.25; }
 
-.cartao { --vidro-borda: #ffd6a08c; }
+.cartao { --vidro-borda: #ffdcaacc; }
 .cartao summary {
     display: flex;
     flex-direction: column;
@@ -35,7 +35,7 @@
     border: 1px solid var(--vidro-borda);
     border-radius: calc(5 * var(--u));
     background:
-        linear-gradient(128deg, #fff0d84d 0%, transparent 18% 70%, #ffb56a40 100%),
+        linear-gradient(128deg, #fff0d873 0%, #fff0d81a 16%, transparent 24% 66%, #ffb56a5c 100%),
         radial-gradient(ellipse 80% 45% at 50% 100%, #ff9a3a52, transparent),
         linear-gradient(170deg, #3d2c20c7, #120e0bd9 45%, #0d0b0ae6);
     box-shadow:
@@ -45,7 +45,7 @@
         calc(3 * var(--u)) calc(5 * var(--u)) 0 calc(-1 * var(--u)) #3c2615,
         calc(3 * var(--u)) calc(5 * var(--u)) calc(1 * var(--u)) calc(-.5 * var(--u)) #ffb6619c,
         0 0 calc(14 * var(--u)) #ff8e2a40;
-    font: 500 calc(9.6 * var(--u))/1 var(--sans);
+    font: 600 calc(10.2 * var(--u))/1 var(--sans);
     color: #f8f2e9;
     text-shadow: 0 1px 2px #000;
     list-style: none;
@@ -55,7 +55,7 @@
 }
 
 .cartao summary::-webkit-details-marker { display: none; }
-.cartao .icone { width: calc(30 * var(--u)); height: calc(30 * var(--u)); color: #f2b563; stroke-width: 1.3; filter: drop-shadow(0 0 calc(4 * var(--u)) #ff9c3a); }
+.cartao .icone { width: calc(33 * var(--u)); height: calc(33 * var(--u)); color: #f6bb68; stroke-width: 1.5; filter: drop-shadow(0 0 calc(4 * var(--u)) #ff9c3a); }
 .cartao:is(:hover, [open]) summary, .cartao summary:focus-visible { --vidro-borda: #ffe3b6; translate: 0 calc(-4 * var(--u)); }
 .cartao[open] { z-index: 6; }
 .cartao p {
@@ -83,16 +83,17 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: calc(19 * var(--u));
-    font-size: calc(8.6 * var(--u));
-    color: #ece4d9;
-    background: linear-gradient(#c88d4c, #c88d4c) 50% calc(27 * var(--u)) / 1px calc(11 * var(--u)) no-repeat;
+    gap: calc(17 * var(--u));
+    font-size: calc(8.8 * var(--u));
+    font-weight: 500;
+    color: #efe8de;
+    background: linear-gradient(#c88d4c, #c88d4c) 50% calc(29 * var(--u)) / 1px calc(10 * var(--u)) no-repeat;
 }
 
 .etapas .icone {
-    width: calc(26 * var(--u));
-    height: calc(26 * var(--u));
-    padding: calc(6.5 * var(--u));
+    width: calc(28 * var(--u));
+    height: calc(28 * var(--u));
+    padding: calc(5.5 * var(--u));
     border: calc(1.2 * var(--u)) solid #e2a65a;
     border-radius: 50%;
     background: radial-gradient(circle, #3b2311 0 40%, #100b08 75%);
@@ -111,15 +112,16 @@
     justify-content: center;
     gap: calc(6 * var(--u));
     height: calc(var(--a) * var(--u));
-    padding: 0 calc(4 * var(--u));
-    border: 1px solid #d9a36694;
+    padding: 0 calc(11 * var(--u));
+    border: 1px solid #e7b274c4;
     border-left-color: #f4c07f;
     background:
-        linear-gradient(118deg, #ffc47a47, transparent 14% 78%, #ffae5a4d),
-        radial-gradient(ellipse 90% 60% at 50% 105%, #ff94306b, transparent 70%),
-        linear-gradient(160deg, #3c2617, #19110c 45%, #0f0b09 75%, #3a2414);
+        linear-gradient(118deg, #ffd59a66, #ffd59a14 16%, transparent 24% 76%, #ffae5a66),
+        radial-gradient(ellipse 90% 60% at 50% 105%, #ff9430a6, transparent 70%),
+        linear-gradient(160deg, #5a3a22, #2a1c13 45%, #1a120d 75%, #4a2e18);
     box-shadow: inset 0 0 calc(10 * var(--u)) #ffa75033, 0 calc(4 * var(--u)) calc(10 * var(--u)) #ff97362e;
     font-size: calc(7.8 * var(--u));
+    font-weight: 500;
     line-height: 1.18;
     color: #f6ecdf;
     text-align: center;
@@ -132,8 +134,8 @@
     right: calc(-1 * var(--u));
     bottom: 100%;
     height: calc(8 * var(--u));
-    border: 1px solid #e8b273a6;
-    background: linear-gradient(90deg, #4a3020, #8a6040 40%, #2a1c13);
+    border: 1px solid #ffd08ccc;
+    background: linear-gradient(90deg, #7a5233, #d9a76c 45%, #5a3a22);
     transform: skewX(-38deg);
     transform-origin: bottom;
 }
